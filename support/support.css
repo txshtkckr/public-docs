@@ -146,3 +146,17 @@ footer a {
 .doc table { display: block; overflow-x: auto; border-collapse: collapse; font-size: 0.85rem; margin-bottom: 1rem; }
 .doc th, .doc td { border: 1px solid var(--border); padding: 0.4rem 0.6rem; text-align: left; vertical-align: top; }
 .doc th { background: var(--surface); }
+
+/* Apple's own App Store badges, unaltered, at their 40 px height; the white ones in dark mode. */
+.store-badges {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  margin-top: 1rem;
+}
+
+.store-badges img {
+  display: block;
+  height: 40px;
+  width: auto;
+}
