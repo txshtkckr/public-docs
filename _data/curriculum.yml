@@ -1,0 +1,20 @@
+# Drives curriculum/index.md. Course order follows the landing page; dir is the language's folder under curriculum/.
+courses:
+  - { id: wine, name: Wine }
+  - { id: beer, name: Beer }
+  - { id: sake, name: Sake }
+  - { id: spirits, name: Spirits }
+  - { id: alcohol, name: Alcohol science }
+  - { id: mixology, name: Mixology }
+languages:
+  - { code: en-GB, dir: "", name: English (UK) }
+  - { code: en-US, dir: en-US/, name: English (US) }
+  - { code: de, dir: de/, name: Deutsch }
+  - { code: es, dir: es/, name: Español }
+  - { code: fr, dir: fr/, name: Français }
+  - { code: it, dir: it/, name: Italiano }
+  - { code: ja, dir: ja/, name: 日本語 }
+  - { code: ko, dir: ko/, name: 한국어 }
+  - { code: pt-BR, dir: pt-BR/, name: Português (Brasil) }
+  - { code: zh-Hans, dir: zh-Hans/, name: 简体中文 }
+  - { code: zh-Hant, dir: zh-Hant/, name: 繁體中文 }

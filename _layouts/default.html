@@ -1,6 +1,7 @@
-{%- comment -%} Wraps every Markdown page. Language comes from curriculum/<lang>/ paths, else English. {%- endcomment -%}
+{%- comment -%} Wraps every Markdown page. Language comes from curriculum/<lang>/ paths, else English; curriculum pages go back to the curriculum hub. {%- endcomment -%}
 {%- assign dirs = page.dir | split: '/' -%}
 {%- if dirs[1] == 'curriculum' and dirs[2] -%}{%- assign lang = dirs[2] -%}{%- else -%}{%- assign lang = 'en' -%}{%- endif -%}
+{%- if dirs[1] == 'curriculum' and page.url != '/curriculum/' -%}{%- assign back = '/curriculum/' -%}{%- else -%}{%- assign back = '/' -%}{%- endif -%}
 <!DOCTYPE html>
 <html lang="{{ lang }}">
 <head>
@@ -13,7 +14,7 @@
   <main class="container doc">
 {{ content }}
     <footer>
-      <p><a href="{{ '/' | relative_url }}">&larr; Back</a> &nbsp;&middot;&nbsp; <a href="{{ '/BoozeTutor-support.html' | relative_url }}">Support</a></p>
+      <p><a href="{{ back | relative_url }}">&larr; Back</a> &nbsp;&middot;&nbsp; <a href="{{ '/BoozeTutor-support.html' | relative_url }}">Support</a></p>
     </footer>
   </main>
 </body>
