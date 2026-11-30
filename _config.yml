@@ -1,2 +1,6 @@
 title: BoozeTutor
 description: Support, privacy and curriculum documents for the BoozeTutor app.
+url: https://boozetutor.com
+# GitHub Pages runs this plugin itself: it writes sitemap.xml, listing every page for search engines.
+plugins:
+  - jekyll-sitemap

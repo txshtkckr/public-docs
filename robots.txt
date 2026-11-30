@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://boozetutor.com/sitemap.xml
