@@ -1,4 +1,4 @@
-/* The support pages' one stylesheet: BoozeTutor-support.html and support/<pack>.html. */
+/* The site's one stylesheet: BoozeTutor-support.html, support/<pack>.html and the Markdown pages (_layouts/default.html). */
 *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
 
 :root {
@@ -133,3 +133,16 @@ footer a {
   color: var(--accent);
   text-decoration: none;
 }
+
+/* Markdown pages rendered through _layouts/default.html (privacy policy, curriculum, image credits). */
+.container.doc { max-width: 760px; }
+.doc h1 { font-size: 1.5rem; font-weight: 600; margin-bottom: 1rem; }
+.doc h2 { font-size: 1.15rem; font-weight: 600; margin: 2rem 0 0.5rem; }
+.doc h3 { font-size: 1rem; font-weight: 600; margin: 1.5rem 0 0.4rem; }
+.doc p, .doc ul, .doc ol { margin-bottom: 1rem; }
+.doc ul, .doc ol { padding-left: 1.4em; }
+.doc a { color: var(--accent); }
+.doc hr { border: 0; border-top: 1px solid var(--border); margin: 1.5rem 0; }
+.doc table { display: block; overflow-x: auto; border-collapse: collapse; font-size: 0.85rem; margin-bottom: 1rem; }
+.doc th, .doc td { border: 1px solid var(--border); padding: 0.4rem 0.6rem; text-align: left; vertical-align: top; }
+.doc th { background: var(--surface); }
