@@ -14,8 +14,9 @@
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://boozetutor.com/">
   <meta property="og:title" content="BoozeTutor: learn wine, beer, sake, spirits and cocktails">
-  <meta property="og:description" content="Six courses with lessons, spaced-repetition flashcards, quizzes, wine region maps and a guided tasting log. For iPhone, iPad and Mac.">
-  <meta property="og:image" content="https://boozetutor.com/icon.png">
+  <meta property="og:description" content="Six courses, from the vineyard to the cocktail shaker, with flashcards that space themselves out, quizzes, maps of the world’s wine regions, and a guided tasting log.">
+  <meta property="og:image" content="https://boozetutor.com/images/share.jpg">
+  <meta name="twitter:card" content="summary_large_image">
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -27,6 +28,8 @@
     "url": "https://boozetutor.com/",
     "downloadUrl": "https://apps.apple.com/app/id6771300061",
     "image": "https://boozetutor.com/icon.png",
+    "screenshot": "https://boozetutor.com/images/header.jpg",
+    "inLanguage": ["en", "de", "es", "fr", "it", "ja", "ko", "pt-BR", "zh-Hans", "zh-Hant"],
     "author": { "@type": "Person", "name": "Chris Fuller" }
   }
   </script>
@@ -62,26 +65,39 @@
     }
 
     .container {
-      max-width: 640px;
+      max-width: 880px;
       margin: 0 auto;
     }
 
+    /* The App Store header artwork (bin/store_art.py), names the app itself. */
+    .hero {
+      display: block;
+      width: 100%;
+      height: auto;
+      border-radius: 14px;
+      margin-bottom: 1.5rem;
+    }
+
     header {
-      margin-bottom: 2.5rem;
+      margin-bottom: 2rem;
     }
 
     header h1 {
-      font-size: 1.5rem;
+      font-size: 1.6rem;
       font-weight: 600;
-      margin-bottom: 0.25rem;
+    }
+
+    header .subtitle {
+      font-size: 1.1rem;
+      color: var(--muted);
+      margin-bottom: 0.75rem;
     }
 
     header p {
-      color: var(--muted);
-      font-size: 0.95rem;
+      margin-bottom: 0.75rem;
     }
 
-    .app-section {
+    .section {
       background: var(--surface);
       border: 1px solid var(--border);
       border-radius: 10px;
@@ -89,34 +105,22 @@
       margin-bottom: 1rem;
     }
 
-    .app-section h2 {
+    .section h2 {
       font-size: 1.05rem;
       font-weight: 600;
-      margin-bottom: 0.75rem;
+      margin-bottom: 0.5rem;
     }
 
-    .doc-list {
-      list-style: none;
+    .section p + p, .section p + ul, .section ul + p {
+      margin-top: 0.5rem;
     }
 
-    .doc-list li {
-      padding: 0.35rem 0;
-      border-top: 1px solid var(--border);
+    .section ul {
+      padding-left: 1.25rem;
     }
 
-    .doc-list li:first-child {
-      border-top: none;
-      padding-top: 0;
-    }
-
-    .doc-list a {
-      color: var(--accent);
-      text-decoration: none;
-      font-size: 0.95rem;
-    }
-
-    .doc-list a:hover {
-      text-decoration: underline;
+    .section li {
+      margin: 0.2rem 0;
     }
 
     /* Apple's own App Store badges, unaltered, at their 40 px height; the white ones in dark mode. */
@@ -124,6 +128,7 @@
       display: flex;
       flex-wrap: wrap;
       gap: 0.75rem;
+      margin-top: 1rem;
     }
 
     .store-badges img {
@@ -132,23 +137,79 @@
       width: auto;
     }
 
+    /* The App Store screenshots: a row of phones that scrolls sideways, the Mac and iPad below. */
+    .shots {
+      display: flex;
+      gap: 0.75rem;
+      overflow-x: auto;
+      padding-bottom: 0.5rem;
+      scroll-snap-type: x mandatory;
+    }
+
+    .shots img {
+      flex: 0 0 auto;
+      width: 200px;
+      height: auto;
+      border-radius: 18px;
+      border: 1px solid var(--border);
+      scroll-snap-align: start;
+    }
+
+    .wide-shot {
+      display: block;
+      width: 100%;
+      height: auto;
+      border-radius: 8px;
+      border: 1px solid var(--border);
+      margin-top: 0.75rem;
+    }
+
+    .doc-list {
+      list-style: none;
+      padding-left: 0 !important;
+    }
+
+    .doc-list li {
+      padding: 0.35rem 0;
+      margin: 0;
+      border-top: 1px solid var(--border);
+    }
+
+    .doc-list li:first-child {
+      border-top: none;
+      padding-top: 0;
+    }
+
+    a {
+      color: var(--accent);
+      text-decoration: none;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
     footer {
       margin-top: 3rem;
       color: var(--muted);
       font-size: 0.85rem;
     }
+
+    footer p + p {
+      margin-top: 0.5rem;
+    }
   </style>
 </head>
 <body>
   <div class="container">
+    <img class="hero" src="images/header.jpg" width="2000" height="857"
+         alt="BoozeTutor on iPhone and iPad: Home, a lesson chapter, a world climate map, a wine region map and a quiz">
+
     <header>
       <h1>BoozeTutor</h1>
-      <p>Six courses, from the vineyard to the cocktail shaker, with flashcards that space themselves out, quizzes, maps of the world’s wine regions, and a guided tasting log. For iPhone, iPad and Mac.</p>
-      <p>Wine from the vine to the label: grapes, regions and winemaking at three levels, Basic to Advanced. Beer styles and brewing, sake grades and brewing, spirits from whisky to agave, the science of alcohol, and the cocktails and techniques behind the bar.</p>
-    </header>
-
-    <div class="app-section">
-      <h2>Get the app</h2>
+      <p class="subtitle">Study wine, beer, sake &amp; more</p>
+      <p>A study companion for wine, beer, sake, spirits, alcohol science and mixology: short illustrated lessons, flashcards that come back just as you’re about to forget them, quizzes, and a guided tasting log for the wines you drink.</p>
+      <p>No subscription, no account and no ads: you buy the app, and one optional purchase adds the rest. For iPhone, iPad and Mac.</p>
       <div class="store-badges">
         <a href="https://apps.apple.com/app/id6771300061?platform=iphone">
           <picture>
@@ -163,9 +224,73 @@
           </picture>
         </a>
       </div>
+    </header>
+
+    <div class="section">
+      <div class="shots">
+        <img src="images/iphone_01_home.jpg" width="600" height="1304" loading="lazy" alt="Home: where you left off, cards due, and the six courses">
+        <img src="images/iphone_02_lessons.jpg" width="600" height="1304" loading="lazy" alt="Wine lessons by level, with progress">
+        <img src="images/iphone_03_chapter.jpg" width="600" height="1304" loading="lazy" alt="A lesson chapter: red winemaking">
+        <img src="images/iphone_04_regions.jpg" width="600" height="1304" loading="lazy" alt="Wine regions of France on the map, Beaujolais selected">
+        <img src="images/iphone_05_flashcards.jpg" width="600" height="1304" loading="lazy" alt="A flashcard about Pinot Gris">
+        <img src="images/iphone_06_quiz.jpg" width="600" height="1304" loading="lazy" alt="A quiz question that explains the wrong answer">
+        <img src="images/iphone_09_tasting.jpg" width="600" height="1304" loading="lazy" alt="A guided tasting: flavour">
+      </div>
     </div>
 
-    <div class="app-section">
+    <div class="section">
+      <h2>Lessons</h2>
+      <p>75 lessons and more than 700 chapters, each a few minutes’ read with photos, diagrams and maps. Pick your level (Basic, Intermediate or Advanced) for each course, and the lessons, flashcards and quizzes follow it. Knowledge checks along the way, and a course quiz at the end of each course.</p>
+    </div>
+
+    <div class="section">
+      <h2>What you’ll learn</h2>
+      <ul>
+        <li><strong>Wine:</strong> where wine comes from, tasting, how wine is made, the wine world from Bordeaux to Barossa, and serving and judging wine</li>
+        <li><strong>Beer:</strong> how beer is made, tasting and styles, beer around the world, serving and faults</li>
+        <li><strong>Sake:</strong> rice and brewing, styles and tasting, sake in Japan, serving sake</li>
+        <li><strong>Spirits:</strong> how spirits are made, clear spirits, whisky, rum and brandy, agave spirits and liqueurs, serving spirits</li>
+        <li><strong>Alcohol science:</strong> how we perceive a drink, the chemistry of alcohol, and alcohol and the body</li>
+        <li><strong>Mixology:</strong> working the bar, ingredients and recipes, history and the modern bar</li>
+      </ul>
+      <p>Each course’s curriculum can be read in full in the app and shared as a PDF.</p>
+    </div>
+
+    <div class="section">
+      <h2>Flashcards and quizzes</h2>
+      <p>Flashcards use spaced repetition: a card you know comes back in days, then weeks; one you missed comes back soon. Quizzes mix multiple choice, matching, sorting and “which of these” questions, and many wrong answers explain why they’re wrong. A timed exam draws a balanced sample from every topic covered.</p>
+    </div>
+
+    <div class="section">
+      <h2>Tastings (wine)</h2>
+      <p>Taste a wine stage by stage, with the words the lessons teach and at your level: appearance, aroma, flavour, finish, and a verdict built from the four quality tests. Taste knowing the wine, or blind and reveal it at the end. Each note sits beside the grape’s typical profile, so you see where your glass agrees with it and where it doesn’t. Your tasting log is searchable by grape, region or aroma, and can be exported.</p>
+    </div>
+
+    <div class="section">
+      <h2>Reference</h2>
+      <ul>
+        <li>Wine regions on interactive maps, and grape profiles</li>
+        <li>Cocktail recipes</li>
+        <li>Beer, sake and spirit styles, and the regions they come from</li>
+        <li>A glossary of more than 1,000 terms, linked from every lesson</li>
+        <li>3D molecules you can turn, from ethanol to the compounds behind aromas and faults</li>
+      </ul>
+      <img class="wide-shot" src="images/mac_04_regions.jpg" width="1600" height="1000" loading="lazy" alt="BoozeTutor on the Mac: France’s wine regions beside the map">
+    </div>
+
+    <div class="section">
+      <h2>Ten languages, your devices</h2>
+      <p>English (British and American), German, Spanish, French, Italian, Brazilian Portuguese, Japanese, Korean, and Simplified and Traditional Chinese.</p>
+      <p>For iPhone, iPad and Mac. No account and no tracking. Progress stays on your device, or syncs between your devices through your own private iCloud if you turn sync on. Tasting notes come along too.</p>
+      <img class="wide-shot" src="images/mac_03_chapter.jpg" width="1600" height="1000" loading="lazy" alt="BoozeTutor on the Mac: a lesson chapter on climate, with a world map">
+    </div>
+
+    <div class="section">
+      <h2>What’s included</h2>
+      <p>The Wine and Alcohol courses, at Basic and Intermediate level, are included with the app. One in-app purchase, Unlock All Content, adds Beer, Sake, Spirits and Mixology and the Advanced level in every course.</p>
+    </div>
+
+    <div class="section">
       <h2>Documents</h2>
       <ul class="doc-list">
         <li><a href="BoozeTutor-support.html">Support</a></li>
@@ -175,6 +300,7 @@
     </div>
 
     <footer>
+      <p>BoozeTutor is an independent study tool. It is not affiliated with or endorsed by any certification organisation. For adults of legal drinking age; please drink responsibly.</p>
       <p>&copy; Chris Fuller. Apple, the Apple logo, App Store and Mac App Store are trademarks of Apple Inc.</p>
     </footer>
   </div>
