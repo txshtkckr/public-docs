@@ -95,6 +95,20 @@ Hefeweizen, saure Ales, starke Stile & moderne Innovation
 - **2.5.7 Beurteilung nach den Stilrichtlinien** (Oberstufe): Beurteile ein Bier anhand seiner Stilrichtlinien.
 - **2.5.8 Verkostung nach Stil** (Mittelstufe): Bewerte ein Bier bei einer Verkostung anhand seines Stils.
 
+### 2.6 Cider, Perry und Ginger Beer
+
+Fermentierte Äpfel und Birnen sowie die Ginger-Beer-Pflanze
+
+- **2.6.1 Was Cider, Perry und Ginger Beer sind** (Grundstufe): Beschreibe, was Cider, Perry und Ginger Beer sind und wie Cider gesetzlich definiert wird.
+- **2.6.2 Cider-Äpfel und Perry-Birnen** (Mittelstufe): Klassifiziere Cider-Äpfel nach Säure und Tannin und erkläre, wie sich Perry-Birnen unterscheiden.
+- **2.6.3 Wie Cider hergestellt wird** (Mittelstufe): Skizziere, wie Cider gepresst und mit wilder oder kultivierter Hefe vergoren wird.
+- **2.6.4 Keeving, Süße und Spritzigkeit** (Mittelstufe): Erkläre Keeving und die anderen Methoden, mit denen ein Cider seine Süße behält und seine Spritzigkeit erhält.
+- **2.6.5 Cider-Traditionen** (Mittelstufe): Nenne die geschützten Cider- und Perry-Sorten aus Großbritannien, Frankreich, Spanien und Québec.
+- **2.6.6 Ginger Beer** (Mittelstufe): Erkläre, wie sich gebrautes Ginger Beer von Ginger Ale unterscheidet, und was die Ginger-Beer-Pflanze ist.
+- **2.6.7 Cider und Perry verkosten** (Mittelstufe): Verkoste Cider und Perry und beurteile Süße, Säure, Tannin und Fehler.
+- **2.6.8 Französische Cider- und Perry-Appellationen** (Oberstufe): Nenne die wichtigsten Regeln von Pays d’Auge, Cornouaille, Pommeau de Normandie und Domfront.
+- **2.6.9 Sidra, Sagardoa, Eiscider und Herefordshire** (Oberstufe): Vergleiche die Regeln für asturischen und baskischen Cider, Eiscider aus Québec sowie Cider und Perry aus Herefordshire.
+
 ## 3. Bier aus aller Welt
 
 ### 3.1 Bierregionen & Traditionen

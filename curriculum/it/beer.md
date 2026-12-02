@@ -95,6 +95,20 @@ Hefeweizen, ale acide, stili forti e innovazione moderna
 - **2.5.7 Giudicare una birra in base alle linee guida** (Avanzato): Valuta una birra secondo le linee guida del suo stile.
 - **2.5.8 Degustare secondo lo stile** (Intermedio): Valuta una birra rispetto al suo stile durante una degustazione.
 
+### 2.6 Sidro, perry e ginger beer
+
+Mele e pere fermentate, e la pianta della ginger beer
+
+- **2.6.1 Cosa sono il sidro, il perry e la ginger beer** (Base): Descrivi cosa sono il sidro, il perry e la ginger beer e come la legge definisce il sidro.
+- **2.6.2 Mele da sidro e pere da perry** (Intermedio): Classifica le mele da sidro in base ad acidità e tannino, e spiega in cosa differiscono le pere da perry.
+- **2.6.3 Come si produce il sidro** (Intermedio): Delinea come il sidro viene pressato e fermentato, con lievito selvaggio o selezionato.
+- **2.6.4 Keeving, dolcezza e frizzantezza** (Intermedio): Spiega il keeving e gli altri modi in cui un sidro mantiene la sua dolcezza e ottiene la sua frizzantezza.
+- **2.6.5 Tradizioni del sidro** (Intermedio): Indica i sidri e i perry protetti di Gran Bretagna, Francia, Spagna e Quebec.
+- **2.6.6 Ginger beer** (Intermedio): Spiega come la ginger beer fermentata differisce dal ginger ale, e cos’è la ginger beer plant.
+- **2.6.7 Degustare sidro e perry** (Intermedio): Degusta sidro e perry, valutando dolcezza, acidità, tannino e difetti.
+- **2.6.8 Le denominazioni francesi del sidro e del perry** (Avanzato): Esponi le regole principali di Pays d’Auge, Cornouaille, Pommeau de Normandie e Domfront.
+- **2.6.9 Sidra, sagardoa, sidro di ghiaccio e Herefordshire** (Avanzato): Confronta le regole per il sidro asturiano e basco, il sidro di ghiaccio del Quebec e il sidro e perry dell’Herefordshire.
+
 ## 3. La birra nel mondo
 
 ### 3.1 Regioni e tradizioni birrarie

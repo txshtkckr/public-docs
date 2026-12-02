@@ -95,6 +95,20 @@ Hefeweizen, sour ales, strong styles & modern innovation
 - **2.5.7 Judging against the guidelines** (Advanced): Judge a beer against its style guidelines.
 - **2.5.8 Tasting to the style** (Intermediate): Assess a beer against its style in a tasting.
 
+### 2.6 Cider, perry, and ginger beer
+
+Fermented apples and pears, and the ginger beer plant
+
+- **2.6.1 What cider, perry, and ginger beer are** (Basic): Describe what cider, perry, and ginger beer are and how the law defines cider.
+- **2.6.2 Cider apples and perry pears** (Intermediate): Classify cider apples by acid and tannin, and explain how perry pears differ.
+- **2.6.3 How cider is made** (Intermediate): Outline how cider is pressed and fermented, with wild or cultured yeast.
+- **2.6.4 Keeving, sweetness, and sparkle** (Intermediate): Explain keeving and the other ways a cider keeps its sweetness and gets its sparkle.
+- **2.6.5 Cider traditions** (Intermediate): Name the protected ciders and perries of Britain, France, Spain, and Quebec.
+- **2.6.6 Ginger beer** (Intermediate): Explain how brewed ginger beer differs from ginger ale, and what the ginger beer plant is.
+- **2.6.7 Tasting cider and perry** (Intermediate): Taste cider and perry, judging sweetness, acid, tannin, and faults.
+- **2.6.8 French cider and perry appellations** (Advanced): State the main rules of Pays d’Auge, Cornouaille, Pommeau de Normandie, and Domfront.
+- **2.6.9 Sidra, sagardoa, ice cider, and Herefordshire** (Advanced): Compare the rules for Asturian and Basque cider, Quebec ice cider, and Herefordshire cider and perry.
+
 ## 3. Beer around the world
 
 ### 3.1 Beer regions and traditions

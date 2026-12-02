@@ -95,6 +95,20 @@ Hefeweizen, ales sours, styles puissants et innovation moderne
 - **2.5.7 Juger selon les lignes directrices** (Avancé): Jugez une bière selon les lignes directrices de son style.
 - **2.5.8 Déguster selon le style** (Intermédiaire): Évaluez une bière par rapport à son style lors d’une dégustation.
 
+### 2.6 Cidre, poiré et ginger beer
+
+Pommes et poires fermentées, et le ginger beer plant
+
+- **2.6.1 Ce que sont le cidre, le poiré et la ginger beer** (Basique): Décrivez ce que sont le cidre, le poiré et la ginger beer, ainsi que la définition légale du cidre.
+- **2.6.2 Pommes à cidre et poires à poiré** (Intermédiaire): Classez les pommes à cidre selon leur acidité et leur tanin, et expliquez en quoi les poires à poiré diffèrent.
+- **2.6.3 Comment le cidre est fabriqué** (Intermédiaire): Décrivez comment le cidre est pressé et fermenté, avec des levures sauvages ou sélectionnées.
+- **2.6.4 Keeving, douceur et effervescence** (Intermédiaire): Expliquez le keeving et les autres méthodes par lesquelles un cidre conserve sa douceur et obtient son effervescence.
+- **2.6.5 Traditions cidricoles** (Intermédiaire): Nommez les cidres et poirés protégés de Grande-Bretagne, de France, d’Espagne et du Québec.
+- **2.6.6 La ginger beer** (Intermédiaire): Expliquez en quoi la ginger beer brassée diffère du ginger ale, et ce qu’est la « ginger beer plant ».
+- **2.6.7 Déguster le cidre et le poiré** (Intermédiaire): Dégustez du cidre et du poiré en jugeant la douceur, l’acidité, le tanin et les défauts.
+- **2.6.8 Appellations françaises de cidre et de poiré** (Avancé): Énoncez les principales règles du Pays d’Auge, de Cornouaille, du Pommeau de Normandie et du Domfront.
+- **2.6.9 Sidra, sagardoa, cidre de glace et Herefordshire** (Avancé): Comparez les règles du cidre asturien et basque, du cidre de glace québécois, et du cidre et poiré du Herefordshire.
+
 ## 3. La bière à travers le monde
 
 ### 3.1 Les régions brassicoles et traditions

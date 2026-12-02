@@ -95,6 +95,20 @@ Hefeweizen, ales sour, estilos fortes e inovação moderna
 - **2.5.7 Avaliação segundo as diretrizes** (Avançado): Avalie uma cerveja de acordo com as diretrizes do seu estilo.
 - **2.5.8 Degustação conforme o estilo** (Intermediário): Avalie uma cerveja em relação ao seu estilo durante uma degustação.
 
+### 2.6 Sidra, perada e ginger beer
+
+Maçãs e peras fermentadas, e a planta da ginger beer
+
+- **2.6.1 O que são cidra, perada e cerveja de gengibre** (Básico): Descreva o que são cidra, perada e cerveja de gengibre, e como a lei define a cidra.
+- **2.6.2 Maçãs para cidra e peras para perada** (Intermediário): Classifique as maçãs para cidra por ácido e tanino, e explique como as peras para perada diferem.
+- **2.6.3 Como a cidra é feita** (Intermediário): Descreva como a cidra é prensada e fermentada, com leveduras selvagens ou cultivadas.
+- **2.6.4 Keeving, doçura e efervescência** (Intermediário): Explique o keeving e as outras formas pelas quais uma cidra mantém sua doçura e ganha efervescência.
+- **2.6.5 Tradições da cidra** (Intermediário): Cite as cidras e peradas protegidas da Grã-Bretanha, França, Espanha e Quebec.
+- **2.6.6 Cerveja de gengibre** (Intermediário): Explique como a cerveja de gengibre fermentada difere do ginger ale, e o que é a planta da cerveja de gengibre.
+- **2.6.7 Degustação de cidra e perada** (Intermediário): Degustar cidra e perada, avaliando doçura, acidez, tanino e defeitos.
+- **2.6.8 Denominações francesas de cidra e perada** (Avançado): Apresente as principais regras de Pays d’Auge, Cornouaille, Pommeau de Normandie e Domfront.
+- **2.6.9 Sidra, sagardoa, cidra de gelo e Herefordshire** (Avançado): Compare as regras da cidra asturiana e basca, da cidra de gelo de Quebec e da cidra e perada de Herefordshire.
+
 ## 3. Cerveja pelo mundo
 
 ### 3.1 Regiões e tradições de cerveja

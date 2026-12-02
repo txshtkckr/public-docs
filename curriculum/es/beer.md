@@ -95,6 +95,20 @@ Hefeweizen, ales ácidas, estilos fuertes e innovación moderna
 - **2.5.7 Evaluar según las guías de estilo** (Avanzado): Evalúa una cerveza según las guías de su estilo.
 - **2.5.8 Cata según el estilo** (Intermedio): Evalúa una cerveza según su estilo en una cata.
 
+### 2.6 Sidra, perada y cerveza de jengibre
+
+Manzanas y peras fermentadas, y la planta de la cerveza de jengibre
+
+- **2.6.1 Qué son la sidra, la perada y la cerveza de jengibre** (Básico): Describe qué son la sidra, la perada y la cerveza de jengibre, y cómo define la ley a la sidra.
+- **2.6.2 Manzanas de sidra y peras de perada** (Intermedio): Clasifica las manzanas de sidra según su acidez y taninos, y explica en qué se diferencian las peras de perada.
+- **2.6.3 Cómo se elabora la sidra** (Intermedio): Esboza cómo se prensa y fermenta la sidra, con levadura silvestre o cultivada.
+- **2.6.4 Keeving, dulzor y efervescencia** (Intermedio): Explica el keeving y las otras formas en que una sidra conserva su dulzor y obtiene su efervescencia.
+- **2.6.5 Tradiciones sidreras** (Intermedio): Nombra las sidras y peradas protegidas de Gran Bretaña, Francia, España y Quebec.
+- **2.6.6 Cerveza de jengibre** (Intermedio): Explica en qué se diferencia la cerveza de jengibre elaborada por fermentación de la ginger ale, y qué es la planta de cerveza de jengibre.
+- **2.6.7 Catar sidra y perada** (Intermedio): Cata sidra y perada, evaluando dulzor, acidez, taninos y defectos.
+- **2.6.8 Denominaciones francesas de sidra y perada** (Avanzado): Indica las principales normas de Pays d’Auge, Cornouaille, Pommeau de Normandie y Domfront.
+- **2.6.9 Sidra, sagardoa, sidra de hielo y Herefordshire** (Avanzado): Compara las normas de la sidra asturiana y vasca, la sidra de hielo de Quebec, y la sidra y perada de Herefordshire.
+
 ## 3. La cerveza en el mundo
 
 ### 3.1 Regiones y tradiciones cerveceras
