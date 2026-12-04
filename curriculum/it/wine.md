@@ -147,11 +147,14 @@ Regioni e vitigni, dal Piemonte al sud
 
 - **4.3.1 Le regioni vinicole italiane** (Intermedio): Elenca le principali regioni vinicole italiane e cosa produce ciascuna.
 - **4.3.2 L’Italia in profondità** (Intermedio): Descrivi le principali regioni, i vitigni e le classificazioni dell’Italia.
-- **4.3.3 Sangiovese** (Intermedio): Riconosci il Sangiovese e i vini che produce in Toscana.
-- **4.3.4 Nebbiolo, Barbera, Corvina e Montepulciano** (Intermedio): Riconosci gli altri principali vitigni a bacca rossa italiani e mettili a confronto.
-- **4.3.5 Aglianico, Nerello Mascalese, Lambrusco, Lagrein e Sagrantino** (Avanzato): Riconosci altri cinque rossi italiani, dalle bollicine del Lambrusco ai tannini del Sagrantino, e dove ognuno cresce.
-- **4.3.6 Garganega, Fiano, Verdicchio e Cortese** (Intermedio): Riconosci i principali vitigni a bacca bianca italiani e mettili a confronto.
-- **4.3.7 Arneis e Falanghina / Greco** (Avanzato): Riconosci l’Arneis del Piemonte e la Falanghina e il Greco della Campania.
+- **4.3.3 L’Italia settentrionale in profondità** (Avanzato): Spiega come altitudine, riparo alpino, suoli di collina e di pianura, rese e regole di DOC e IGT determinino lo stile e il prezzo dei vini dell’Alto Adige, del Trentino, del Collio, del Friuli Grave e delle zone classiche di Soave e Valpolicella.
+- **4.3.4 L’Italia centrale in profondità** (Avanzato): Spiega come brezze marine, suoli vari, siti collinari, terreni vulcanici, rese e reputazione determinino lo stile e il prezzo di Bolgheri, Vino Nobile di Montepulciano, Orvieto e Frascati.
+- **4.3.5 L’Italia meridionale in profondità** (Avanzato): Spiega come altitudine, suoli vulcanici, caldo, vitigni a maturazione tardiva e il sistema siciliano e pugliese di DOC e IGT determinino lo stile e il prezzo di Taurasi, Greco di Tufo, Aglianico del Vulture, rossi pugliesi, Sicilia DOC, Terre Siciliane ed Etna.
+- **4.3.6 Sangiovese** (Intermedio): Riconosci il Sangiovese e i vini che produce in Toscana.
+- **4.3.7 Nebbiolo, Barbera, Corvina e Montepulciano** (Intermedio): Riconosci gli altri principali vitigni a bacca rossa italiani e mettili a confronto.
+- **4.3.8 Aglianico, Nerello Mascalese, Lambrusco, Lagrein e Sagrantino** (Avanzato): Riconosci altri cinque rossi italiani, dalle bollicine del Lambrusco ai tannini del Sagrantino, e dove ognuno cresce.
+- **4.3.9 Garganega, Fiano, Verdicchio e Cortese** (Intermedio): Riconosci i principali vitigni a bacca bianca italiani e mettili a confronto.
+- **4.3.10 Arneis e Falanghina / Greco** (Avanzato): Riconosci l’Arneis del Piemonte e la Falanghina e il Greco della Campania.
 
 ### 4.4 Spagna e Portogallo
 
@@ -160,22 +163,27 @@ Regioni, Tempranillo, Albariño e termini di invecchiamento spagnoli
 - **4.4.1 Spagna** (Intermedio): Descrivi le principali regioni vinicole della Spagna e ciò che producono.
 - **4.4.2 Tempranillo** (Intermedio): Riconosci il Tempranillo e dove viene coltivato.
 - **4.4.3 I termini spagnoli dell’invecchiamento** (Intermedio): Spiega Crianza, Reserva e Gran Reserva.
-- **4.4.4 Albariño** (Intermedio): Riconosci l’Albariño e dove viene coltivato.
-- **4.4.5 Verdejo, Viura, Xarel·lo, Graciano, Mencía, Godello e Bobal** (Avanzato): Riconosci gli altri principali vitigni della Spagna e le regioni che caratterizzano, dal Verdejo di Rueda al Bobal di Utiel-Requena.
-- **4.4.6 Portogallo** (Avanzato): Descrivi le principali regioni e vitigni dei vini fermi portoghesi.
-- **4.4.7 Verdelho, Malvasia e Tinta Barroca / Tinto Cão** (Avanzato): Riconosci il Verdelho e la Malvasia di Madera e due dei vitigni del Porto del Douro.
+- **4.4.4 La Spagna settentrionale oltre la Rioja** (Avanzato): Spiega come altitudine, piovosità, suoli, età delle viti e rese consentite determinino lo stile e il prezzo dei vini di Calatayud, Cariñena, Penedès, Toro, Rueda, Bierzo e del Vino de la Tierra de Castilla y León.
+- **4.4.5 La Spagna centrale e sud-orientale e i Vinos de Pago** (Avanzato): Spiega come un clima caldo e secco, la scelta dei vitigni e le regole sulle rese fissino lo stile e il prezzo dei vini di La Mancha, Valdepeñas, Valencia, Jumilla e Yecla, e descrivi i requisiti di un Vino de Pago.
+- **4.4.6 Albariño** (Intermedio): Riconosci l’Albariño e dove viene coltivato.
+- **4.4.7 Verdejo, Viura, Xarel·lo, Graciano, Mencía, Godello e Bobal** (Avanzato): Riconosci gli altri principali vitigni della Spagna e le regioni che caratterizzano, dal Verdejo di Rueda al Bobal di Utiel-Requena.
+- **4.4.8 Portogallo** (Avanzato): Descrivi le principali regioni e vitigni dei vini fermi portoghesi.
+- **4.4.9 Portogallo: Dão, Bairrada, Lisboa e Alentejo** (Avanzato): Descrivi le categorie portoghesi DOC e Vinho Regional, e spiega come montagne, Atlantico, caldo e irrigazione determinino i vini di Dão, Bairrada, Lisboa e Alentejo.
+- **4.4.10 Verdelho, Malvasia e Tinta Barroca / Tinto Cão** (Avanzato): Riconosci il Verdelho e la Malvasia di Madera e due dei vitigni del Porto del Douro.
 
 ### 4.5 Germania, Austria e Ungheria
 
 Regioni, etichettatura tedesca e Furmint
 
 - **4.5.1 Germania e le sue etichette** (Intermedio): Descrivi le regioni della Germania e leggi un’etichetta di vino tedesco.
-- **4.5.2 Pinot Bianco, Müller-Thurgau e Silvaner** (Avanzato): Riconosci gli altri vitigni bianchi della Germania e dove ognuno esprime il meglio di sé.
-- **4.5.3 Austria** (Avanzato): Descrivi le principali regioni e vitigni austriaci.
-- **4.5.4 Grüner Veltliner** (Avanzato): Riconosci il Grüner Veltliner, il bianco caratteristico dell’Austria.
-- **4.5.5 Ungheria e Tokaj** (Intermedio): Descrivi come nasce il Tokaji Aszú dal Furmint botritizzato, come l’etichetta ne indica la dolcezza e che sapore ha.
-- **4.5.6 Tokaj oltre l’Aszú** (Avanzato): Spiega come fu delimitata Tokaj e come vi si producono Szamorodni, Eszencia e Furmint secco.
-- **4.5.7 Furmint** (Intermedio): Riconosci il Furmint e confrontalo con le altre uve bianche della lezione.
+- **4.5.2 Nahe, Rheinhessen, Pfalz, Baden e Franken** (Avanzato): Spiega come clima, suoli, vitigni e struttura di Nahe, Rheinhessen, Pfalz, Baden e Franken determinino lo stile, la qualità e il prezzo dei loro vini.
+- **4.5.3 Pinot Bianco, Müller-Thurgau e Silvaner** (Avanzato): Riconosci gli altri vitigni bianchi della Germania e dove ognuno esprime il meglio di sé.
+- **4.5.4 Austria** (Avanzato): Descrivi le principali regioni e vitigni austriaci.
+- **4.5.5 Weinviertel e Burgenland** (Avanzato): Confronta il Grüner Veltliner del Weinviertel con i rossi e i vini dolci del Burgenland, spiegando ogni stile in base a clima, suolo e regole DAC.
+- **4.5.6 Grüner Veltliner** (Avanzato): Riconosci il Grüner Veltliner, il bianco caratteristico dell’Austria.
+- **4.5.7 Ungheria e Tokaj** (Intermedio): Descrivi come nasce il Tokaji Aszú dal Furmint botritizzato, come l’etichetta ne indica la dolcezza e che sapore ha.
+- **4.5.8 Tokaj oltre l’Aszú** (Avanzato): Spiega come fu delimitata Tokaj e come vi si producono Szamorodni, Eszencia e Furmint secco.
+- **4.5.9 Furmint** (Intermedio): Riconosci il Furmint e confrontalo con le altre uve bianche della lezione.
 
 ### 4.6 Grecia
 

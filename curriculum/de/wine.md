@@ -147,11 +147,14 @@ Regionen und Rebsorten vom Piemont bis in den Süden
 
 - **4.3.1 Italiens Weinregionen** (Mittelstufe): Nenne Italiens wichtigste Weinregionen und ihre jeweiligen Weine.
 - **4.3.2 Italien im Detail** (Mittelstufe): Beschreibe Italiens wichtigste Regionen, Rebsorten und Klassifikationen.
-- **4.3.3 Sangiovese** (Mittelstufe): Erkenne Sangiovese und die Weine, die daraus in der Toskana entstehen.
-- **4.3.4 Nebbiolo, Barbera, Corvina und Montepulciano** (Mittelstufe): Erkenne Italiens weitere wichtige Rotweinsorten und vergleiche sie.
-- **4.3.5 Aglianico, Nerello Mascalese, Lambrusco, Lagrein und Sagrantino** (Oberstufe): Erkenne fünf weitere italienische Rotweine, von Lambruscos Perlwein bis zu Sagrantinos Tanninen, und wo jeder wächst.
-- **4.3.6 Garganega, Fiano, Verdicchio und Cortese** (Mittelstufe): Erkenne Italiens wichtigste Weißweinsorten und vergleiche sie.
-- **4.3.7 Arneis und Falanghina / Greco** (Oberstufe): Erkenne Piemont’s Arneis und Kampaniens Falanghina und Greco.
+- **4.3.3 Norditalien im Detail** (Oberstufe): Erkläre, wie Höhenlage, der Schutz der Alpen, Hang- und Ebenenböden, Erträge sowie die DOC- und IGT-Regeln Stil und Preis der Weine aus Südtirol, dem Trentino, dem Collio, Friuli Grave und den Classico-Zonen von Soave und Valpolicella prägen.
+- **4.3.4 Mittelitalien im Detail** (Oberstufe): Erkläre, wie Meeresbrisen, vielfältige Böden, Hügellagen, vulkanischer Boden, Erträge und Ruf Stil und Preis von Bolgheri, Vino Nobile di Montepulciano, Orvieto und Frascati prägen.
+- **4.3.5 Süditalien im Detail** (Oberstufe): Erkläre, wie Höhenlage, vulkanische Böden, Hitze, spät reifende Sorten sowie das sizilianische und apulische DOC- und IGT-System Stil und Preis von Taurasi, Greco di Tufo, Aglianico del Vulture, den Rotweinen Apuliens, Sicilia DOC, Terre Siciliane und Etna prägen.
+- **4.3.6 Sangiovese** (Mittelstufe): Erkenne Sangiovese und die Weine, die daraus in der Toskana entstehen.
+- **4.3.7 Nebbiolo, Barbera, Corvina und Montepulciano** (Mittelstufe): Erkenne Italiens weitere wichtige Rotweinsorten und vergleiche sie.
+- **4.3.8 Aglianico, Nerello Mascalese, Lambrusco, Lagrein und Sagrantino** (Oberstufe): Erkenne fünf weitere italienische Rotweine, von Lambruscos Perlwein bis zu Sagrantinos Tanninen, und wo jeder wächst.
+- **4.3.9 Garganega, Fiano, Verdicchio und Cortese** (Mittelstufe): Erkenne Italiens wichtigste Weißweinsorten und vergleiche sie.
+- **4.3.10 Arneis und Falanghina / Greco** (Oberstufe): Erkenne Piemont’s Arneis und Kampaniens Falanghina und Greco.
 
 ### 4.4 Spanien und Portugal
 
@@ -160,22 +163,27 @@ Regionen, Tempranillo, Albariño und spanische Reifebezeichnungen
 - **4.4.1 Spanien** (Mittelstufe): Beschreibe Spaniens wichtigste Weinregionen und ihre Weine.
 - **4.4.2 Tempranillo** (Mittelstufe): Erkenne Tempranillo und wo er angebaut wird.
 - **4.4.3 Spanische Reifebezeichnungen** (Mittelstufe): Erkläre Crianza, Reserva und Gran Reserva.
-- **4.4.4 Albariño** (Mittelstufe): Erkenne Albariño und wo er angebaut wird.
-- **4.4.5 Verdejo, Viura, Xarel·lo, Graciano, Mencía, Godello und Bobal** (Oberstufe): Erkenne Spaniens andere Haupttrauben und die Regionen, die sie definieren, von Ruedas Verdejo bis zu Utiel-Requenas Bobal.
-- **4.4.6 Portugal** (Oberstufe): Beschreibe Portugals wichtigste Stillweinregionen und Rebsorten.
-- **4.4.7 Verdelho, Malvasia und Tinta Barroca / Tinto Cão** (Oberstufe): Erkenne Madeiras Verdelho und Malvasia und zwei der Douro-Trauben des Portwein.
+- **4.4.4 Nordspanien jenseits der Rioja** (Oberstufe): Erkläre, wie Höhenlage, Niederschlag, Böden, Rebalter und zulässige Erträge Stil und Preis der Weine aus Calatayud, Cariñena, Penedès, Toro, Rueda, Bierzo und dem Vino de la Tierra de Castilla y León prägen.
+- **4.4.5 Zentral- und Südostspanien und die Vinos de Pago** (Oberstufe): Erkläre, wie ein heißes, trockenes Klima, die Sortenwahl und Ertragsregeln Stil und Preis der Weine aus La Mancha, Valdepeñas, Valencia, Jumilla und Yecla bestimmen, und beschreibe, was ein Vino de Pago voraussetzt.
+- **4.4.6 Albariño** (Mittelstufe): Erkenne Albariño und wo er angebaut wird.
+- **4.4.7 Verdejo, Viura, Xarel·lo, Graciano, Mencía, Godello und Bobal** (Oberstufe): Erkenne Spaniens andere Haupttrauben und die Regionen, die sie definieren, von Ruedas Verdejo bis zu Utiel-Requenas Bobal.
+- **4.4.8 Portugal** (Oberstufe): Beschreibe Portugals wichtigste Stillweinregionen und Rebsorten.
+- **4.4.9 Portugal: Dão, Bairrada, Lisboa und Alentejo** (Oberstufe): Beschreibe Portugals Kategorien DOC und Vinho Regional und erkläre, wie Gebirge, Atlantik, Hitze und Bewässerung die Weine von Dão, Bairrada, Lisboa und Alentejo prägen.
+- **4.4.10 Verdelho, Malvasia und Tinta Barroca / Tinto Cão** (Oberstufe): Erkenne Madeiras Verdelho und Malvasia und zwei der Douro-Trauben des Portwein.
 
 ### 4.5 Deutschland, Österreich und Ungarn
 
 Regionen, deutsche Etikettierung und Furmint
 
 - **4.5.1 Deutschland und seine Etiketten** (Mittelstufe): Beschreibe Deutschlands Weinregionen und lies ein deutsches Weinetikett.
-- **4.5.2 Pinot Blanc, Müller-Thurgau und Silvaner** (Oberstufe): Erkenne Deutschlands andere weiße Trauben und wo jede am besten gedeiht.
-- **4.5.3 Österreich** (Oberstufe): Beschreibe Österreichs wichtigste Regionen und Rebsorten.
-- **4.5.4 Grüner Veltliner** (Oberstufe): Erkenne Grüner Veltliner, Österreichs charakteristische Weiße.
-- **4.5.5 Ungarn und Tokaj** (Mittelstufe): Beschreibe, wie Tokaji Aszú aus edelfaulem Furmint entsteht, wie sein Etikett die Süße angibt und wie er schmeckt.
-- **4.5.6 Tokaj jenseits des Aszú** (Oberstufe): Erkläre, wie Tokaj abgegrenzt wurde und wie Szamorodni, Eszencia und trockener Furmint entstehen.
-- **4.5.7 Furmint** (Mittelstufe): Erkenne Furmint und vergleiche ihn mit den anderen weißen Rebsorten der Lektion.
+- **4.5.2 Nahe, Rheinhessen, Pfalz, Baden und Franken** (Oberstufe): Erkläre, wie Klima, Böden, Rebsorten und Struktur von Nahe, Rheinhessen, Pfalz, Baden und Franken Stil, Qualität und Preis ihrer Weine prägen.
+- **4.5.3 Pinot Blanc, Müller-Thurgau und Silvaner** (Oberstufe): Erkenne Deutschlands andere weiße Trauben und wo jede am besten gedeiht.
+- **4.5.4 Österreich** (Oberstufe): Beschreibe Österreichs wichtigste Regionen und Rebsorten.
+- **4.5.5 Weinviertel und Burgenland** (Oberstufe): Vergleiche den Grünen Veltliner des Weinviertels mit den Rot- und Süßweinen des Burgenlands und erkläre jeden Stil aus Klima, Boden und DAC-Regeln.
+- **4.5.6 Grüner Veltliner** (Oberstufe): Erkenne Grüner Veltliner, Österreichs charakteristische Weiße.
+- **4.5.7 Ungarn und Tokaj** (Mittelstufe): Beschreibe, wie Tokaji Aszú aus edelfaulem Furmint entsteht, wie sein Etikett die Süße angibt und wie er schmeckt.
+- **4.5.8 Tokaj jenseits des Aszú** (Oberstufe): Erkläre, wie Tokaj abgegrenzt wurde und wie Szamorodni, Eszencia und trockener Furmint entstehen.
+- **4.5.9 Furmint** (Mittelstufe): Erkenne Furmint und vergleiche ihn mit den anderen weißen Rebsorten der Lektion.
 
 ### 4.6 Griechenland
 

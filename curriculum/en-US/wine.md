@@ -147,11 +147,14 @@ Regions and grapes, from Piedmont to the south
 
 - **4.3.1 Italy’s wine regions** (Intermediate): Name Italy’s main wine regions and what each makes.
 - **4.3.2 Italy in depth** (Intermediate): Describe Italy’s main regions, grapes and classifications.
-- **4.3.3 Sangiovese** (Intermediate): Recognize Sangiovese and the wines it makes in Tuscany.
-- **4.3.4 Nebbiolo, Barbera, Corvina and Montepulciano** (Intermediate): Recognize Italy’s other main red grapes and compare them.
-- **4.3.5 Aglianico, Nerello Mascalese, Lambrusco, Lagrein and Sagrantino** (Advanced): Recognize five more Italian reds, from Lambrusco’s fizz to Sagrantino’s tannin, and where each grows.
-- **4.3.6 Garganega, Fiano, Verdicchio and Cortese** (Intermediate): Recognize Italy’s main white grapes and compare them.
-- **4.3.7 Arneis and Falanghina / Greco** (Advanced): Recognize Piedmont’s Arneis and Campania’s Falanghina and Greco.
+- **4.3.3 Northern Italy in depth** (Advanced): Explain how altitude, Alpine shelter, hillside and plain soils, yields, and the DOC and IGT rules shape the style and price of the wines of Alto Adige, Trentino, Collio, Friuli Grave, and the Soave and Valpolicella Classico zones.
+- **4.3.4 Central Italy in depth** (Advanced): Explain how sea breezes, varied soils, hill sites, volcanic ground, yields, and reputation shape the style and price of Bolgheri, Vino Nobile di Montepulciano, Orvieto, and Frascati.
+- **4.3.5 Southern Italy in depth** (Advanced): Explain how altitude, volcanic soils, heat, late-ripening grapes, and the Sicilian and Apulian DOC and IGT system shape the style and price of Taurasi, Greco di Tufo, Aglianico del Vulture, Puglia’s reds, Sicilia DOC, Terre Siciliane, and Etna.
+- **4.3.6 Sangiovese** (Intermediate): Recognize Sangiovese and the wines it makes in Tuscany.
+- **4.3.7 Nebbiolo, Barbera, Corvina and Montepulciano** (Intermediate): Recognize Italy’s other main red grapes and compare them.
+- **4.3.8 Aglianico, Nerello Mascalese, Lambrusco, Lagrein and Sagrantino** (Advanced): Recognize five more Italian reds, from Lambrusco’s fizz to Sagrantino’s tannin, and where each grows.
+- **4.3.9 Garganega, Fiano, Verdicchio and Cortese** (Intermediate): Recognize Italy’s main white grapes and compare them.
+- **4.3.10 Arneis and Falanghina / Greco** (Advanced): Recognize Piedmont’s Arneis and Campania’s Falanghina and Greco.
 
 ### 4.4 Spain and Portugal
 
@@ -160,22 +163,27 @@ Regions, Tempranillo, Albariño and Spanish aging terms
 - **4.4.1 Spain** (Intermediate): Describe Spain’s main wine regions and what they make.
 - **4.4.2 Tempranillo** (Intermediate): Recognize Tempranillo and where it grows.
 - **4.4.3 Spanish aging terms** (Intermediate): Explain Crianza, Reserva and Gran Reserva.
-- **4.4.4 Albariño** (Intermediate): Recognize Albariño and where it grows.
-- **4.4.5 Verdejo, Viura, Xarel·lo, Graciano, Mencía, Godello and Bobal** (Advanced): Recognize Spain’s other main grapes and the regions they define, from Rueda’s Verdejo to Utiel-Requena’s Bobal.
-- **4.4.6 Portugal** (Advanced): Describe Portugal’s main table wine regions and grapes.
-- **4.4.7 Verdelho, Malvasia and Tinta Barroca / Tinto Cão** (Advanced): Recognize Madeira’s Verdelho and Malvasia and two of the Douro’s Port grapes.
+- **4.4.4 Northern Spain beyond Rioja** (Advanced): Explain how altitude, rainfall, soils, vine age, and permitted yields shape the style and price of the wines of Calatayud, Cariñena, Penedès, Toro, Rueda, Bierzo, and the Vino de la Tierra de Castilla y León.
+- **4.4.5 Central and south-eastern Spain, and Vinos de Pago** (Advanced): Explain how a hot, dry climate, grape choice, and yield rules set the style and price of the wines of La Mancha, Valdepeñas, Valencia, Jumilla, and Yecla, and describe what a Vino de Pago requires.
+- **4.4.6 Albariño** (Intermediate): Recognize Albariño and where it grows.
+- **4.4.7 Verdejo, Viura, Xarel·lo, Graciano, Mencía, Godello and Bobal** (Advanced): Recognize Spain’s other main grapes and the regions they define, from Rueda’s Verdejo to Utiel-Requena’s Bobal.
+- **4.4.8 Portugal** (Advanced): Describe Portugal’s main table wine regions and grapes.
+- **4.4.9 Portugal: Dão, Bairrada, Lisboa, and Alentejo** (Advanced): Describe Portugal’s DOC and Vinho Regional categories, and explain how mountains, the Atlantic, heat, and irrigation shape the wines of Dão, Bairrada, Lisboa, and Alentejo.
+- **4.4.10 Verdelho, Malvasia and Tinta Barroca / Tinto Cão** (Advanced): Recognize Madeira’s Verdelho and Malvasia and two of the Douro’s Port grapes.
 
 ### 4.5 Germany, Austria and Hungary
 
 Regions, German labeling and Furmint
 
 - **4.5.1 Germany and its labels** (Intermediate): Describe Germany’s regions and read a German wine label.
-- **4.5.2 Pinot Blanc, Müller-Thurgau and Silvaner** (Advanced): Recognize Germany’s other white grapes and where each is at its best.
-- **4.5.3 Austria** (Advanced): Describe Austria’s main regions and grapes.
-- **4.5.4 Grüner Veltliner** (Advanced): Recognize Grüner Veltliner, Austria’s signature white.
-- **4.5.5 Hungary and Tokaj** (Intermediate): Describe how Tokaji Aszú is made from nobly rotten Furmint, how its label shows sweetness, and how it tastes.
-- **4.5.6 Tokaj beyond Aszú** (Advanced): Explain how Tokaj was delimited and how Szamorodni, Eszencia, and dry Furmint are made.
-- **4.5.7 Furmint** (Intermediate): Recognize Furmint and compare it with the lesson’s other white grapes.
+- **4.5.2 Nahe, Rheinhessen, Pfalz, Baden, and Franken** (Advanced): Explain how the climate, soils, grapes, and structure of the Nahe, Rheinhessen, Pfalz, Baden, and Franken shape the style, quality, and price of their wines.
+- **4.5.3 Pinot Blanc, Müller-Thurgau and Silvaner** (Advanced): Recognize Germany’s other white grapes and where each is at its best.
+- **4.5.4 Austria** (Advanced): Describe Austria’s main regions and grapes.
+- **4.5.5 Weinviertel and Burgenland** (Advanced): Compare the Weinviertel’s Grüner Veltliner with Burgenland’s reds and sweet wines, explaining each style from climate, soil, and DAC rules.
+- **4.5.6 Grüner Veltliner** (Advanced): Recognize Grüner Veltliner, Austria’s signature white.
+- **4.5.7 Hungary and Tokaj** (Intermediate): Describe how Tokaji Aszú is made from nobly rotten Furmint, how its label shows sweetness, and how it tastes.
+- **4.5.8 Tokaj beyond Aszú** (Advanced): Explain how Tokaj was delimited and how Szamorodni, Eszencia, and dry Furmint are made.
+- **4.5.9 Furmint** (Intermediate): Recognize Furmint and compare it with the lesson’s other white grapes.
 
 ### 4.6 Greece
 

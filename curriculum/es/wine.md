@@ -147,11 +147,14 @@ Regiones y uvas, del Piamonte al sur
 
 - **4.3.1 Las regiones vinícolas de Italia** (Intermedio): Nombra las principales regiones vinícolas de Italia y qué produce cada una.
 - **4.3.2 Italia en profundidad** (Intermedio): Describe las principales regiones, uvas y clasificaciones de Italia.
-- **4.3.3 Sangiovese** (Intermedio): Reconoce el Sangiovese y los vinos que produce en la Toscana.
-- **4.3.4 Nebbiolo, Barbera, Corvina y Montepulciano** (Intermedio): Reconoce las otras principales uvas tintas de Italia y compáralas.
-- **4.3.5 Aglianico, Nerello Mascalese, Lambrusco, Lagrein y Sagrantino** (Avanzado): Reconoce cinco tintos italianos más, desde el carácter espumoso del Lambrusco hasta los taninos del Sagrantino, y dónde crece cada uno.
-- **4.3.6 Garganega, Fiano, Verdicchio y Cortese** (Intermedio): Reconoce las principales uvas blancas de Italia y compáralas.
-- **4.3.7 Arneis y Falanghina / Greco** (Avanzado): Reconoce el Arneis del Piamonte y la Falanghina y Greco de Campania.
+- **4.3.3 Italia del Norte en profundidad** (Avanzado): Explica cómo la altitud, el abrigo de los Alpes, los suelos de ladera y de llanura, los rendimientos y las normas de las DOC e IGT determinan el estilo y el precio de los vinos del Alto Adigio, Trentino, Collio, Friuli Grave y las zonas Classico de Soave y Valpolicella.
+- **4.3.4 Italia central en profundidad** (Avanzado): Explica cómo las brisas marinas, la variedad de suelos, las colinas, el terreno volcánico, los rendimientos y la reputación determinan el estilo y el precio de Bolgheri, Vino Nobile di Montepulciano, Orvieto y Frascati.
+- **4.3.5 Italia del Sur en profundidad** (Avanzado): Explica cómo la altitud, los suelos volcánicos, el calor, las uvas de maduración tardía y el sistema de DOC e IGT de Sicilia y Puglia determinan el estilo y el precio de Taurasi, Greco di Tufo, Aglianico del Vulture, los tintos de Puglia, la DOC Sicilia, Terre Siciliane y el Etna.
+- **4.3.6 Sangiovese** (Intermedio): Reconoce el Sangiovese y los vinos que produce en la Toscana.
+- **4.3.7 Nebbiolo, Barbera, Corvina y Montepulciano** (Intermedio): Reconoce las otras principales uvas tintas de Italia y compáralas.
+- **4.3.8 Aglianico, Nerello Mascalese, Lambrusco, Lagrein y Sagrantino** (Avanzado): Reconoce cinco tintos italianos más, desde el carácter espumoso del Lambrusco hasta los taninos del Sagrantino, y dónde crece cada uno.
+- **4.3.9 Garganega, Fiano, Verdicchio y Cortese** (Intermedio): Reconoce las principales uvas blancas de Italia y compáralas.
+- **4.3.10 Arneis y Falanghina / Greco** (Avanzado): Reconoce el Arneis del Piamonte y la Falanghina y Greco de Campania.
 
 ### 4.4 España y Portugal
 
@@ -160,22 +163,27 @@ Regiones, Tempranillo, Albariño y términos de crianza españoles
 - **4.4.1 España** (Intermedio): Describe las principales regiones vitivinícolas de España y lo que producen.
 - **4.4.2 Tempranillo** (Intermedio): Reconoce el Tempranillo y dónde se cultiva.
 - **4.4.3 Términos españoles de crianza** (Intermedio): Explica Crianza, Reserva y Gran Reserva.
-- **4.4.4 Albariño** (Intermedio): Reconoce el Albariño y dónde se cultiva.
-- **4.4.5 Verdejo, Viura, Xarel·lo, Graciano, Mencía, Godello y Bobal** (Avanzado): Reconoce las otras uvas principales de España y las regiones que las definen, desde el Verdejo de Rueda hasta el Bobal de Utiel-Requena.
-- **4.4.6 Portugal** (Avanzado): Describe las principales regiones y uvas de vinos de mesa de Portugal.
-- **4.4.7 Verdelho, Malvasia y Tinta Barroca / Tinto Cão** (Avanzado): Reconoce el Verdelho y Malvasia de Madeira y dos de las uvas de Oporto del Douro.
+- **4.4.4 El norte de España más allá de Rioja** (Avanzado): Explica cómo la altitud, la lluvia, los suelos, la edad de las viñas y los rendimientos permitidos determinan el estilo y el precio de los vinos de Calatayud, Cariñena, Penedès, Toro, Rueda, Bierzo y el Vino de la Tierra de Castilla y León.
+- **4.4.5 España central y del sureste, y los Vinos de Pago** (Avanzado): Explica cómo un clima cálido y seco, la elección de la uva y las normas de rendimiento fijan el estilo y el precio de los vinos de La Mancha, Valdepeñas, Valencia, Jumilla y Yecla, y describe lo que exige un Vino de Pago.
+- **4.4.6 Albariño** (Intermedio): Reconoce el Albariño y dónde se cultiva.
+- **4.4.7 Verdejo, Viura, Xarel·lo, Graciano, Mencía, Godello y Bobal** (Avanzado): Reconoce las otras uvas principales de España y las regiones que las definen, desde el Verdejo de Rueda hasta el Bobal de Utiel-Requena.
+- **4.4.8 Portugal** (Avanzado): Describe las principales regiones y uvas de vinos de mesa de Portugal.
+- **4.4.9 Portugal: Dão, Bairrada, Lisboa y Alentejo** (Avanzado): Describe las categorías DOC y Vinho Regional de Portugal, y explica cómo las montañas, el Atlántico, el calor y el riego determinan los vinos del Dão, Bairrada, Lisboa y Alentejo.
+- **4.4.10 Verdelho, Malvasia y Tinta Barroca / Tinto Cão** (Avanzado): Reconoce el Verdelho y Malvasia de Madeira y dos de las uvas de Oporto del Douro.
 
 ### 4.5 Alemania, Austria y Hungría
 
 Regiones, etiquetado alemán y Furmint
 
 - **4.5.1 Alemania y sus etiquetas** (Intermedio): Describe las regiones de Alemania y aprende a leer una etiqueta de vino alemán.
-- **4.5.2 Pinot Blanc, Müller-Thurgau y Silvaner** (Avanzado): Reconoce las otras uvas blancas de Alemania y dónde destaca cada una.
-- **4.5.3 Austria** (Avanzado): Describe las principales regiones y uvas de Austria.
-- **4.5.4 Grüner Veltliner** (Avanzado): Reconoce el Grüner Veltliner, el blanco característico de Austria.
-- **4.5.5 Hungría y Tokaj** (Intermedio): Describe cómo se elabora el Tokaji Aszú con Furmint botritizada, cómo indica su etiqueta el dulzor y cómo sabe.
-- **4.5.6 Tokaj más allá del Aszú** (Avanzado): Explica cómo se delimitó Tokaj y cómo se elaboran su Szamorodni, su Eszencia y su Furmint seco.
-- **4.5.7 Furmint** (Intermedio): Reconoce la Furmint y compárala con las demás uvas blancas de la lección.
+- **4.5.2 Nahe, Rheinhessen, Pfalz, Baden y Franken** (Avanzado): Explica cómo el clima, los suelos, las uvas y la estructura del Nahe, Rheinhessen, el Pfalz, Baden y Franken determinan el estilo, la calidad y el precio de sus vinos.
+- **4.5.3 Pinot Blanc, Müller-Thurgau y Silvaner** (Avanzado): Reconoce las otras uvas blancas de Alemania y dónde destaca cada una.
+- **4.5.4 Austria** (Avanzado): Describe las principales regiones y uvas de Austria.
+- **4.5.5 Weinviertel y Burgenland** (Avanzado): Compara el Grüner Veltliner del Weinviertel con los tintos y los vinos dulces de Burgenland, y explica cada estilo a partir del clima, el suelo y las normas de las DAC.
+- **4.5.6 Grüner Veltliner** (Avanzado): Reconoce el Grüner Veltliner, el blanco característico de Austria.
+- **4.5.7 Hungría y Tokaj** (Intermedio): Describe cómo se elabora el Tokaji Aszú con Furmint botritizada, cómo indica su etiqueta el dulzor y cómo sabe.
+- **4.5.8 Tokaj más allá del Aszú** (Avanzado): Explica cómo se delimitó Tokaj y cómo se elaboran su Szamorodni, su Eszencia y su Furmint seco.
+- **4.5.9 Furmint** (Intermedio): Reconoce la Furmint y compárala con las demás uvas blancas de la lección.
 
 ### 4.6 Grecia
 

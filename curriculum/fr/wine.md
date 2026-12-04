@@ -147,11 +147,14 @@ Régions et cépages, du Piémont au sud
 
 - **4.3.1 Les régions viticoles d’Italie** (Intermédiaire): Nommez les principales régions viticoles d’Italie et ce que chacune produit.
 - **4.3.2 L’Italie en profondeur** (Intermédiaire): Décrivez les principales régions, cépages et classifications de l’Italie.
-- **4.3.3 Sangiovese** (Intermédiaire): Identifiez le sangiovese et les vins qu’il produit en Toscane.
-- **4.3.4 Nebbiolo, barbera, corvina et montepulciano** (Intermédiaire): Identifiez les autres principaux cépages rouges d’Italie et comparez-les.
-- **4.3.5 Aglianico, Nerello Mascalese, Lambrusco, Lagrein et Sagrantino** (Avancé): Reconnaissez cinq autres rouges italiens, des pétillants du Lambrusco aux tanins du Sagrantino, et où chacun est cultivé.
-- **4.3.6 Garganega, fiano, verdicchio et cortese** (Intermédiaire): Identifiez les principaux cépages blancs d’Italie et comparez-les.
-- **4.3.7 Arneis et Falanghina / Greco** (Avancé): Reconnaissez l’Arneis du Piémont et la Falanghina et le Greco de Campanie.
+- **4.3.3 L’Italie du Nord en détail** (Avancé): Expliquez en quoi l’altitude, l’abri des Alpes, les sols de coteau et de plaine, les rendements et les règles des DOC et IGT façonnent le style et le prix des vins du Haut-Adige, du Trentin, du Collio, du Friuli Grave et des zones classiques de Soave et de Valpolicella.
+- **4.3.4 L’Italie centrale en détail** (Avancé): Expliquez en quoi les brises marines, la diversité des sols, les sites de colline, les terrains volcaniques, les rendements et la réputation façonnent le style et le prix du Bolgheri, du Vino Nobile di Montepulciano, de l’Orvieto et du Frascati.
+- **4.3.5 L’Italie du Sud en détail** (Avancé): Expliquez en quoi l’altitude, les sols volcaniques, la chaleur, les cépages tardifs et le système des DOC et IGT siciliennes et des Pouilles façonnent le style et le prix du Taurasi, du Greco di Tufo, de l’Aglianico del Vulture, des rouges des Pouilles, de la DOC Sicilia, des Terre Siciliane et de l’Etna.
+- **4.3.6 Sangiovese** (Intermédiaire): Identifiez le sangiovese et les vins qu’il produit en Toscane.
+- **4.3.7 Nebbiolo, barbera, corvina et montepulciano** (Intermédiaire): Identifiez les autres principaux cépages rouges d’Italie et comparez-les.
+- **4.3.8 Aglianico, Nerello Mascalese, Lambrusco, Lagrein et Sagrantino** (Avancé): Reconnaissez cinq autres rouges italiens, des pétillants du Lambrusco aux tanins du Sagrantino, et où chacun est cultivé.
+- **4.3.9 Garganega, fiano, verdicchio et cortese** (Intermédiaire): Identifiez les principaux cépages blancs d’Italie et comparez-les.
+- **4.3.10 Arneis et Falanghina / Greco** (Avancé): Reconnaissez l’Arneis du Piémont et la Falanghina et le Greco de Campanie.
 
 ### 4.4 Espagne et Portugal
 
@@ -160,22 +163,27 @@ Régions, tempranillo, albariño et mentions de vieillissement espagnoles
 - **4.4.1 L’Espagne** (Intermédiaire): Décrivez les principales régions viticoles d’Espagne et ce qu’elles produisent.
 - **4.4.2 Tempranillo** (Intermédiaire): Identifiez le tempranillo et ses zones de culture.
 - **4.4.3 Les mentions d’élevage espagnoles** (Intermédiaire): Expliquez les mentions Crianza, Reserva et Gran Reserva.
-- **4.4.4 Albariño** (Intermédiaire): Identifiez l’albariño et ses zones de culture.
-- **4.4.5 Verdejo, Viura, Xarel·lo, Graciano, Mencía, Godello et Bobal** (Avancé): Reconnaissez les autres principaux cépages espagnols et les régions qu’ils définissent, du Verdejo de Rueda au Bobal d’Utiel-Requena.
-- **4.4.6 Le Portugal** (Avancé): Décrivez les principales régions et cépages des vins tranquilles du Portugal.
-- **4.4.7 Verdelho, Malvasia et Tinta Barroca / Tinto Cão** (Avancé): Reconnaissez le Verdelho et la Malvasia de Madère et deux des cépages de Porto de la Vallée du Douro.
+- **4.4.4 Le nord de l’Espagne au-delà de la Rioja** (Avancé): Expliquez en quoi l’altitude, les précipitations, les sols, l’âge des vignes et les rendements autorisés façonnent le style et le prix des vins de Calatayud, de Cariñena, du Penedès, de Toro, de Rueda, du Bierzo et du Vino de la Tierra de Castilla y León.
+- **4.4.5 L’Espagne centrale et du Sud-Est, et les Vinos de Pago** (Avancé): Expliquez en quoi un climat chaud et sec, le choix des cépages et les règles de rendement déterminent le style et le prix des vins de La Mancha, de Valdepeñas, de Valence, de Jumilla et de Yecla, et décrivez ce qu’exige un Vino de Pago.
+- **4.4.6 Albariño** (Intermédiaire): Identifiez l’albariño et ses zones de culture.
+- **4.4.7 Verdejo, Viura, Xarel·lo, Graciano, Mencía, Godello et Bobal** (Avancé): Reconnaissez les autres principaux cépages espagnols et les régions qu’ils définissent, du Verdejo de Rueda au Bobal d’Utiel-Requena.
+- **4.4.8 Le Portugal** (Avancé): Décrivez les principales régions et cépages des vins tranquilles du Portugal.
+- **4.4.9 Le Portugal : Dão, Bairrada, Lisboa et Alentejo** (Avancé): Décrivez les catégories DOC et Vinho Regional du Portugal, et expliquez en quoi les montagnes, l’Atlantique, la chaleur et l’irrigation façonnent les vins du Dão, de la Bairrada, de Lisboa et de l’Alentejo.
+- **4.4.10 Verdelho, Malvasia et Tinta Barroca / Tinto Cão** (Avancé): Reconnaissez le Verdelho et la Malvasia de Madère et deux des cépages de Porto de la Vallée du Douro.
 
 ### 4.5 Allemagne, Autriche et Hongrie
 
 Régions, étiquetage allemand et furmint
 
 - **4.5.1 L’Allemagne et ses étiquettes** (Intermédiaire): Décrivez les régions d’Allemagne et sachez lire une étiquette de vin allemand.
-- **4.5.2 Pinot Blanc, Müller-Thurgau et Silvaner** (Avancé): Reconnaissez les autres cépages blancs allemands et où chacun excelle.
-- **4.5.3 L’Autriche** (Avancé): Décrivez les principales régions et cépages d’Autriche.
-- **4.5.4 Grüner Veltliner** (Avancé): Reconnaissez le Grüner Veltliner, le blanc emblématique de l’Autriche.
-- **4.5.5 La Hongrie et Tokaj** (Intermédiaire): Décrivez comment le Tokaji Aszú naît du Furmint botrytisé, comment son étiquette indique sa douceur et quel goût il a.
-- **4.5.6 Tokaj au-delà de l’Aszú** (Avancé): Expliquez comment Tokaj a été délimité et comment y sont élaborés le Szamorodni, l’Eszencia et le Furmint sec.
-- **4.5.7 Furmint** (Intermédiaire): Reconnaissez le Furmint et comparez-le aux autres cépages blancs de la leçon.
+- **4.5.2 Nahe, Rheinhessen, Palatinat, Bade et Franken** (Avancé): Expliquez en quoi le climat, les sols, les cépages et la structure de la Nahe, de la Rheinhessen, du Palatinat, du Bade et du Franken façonnent le style, la qualité et le prix de leurs vins.
+- **4.5.3 Pinot Blanc, Müller-Thurgau et Silvaner** (Avancé): Reconnaissez les autres cépages blancs allemands et où chacun excelle.
+- **4.5.4 L’Autriche** (Avancé): Décrivez les principales régions et cépages d’Autriche.
+- **4.5.5 Weinviertel et Burgenland** (Avancé): Comparez le Grüner Veltliner du Weinviertel avec les rouges et les vins doux du Burgenland, en expliquant chaque style par le climat, le sol et les règles des DAC.
+- **4.5.6 Grüner Veltliner** (Avancé): Reconnaissez le Grüner Veltliner, le blanc emblématique de l’Autriche.
+- **4.5.7 La Hongrie et Tokaj** (Intermédiaire): Décrivez comment le Tokaji Aszú naît du Furmint botrytisé, comment son étiquette indique sa douceur et quel goût il a.
+- **4.5.8 Tokaj au-delà de l’Aszú** (Avancé): Expliquez comment Tokaj a été délimité et comment y sont élaborés le Szamorodni, l’Eszencia et le Furmint sec.
+- **4.5.9 Furmint** (Intermédiaire): Reconnaissez le Furmint et comparez-le aux autres cépages blancs de la leçon.
 
 ### 4.6 Grèce
 
