@@ -136,6 +136,10 @@ Régions et cépages, de Bordeaux au Rhône
 - **4.2.6 Chenin Blanc, Viognier, Gewurztraminer et Sémillon** (Intermédiaire): Reconnaissez le Chenin Blanc, le Viognier, le Gewurztraminer et le Sémillon et sachez où ils sont cultivés.
 - **4.2.7 Marsanne / Roussanne et Melon de Bourgogne** (Avancé): Reconnaissez la paire de blancs de la Vallée du Rhône Nord et le Melon de Bourgogne, le cépage du Muscadet.
 - **4.2.8 Petit Verdot, Cinsault et Trousseau / Poulsard** (Avancé): Reconnaissez trois autres rouges français : le Petit Verdot de Bordeaux, le Cinsault du sud et le Trousseau et Poulsard du Jura.
+- **4.2.9 La Bourgogne au-delà de la Côte d’Or** (Avancé): Expliquez en quoi l’altitude, le site, le sol, les rendements et la réputation distinguent, par leur style et leur prix, les vins des Hautes Côtes, de la Côte Chalonnaise, du Mâconnais et du Beaujolais de ceux de la Côte d’Or.
+- **4.2.10 La Loire en détail** (Avancé): Expliquez en quoi le gradient climatique de la Loire, ses sols et les variations entre millésimes façonnent les styles du Muscadet, de l’Anjou-Saumur, de la Touraine et du Centre-Loire.
+- **4.2.11 Le Rhône en détail** (Avancé): Expliquez en quoi le climat, la pente, les sols et les règles des appellations façonnent le style et le prix des vins du Rhône septentrional et du Rhône méridional.
+- **4.2.12 Le Sud-Ouest et le Sud de la France en détail** (Avancé): Expliquez en quoi les climats atlantique et méditerranéen, les cépages locaux et les modèles de l’IGP et de l’appellation façonnent le style et le prix des vins du Sud-Ouest, du Languedoc-Roussillon et de Bandol.
 
 ### 4.3 Italie
 

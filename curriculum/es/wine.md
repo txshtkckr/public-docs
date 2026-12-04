@@ -136,6 +136,10 @@ Regiones y uvas, de Burdeos al Ródano
 - **4.2.6 Chenin Blanc, Viognier, Gewürztraminer y Semillon** (Intermedio): Reconoce el Chenin Blanc, el Viognier, el Gewürztraminer y el Semillon y dónde se cultivan.
 - **4.2.7 Marsanne / Roussanne y Melon de Bourgogne** (Avanzado): Reconoce el dúo de blancos del Ródano septentrional y el Melon de Bourgogne, la uva de Muscadet.
 - **4.2.8 Petit Verdot, Cinsault y Trousseau / Poulsard** (Avanzado): Reconoce tres tintos franceses más: el Petit Verdot de Burdeos, el Cinsault del sur y el Trousseau y Poulsard del Jura.
+- **4.2.9 Borgoña más allá de la Côte d’Or** (Avanzado): Explica cómo la altitud, el pago, el suelo, los rendimientos y la reputación hacen que los vinos de las Hautes Côtes, la Côte Chalonnaise, el Mâconnais y Beaujolais difieran en estilo y precio de los de la Côte d’Or.
+- **4.2.10 El Loira en profundidad** (Avanzado): Explica cómo el gradiente climático del Loira, sus suelos y la variación entre añadas determinan los estilos de Muscadet, Anjou-Saumur, Touraine y los Viñedos del Centro.
+- **4.2.11 El Ródano en profundidad** (Avanzado): Explica cómo el clima, la pendiente, los suelos y las normas de las denominaciones determinan el estilo y el precio de los vinos del Ródano Norte y del Ródano Sur.
+- **4.2.12 El Suroeste de Francia y el Sur en profundidad** (Avanzado): Explica cómo los climas atlántico y mediterráneo, las uvas locales y los modelos de IGP y de denominación determinan el estilo y el precio de los vinos del Suroeste de Francia, Languedoc-Rosellón y Bandol.
 
 ### 4.3 Italia
 

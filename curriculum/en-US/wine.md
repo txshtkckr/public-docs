@@ -136,6 +136,10 @@ Regions and grapes, from Bordeaux to the Rhône
 - **4.2.6 Chenin Blanc, Viognier, Gewürztraminer and Semillon** (Intermediate): Recognize Chenin Blanc, Viognier, Gewürztraminer and Semillon and where they grow.
 - **4.2.7 Marsanne / Roussanne and Melon de Bourgogne** (Advanced): Recognize the Northern Rhône’s white pair and Melon de Bourgogne, the grape of Muscadet.
 - **4.2.8 Petit Verdot, Cinsault and Trousseau / Poulsard** (Advanced): Recognize three more French reds: Bordeaux’s Petit Verdot, Cinsault from the south and the Jura’s Trousseau and Poulsard.
+- **4.2.9 Burgundy beyond the Côte d’Or** (Advanced): Explain how altitude, site, soil, yields, and reputation make the wines of the Hautes Côtes, the Côte Chalonnaise, the Mâconnais, and Beaujolais differ in style and price from those of the Côte d’Or.
+- **4.2.10 The Loire in depth** (Advanced): Explain how the Loire’s climate gradient, soils, and vintage variation shape the styles of Muscadet, Anjou-Saumur, Touraine, and the Central Vineyards.
+- **4.2.11 The Rhône in depth** (Advanced): Explain how climate, slope, soils, and appellation rules shape the style and price of Northern and Southern Rhône wines.
+- **4.2.12 South West France and the South in depth** (Advanced): Explain how Atlantic and Mediterranean climates, local grapes, and the IGP and appellation models shape the style and price of wines from South West France, Languedoc-Roussillon, and Bandol.
 
 ### 4.3 Italy
 

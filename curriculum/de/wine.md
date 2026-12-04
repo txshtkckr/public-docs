@@ -136,6 +136,10 @@ Regionen und Rebsorten von Bordeaux bis zur Rhône
 - **4.2.6 Chenin Blanc, Viognier, Gewürztraminer und Semillon** (Mittelstufe): Erkenne Chenin Blanc, Viognier, Gewürztraminer und Semillon und wisse, wo sie angebaut werden.
 - **4.2.7 Marsanne / Roussanne und Melon de Bourgogne** (Oberstufe): Erkenne das weiße Paar der Nordrhoˆne und Melon de Bourgogne, die Traube von Muscadet.
 - **4.2.8 Petit Verdot, Cinsault und Trousseau / Poulsard** (Oberstufe): Erkenne drei weitere französische Rotweine: Petit Verdot aus Bordeaux, Cinsault aus dem Süden und Trousseau und Poulsard aus dem Jura.
+- **4.2.9 Burgund jenseits der Côte d’Or** (Oberstufe): Erkläre, wie Höhenlage, Lage, Boden, Erträge und Ruf die Weine der Hautes Côtes, der Côte Chalonnaise, des Mâconnais und des Beaujolais in Stil und Preis von denen der Côte d’Or unterscheiden.
+- **4.2.10 Die Loire im Detail** (Oberstufe): Erkläre, wie das Klimagefälle der Loire, ihre Böden und die Jahrgangsschwankungen die Stile von Muscadet, Anjou-Saumur, Touraine und den Weinbergen der Mitte prägen.
+- **4.2.11 Die Rhône im Detail** (Oberstufe): Erkläre, wie Klima, Hanglage, Böden und Appellationsregeln Stil und Preis der Weine der nördlichen und südlichen Rhône prägen.
+- **4.2.12 Südwestfrankreich und der Süden im Detail** (Oberstufe): Erkläre, wie atlantisches und mediterranes Klima, lokale Rebsorten sowie das IGP- und das Appellationsmodell Stil und Preis der Weine aus Südwestfrankreich, Languedoc-Roussillon und Bandol prägen.
 
 ### 4.3 Italien
 

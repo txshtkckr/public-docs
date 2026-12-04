@@ -136,6 +136,10 @@ Regiões e uvas, de Bordeaux ao Rhône
 - **4.2.6 Chenin Blanc, Viognier, Gewürztraminer e Semillon** (Intermediário): Reconheça as uvas Chenin Blanc, Viognier, Gewürztraminer e Semillon e onde são cultivadas.
 - **4.2.7 Marsanne / Roussanne e Melon de Bourgogne** (Avançado): Identifique o casal de brancos do Vale do Rhône Setentrional e a Melon de Bourgogne, a uva de Muscadet.
 - **4.2.8 Petit Verdot, Cinsault e Trousseau / Poulsard** (Avançado): Identifique três tintos franceses a mais: o Petit Verdot de Bordeaux, a Cinsault do sul e a Trousseau e Poulsard da Jura.
+- **4.2.9 A Borgonha além da Côte d’Or** (Avançado): Explique como altitude, local, solo, rendimentos e reputação fazem os vinhos das Hautes Côtes, da Côte Chalonnaise, do Mâconnais e do Beaujolais diferirem em estilo e preço dos da Côte d’Or.
+- **4.2.10 O Loire em profundidade** (Avançado): Explique como o gradiente climático, os solos e a variação entre safras do Loire moldam os estilos de Muscadet, Anjou-Saumur, Touraine e dos vinhedos do centro.
+- **4.2.11 O Rhône em profundidade** (Avançado): Explique como clima, encosta, solos e regras das denominações moldam o estilo e o preço dos vinhos do Rhône Setentrional e Meridional.
+- **4.2.12 O Sudoeste da França e o Sul em profundidade** (Avançado): Explique como os climas atlântico e mediterrâneo, as uvas locais e os modelos de IGP e de denominação moldam o estilo e o preço dos vinhos do Sudoeste da França, do Languedoc-Roussillon e de Bandol.
 
 ### 4.3 Itália
 

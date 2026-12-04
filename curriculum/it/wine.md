@@ -136,6 +136,10 @@ Regioni e vitigni, da Bordeaux al Rodano
 - **4.2.6 Chenin Blanc, Viognier, Gewürztraminer e Semillon** (Intermedio): Riconosci lo Chenin Blanc, il Viognier, il Gewürztraminer e il Semillon e sappi dove si coltivano.
 - **4.2.7 Marsanne / Roussanne e Melone di Borgogna** (Avanzato): Riconosci la coppia di bianchi della Vallée du Rhône Settentrionale e il Melone di Borgogna, l’uva di Muscadet.
 - **4.2.8 Petit Verdot, Cinsault e Trousseau / Poulsard** (Avanzato): Riconosci altri tre rossi francesi: il Petit Verdot del Bordeaux, il Cinsault del sud e il Trousseau e il Poulsard del Giura.
+- **4.2.9 La Borgogna oltre la Côte d’Or** (Avanzato): Spiega come altitudine, sito, suolo, rese e reputazione rendano i vini delle Hautes Côtes, della Côte Chalonnaise, del Mâconnais e del Beaujolais diversi per stile e prezzo da quelli della Côte d’Or.
+- **4.2.10 La Loira in profondità** (Avanzato): Spiega come il gradiente climatico, i suoli e la variabilità delle annate della Loira determinino gli stili di Muscadet, Anjou-Saumur, Touraine e dei vigneti del Centro.
+- **4.2.11 Il Rodano in profondità** (Avanzato): Spiega come clima, pendenza, suoli e regole delle denominazioni determinino lo stile e il prezzo dei vini del Rodano settentrionale e meridionale.
+- **4.2.12 La Francia sud-occidentale e il Sud in profondità** (Avanzato): Spiega come i climi atlantico e mediterraneo, le uve locali e i modelli dell’IGP e delle denominazioni determinino lo stile e il prezzo dei vini della Francia sud-occidentale, della Linguadoca-Rossiglione e di Bandol.
 
 ### 4.3 Italia
 
