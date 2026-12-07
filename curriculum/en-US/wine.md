@@ -90,6 +90,9 @@ The traditional and tank methods, Champagne and Prosecco
 - **3.6.3 Champagne and sparkling label terms** (Intermediate): Read a sparkling wine label: sweetness levels, vintage and producer terms.
 - **3.6.4 Reserve wines, dosage and lees aging** (Advanced): Explain how reserve wines, dosage and lees aging shape Champagne.
 - **3.6.5 Prosecco and Franciacorta** (Advanced): Distinguish Prosecco DOCG from DOC, and explain Franciacorta.
+- **3.6.6 Other ways to make sparkling wine** (Advanced): Describe the steps of the ancestral, transfer, tank, and Asti methods and of carbonation, and explain why each suits its grapes and price point.
+- **3.6.7 Sparkling wines of Europe beyond Champagne** (Advanced): Explain how grapes, minimum lees aging, production method, and scale shape the style and price of Crémant, Saumur and Vouvray sparkling, Cava’s Guarda and Guarda Superior tiers, German and Austrian Sekt, and English sparkling wine.
+- **3.6.8 New World traditional-method sparkling** (Advanced): Explain how latitude, altitude, and fog let Tasmania, the Yarra Valley, the Adelaide Hills, Marlborough, Anderson Valley, Carneros, and the Cap Classique producers grow high-acid base wine for traditional-method sparkling, and how lees time and hand harvesting shape its price.
 
 ### 3.7 Sweet and fortified wines
 
@@ -102,6 +105,8 @@ Sweet wines, Port, Sherry and Madeira
 - **3.7.5 Solera and flor** (Advanced): Explain how the solera and flor shape Sherry.
 - **3.7.6 Madeira and Vin Doux Naturel** (Advanced): Explain how Madeira and Vin Doux Naturel are made.
 - **3.7.7 Madeira: estufagem and canteiro** (Advanced): Compare Madeira’s estufagem and canteiro aging.
+- **3.7.8 Port in depth** (Advanced): Explain how the Douro’s three subregions, its schist terraces, the benefício, rapid extraction and fortification, and oxidative or reductive maturation shape the style, categories, and price of Port, including Reserve Tawny, declared Vintage, Single Quinta Vintage, and Crusted.
+- **3.7.9 Fortified Muscats** (Advanced): Compare Rutherglen Muscat and Muscat de Beaumes-de-Venise, explaining how climate, grape, fortification, oxidative or protected aging, and the Rutherglen age tiers shape their color, flavor, sweetness, and price.
 
 ### 3.8 Wine chemistry
 

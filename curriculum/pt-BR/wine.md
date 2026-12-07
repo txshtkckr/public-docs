@@ -90,6 +90,9 @@ Métodos tradicional e de tanque, Champagne e Prosecco
 - **3.6.3 Champagne e termos de rótulo de espumantes** (Intermediário): Leia o rótulo de um espumante: níveis de doçura, safra e termos do produtor.
 - **3.6.4 Vinhos de reserva, dosagem e envelhecimento sobre as borras** (Avançado): Explique como os vinhos de reserva, a dosagem e o envelhecimento sobre as borras moldam o Champagne.
 - **3.6.5 Prosecco e Franciacorta** (Avançado): Diferencie o Prosecco DOCG do DOC e explique o Franciacorta.
+- **3.6.6 Outras formas de fazer vinho espumante** (Avançado): Descreva as etapas dos métodos ancestral, de transferência, Charmat e Asti e da carbonatação, e explique por que cada um convém às suas uvas e à sua faixa de preço.
+- **3.6.7 Vinhos espumantes da Europa além de Champagne** (Avançado): Explique como as uvas, o tempo mínimo sobre as borras, o método de produção e a escala moldam o estilo e o preço do Crémant, dos espumantes de Saumur e Vouvray, das categorias Guarda e Guarda Superior do Cava, do Sekt alemão e austríaco e do espumante inglês.
+- **3.6.8 Espumantes de método tradicional do Novo Mundo** (Avançado): Explique como a latitude, a altitude e a neblina permitem que a Tasmânia, o Yarra Valley, as Adelaide Hills, Marlborough, o Anderson Valley, Carneros e os produtores de Cap Classique produzam vinho base de alta acidez para espumantes de método tradicional, e como o tempo sobre as borras e a colheita manual moldam seu preço.
 
 ### 3.7 Vinhos doces e fortificados
 
@@ -102,6 +105,8 @@ Vinhos doces, Porto, Jerez e Madeira
 - **3.7.5 Solera e flor** (Avançado): Explique como a solera e a flor moldam o Xerez.
 - **3.7.6 Madeira e Vin Doux Naturel** (Avançado): Explique como o Madeira e o Vin Doux Naturel são feitos.
 - **3.7.7 Madeira: estufagem e canteiro** (Avançado): Compare o estufagem e o envelhecimento em canteiro da Madeira.
+- **3.7.8 O vinho do Porto em profundidade** (Avançado): Explique como as três sub-regiões do Douro, seus terraços de xisto, o benefício, a extração e a fortificação rápidas e a maturação oxidativa ou redutiva moldam o estilo, as categorias e o preço do vinho do Porto, incluindo Reserve Tawny, Vintage declarado, Single Quinta Vintage e Crusted.
+- **3.7.9 Muscats fortificados** (Avançado): Compare o Rutherglen Muscat e o Muscat de Beaumes-de-Venise, explicando como o clima, a uva, a fortificação, o envelhecimento oxidativo ou protegido e os níveis de idade de Rutherglen moldam sua cor, sabor, doçura e preço.
 
 ### 3.8 Química do vinho
 

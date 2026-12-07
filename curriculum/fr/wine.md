@@ -90,6 +90,9 @@ Méthodes traditionnelle et en cuve close, Champagne et Prosecco
 - **3.6.3 Le champagne et les termes d’étiquette des vins effervescents** (Intermédiaire): Lisez l’étiquette d’un vin effervescent : niveaux de douceur, millésime et termes de producteur.
 - **3.6.4 Vins de réserve, dosage et élevage sur lies** (Avancé): Expliquez comment les vins de réserve, le dosage et l’élevage sur lies façonnent le champagne.
 - **3.6.5 Prosecco et Franciacorta** (Avancé): Distinguez le Prosecco DOCG du DOC, et expliquez le Franciacorta.
+- **3.6.6 D’autres façons d’élaborer un vin effervescent** (Avancé): Décrivez les étapes des méthodes ancestrale, par transfert, en cuve close et Asti, ainsi que de la gazéification, et expliquez pourquoi chacune convient à ses cépages et à son niveau de prix.
+- **3.6.7 Les vins effervescents d’Europe hors Champagne** (Avancé): Expliquez comment les cépages, la durée minimale d’élevage sur lies, la méthode d’élaboration et l’échelle de production façonnent le style et le prix du Crémant, des effervescents de Saumur et de Vouvray, des catégories Guarda et Guarda Superior du Cava, du Sekt allemand et autrichien et des effervescents anglais.
+- **3.6.8 Les effervescents de méthode traditionnelle du Nouveau Monde** (Avancé): Expliquez comment la latitude, l’altitude et le brouillard permettent à la Tasmanie, à la Yarra Valley, aux Adelaide Hills, à Marlborough, à l’Anderson Valley, à Carneros et aux producteurs de Cap Classique d’obtenir des vins de base très acides pour les effervescents de méthode traditionnelle, et comment la durée sur lies et la vendange manuelle en déterminent le prix.
 
 ### 3.7 Vins doux et fortifiés
 
@@ -102,6 +105,8 @@ Vins doux, porto, xérès et madère
 - **3.7.5 Solera et voile de flor** (Avancé): Expliquez comment la solera et le voile de flor façonnent le Xérès.
 - **3.7.6 Madère et Vin Doux Naturel** (Avancé): Expliquez comment le Madère et le Vin Doux Naturel sont élaborés.
 - **3.7.7 Madère : estufagem et canteiro** (Avancé): Comparez l’estufagem et l’élevage en canteiro du madère.
+- **3.7.8 Le Porto en détail** (Avancé): Expliquez comment les trois sous-régions du Douro, ses terrasses de schiste, le benefício, l’extraction rapide et le mutage, ainsi que l’élevage oxydatif ou réducteur, façonnent le style, les catégories et le prix du Porto, y compris le Reserve Tawny, le Vintage déclaré, le Single Quinta Vintage et le Crusted.
+- **3.7.9 Les Muscats fortifiés** (Avancé): Comparez le Rutherglen Muscat et le Muscat de Beaumes-de-Venise, en expliquant comment le climat, le cépage, le mutage, l’élevage oxydatif ou protégé et les niveaux d’âge de Rutherglen façonnent leur couleur, leurs arômes, leur douceur et leur prix.
 
 ### 3.8 Chimie du vin
 

@@ -90,6 +90,9 @@ Metodo classico e Martinotti, Champagne e Prosecco
 - **3.6.3 Champagne e termini da etichetta degli spumanti** (Intermedio): Leggi l’etichetta di uno spumante: livelli di dolcezza, annata e termini del produttore.
 - **3.6.4 Vini di riserva, dosaggio e affinamento sui lieviti** (Avanzato): Scopri come i vini di riserva, il dosaggio e l’affinamento sui lieviti plasmano lo Champagne.
 - **3.6.5 Prosecco e Franciacorta** (Avanzato): Distingui il Prosecco DOCG dal DOC e scopri la Franciacorta.
+- **3.6.6 Altri modi per fare lo spumante** (Avanzato): Descrivi le fasi del metodo ancestrale, del transfer, del metodo Charmat e del metodo Asti e della gassificazione, e spiega perché ciascuno si adatta alle sue uve e alla sua fascia di prezzo.
+- **3.6.7 Gli spumanti europei oltre lo Champagne** (Avanzato): Spiega come uve, affinamento minimo sulle fecce, metodo di produzione e scala determinano lo stile e il prezzo del Crémant, degli spumanti di Saumur e Vouvray, delle categorie Guarda e Guarda Superior del Cava, del Sekt tedesco e austriaco e dello spumante inglese.
+- **3.6.8 Lo spumante metodo classico del Nuovo Mondo** (Avanzato): Spiega come latitudine, altitudine e nebbia permettono alla Tasmania, alla Yarra Valley, alle Adelaide Hills, a Marlborough, alla Anderson Valley, al Carneros e ai produttori di Cap Classique di ottenere vini base ad alta acidità per lo spumante metodo classico, e come il tempo sulle fecce e la vendemmia a mano ne determinano il prezzo.
 
 ### 3.7 Vini dolci e fortificati
 
@@ -102,6 +105,8 @@ Vini dolci, Porto, Sherry e Madeira
 - **3.7.5 Solera e flor** (Avanzato): Scopri come la solera e il flor plasmano lo Sherry.
 - **3.7.6 Madeira e Vin Doux Naturel** (Avanzato): Scopri come si producono il Madeira e il Vin Doux Naturel.
 - **3.7.7 Madeira: estufagem e canteiro** (Avanzato): Confronta l’invecchiamento con estufagem e con il metodo canteiro del Madeira.
+- **3.7.8 Il Porto in profondità** (Avanzato): Spiega come le tre sottozone del Douro, i suoi terrazzamenti di scisto, il benefício, l’estrazione rapida e la fortificazione, e la maturazione ossidativa o riduttiva determinano lo stile, le categorie e il prezzo del Porto, compresi Reserve Tawny, Vintage dichiarato, Single Quinta Vintage e Crusted.
+- **3.7.9 I Muscat fortificati** (Avanzato): Confronta il Rutherglen Muscat e il Muscat de Beaumes-de-Venise, spiegando come clima, uva, fortificazione, invecchiamento ossidativo o protetto e i livelli d’età di Rutherglen determinano il loro colore, sapore, dolcezza e prezzo.
 
 ### 3.8 Chimica del vino
 

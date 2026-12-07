@@ -90,6 +90,9 @@ Traditionelle Methode und Tankgärung, Champagner und Prosecco
 - **3.6.3 Champagner und Schaumwein-Etikettenbegriffe** (Mittelstufe): Lies ein Schaumwein-Etikett: Süßegrade, Jahrgang und Erzeugerangaben.
 - **3.6.4 Reserveweine, Dosage und Hefelagerung** (Oberstufe): Erkläre, wie Reserveweine, Dosage und Hefelagerung den Champagner prägen.
 - **3.6.5 Prosecco und Franciacorta** (Oberstufe): Unterscheide Prosecco DOCG von DOC und erkläre Franciacorta.
+- **3.6.6 Weitere Wege zur Schaumweinherstellung** (Oberstufe): Beschreibe die Schritte der ancestralen Methode, der Transfermethode, des Tankgärverfahrens und der Asti-Methode sowie der Karbonisierung, und erkläre, warum jede davon zu ihren Rebsorten und ihrer Preisklasse passt.
+- **3.6.7 Schaumweine Europas jenseits der Champagne** (Oberstufe): Erkläre, wie Rebsorten, Mindestdauer der Hefelagerung, Herstellungsmethode und Größenordnung Stil und Preis von Crémant, Schaumwein aus Saumur und Vouvray, den Cava-Stufen Guarda und Guarda Superior, deutschem und österreichischem Sekt und englischem Schaumwein prägen.
+- **3.6.8 Schaumwein der Neuen Welt nach der traditionellen Methode** (Oberstufe): Erkläre, wie Breitengrad, Höhenlage und Nebel es Tasmanien, dem Yarra Valley, den Adelaide Hills, Marlborough, dem Anderson Valley, Carneros und den Cap-Classique-Erzeugern ermöglichen, säurereichen Grundwein für Schaumwein nach der traditionellen Methode zu erzeugen, und wie Hefelagerzeit und Handlese seinen Preis prägen.
 
 ### 3.7 Süßweine und aufgespritete Weine
 
@@ -102,6 +105,8 @@ Süßweine, Portwein, Sherry und Madeira
 - **3.7.5 Solera und Flor** (Oberstufe): Erkläre, wie Solera und Flor den Sherry prägen.
 - **3.7.6 Madeira und Vin Doux Naturel** (Oberstufe): Erkläre, wie Madeira und Vin Doux Naturel hergestellt werden.
 - **3.7.7 Madeira: Estufagem und Canteiro** (Oberstufe): Vergleiche die Reifeverfahren estufagem und canteiro bei Madeira.
+- **3.7.8 Port im Detail** (Oberstufe): Erkläre, wie die drei Subregionen des Douro, seine Schieferterrassen, der Benefício, die schnelle Extraktion und Aufspritung sowie die oxidative oder reduktive Reifung Stil, Kategorien und Preis von Port prägen, einschließlich Reserve Tawny, deklariertem Vintage, Single Quinta Vintage und Crusted.
+- **3.7.9 Aufgespritete Muscats** (Oberstufe): Vergleiche Rutherglen Muscat und Muscat de Beaumes-de-Venise und erkläre, wie Klima, Rebsorte, Aufspritung, oxidative oder geschützte Reifung und die Altersklassen von Rutherglen ihre Farbe, ihren Geschmack, ihre Süße und ihren Preis prägen.
 
 ### 3.8 Weinchemie
 

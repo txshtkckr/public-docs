@@ -90,6 +90,9 @@ Métodos tradicional y de tanque, Champagne y Prosecco
 - **3.6.3 Términos de etiqueta de Champagne y espumosos** (Intermedio): Lee una etiqueta de vino espumoso: niveles de dulzor, añada y términos del productor.
 - **3.6.4 Vinos reserva, dosage y crianza sobre lías** (Avanzado): Explica cómo los vinos reserva, el dosage y la crianza sobre lías moldean el Champagne.
 - **3.6.5 Prosecco y Franciacorta** (Avanzado): Distingue el Prosecco DOCG del DOC, y explica el Franciacorta.
+- **3.6.6 Otras formas de elaborar vino espumoso** (Avanzado): Describe los pasos de los métodos ancestral, de transferencia, en tanque y de Asti, y de la carbonatación, y explica por qué cada uno se adapta a sus uvas y a su nivel de precio.
+- **3.6.7 Vinos espumosos de Europa más allá de Champagne** (Avanzado): Explica cómo las uvas, la crianza mínima sobre lías, el método de elaboración y la escala determinan el estilo y el precio del Crémant, los espumosos de Saumur y Vouvray, los niveles Guarda y Guarda Superior del Cava, el Sekt alemán y austriaco, y el espumoso inglés.
+- **3.6.8 Espumosos de método tradicional del Nuevo Mundo** (Avanzado): Explica cómo la latitud, la altitud y la niebla permiten a Tasmania, el Yarra Valley, las Adelaide Hills, Marlborough, Anderson Valley, Carneros y los productores de Cap Classique obtener un vino base de acidez alta para espumosos de método tradicional, y cómo el tiempo sobre lías y la vendimia a mano determinan su precio.
 
 ### 3.7 Vinos dulces y fortificados
 
@@ -102,6 +105,8 @@ Vinos dulces, Oporto, Jerez y Madeira
 - **3.7.5 Solera y flor** (Avanzado): Explica cómo la solera y la flor moldean el Jerez.
 - **3.7.6 Madeira y Vino Dulce Natural** (Avanzado): Explica cómo se elaboran el Madeira y el Vino Dulce Natural.
 - **3.7.7 Madeira: estufagem y canteiro** (Avanzado): Compara el estufagem y el crianza en canteiro del Madeira.
+- **3.7.8 El Oporto en profundidad** (Avanzado): Explica cómo las tres subregiones del Duero, sus terrazas de esquisto, el benefício, la extracción rápida y la fortificación, y la crianza oxidativa o reductiva determinan el estilo, las categorías y el precio del Oporto, incluidos el Reserve Tawny, el Vintage declarado, el Single Quinta Vintage y el Crusted.
+- **3.7.9 Moscateles fortificados** (Avanzado): Compara el Rutherglen Muscat y el Muscat de Beaumes-de-Venise, y explica cómo el clima, la uva, la fortificación, la crianza oxidativa o protegida y los niveles de edad de Rutherglen determinan su color, sabor, dulzor y precio.
 
 ### 3.8 Química del vino
 
