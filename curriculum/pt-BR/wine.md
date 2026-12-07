@@ -17,7 +17,8 @@ A videira, o vinhedo e por que o lugar importa
 - **1.1.5 Manejo do vinhedo** (Intermediário): Descreva as principais decisões do viticultor ao longo do ano, da poda à colheita.
 - **1.1.6 Sistemas de condução e dossel vegetativo** (Avançado): Compare sistemas de condução e explique como o manejo do dossel vegetativo influencia o amadurecimento.
 - **1.1.7 Doenças da videira** (Avançado): Reconheça as principais doenças fúngicas, virais e bacterianas da videira e como os viticultores as combatem.
-- **1.1.8 Agricultura orgânica, biodinâmica e sustentável** (Avançado): Diferencie a viticultura orgânica, biodinâmica e sustentável e suas certificações.
+- **1.1.8 Riscos no vinhedo e proteção** (Avançado): Explique como geada, frio extremo de inverno, granizo, seca, animais, vírus, nutrição e chuva na colheita afetam o rendimento, a qualidade e o preço, e compare o custo e os limites das medidas que os viticultores usam contra cada um.
+- **1.1.9 Agricultura orgânica, biodinâmica e sustentável** (Avançado): Diferencie a viticultura orgânica, biodinâmica e sustentável e suas certificações.
 
 ## 2. Degustação
 
@@ -67,8 +68,9 @@ Estilos de branco, sur lie e degustação
 - **3.4.1 Vinificação branca: da prensagem ao engarrafamento** (Básico): Descreva como um vinho branco é feito, da prensagem e decantação até o engarrafamento.
 - **3.4.2 Moldando um vinho branco** (Intermediário): Explique como a fermentação, a conversão malolática e o contato com as borras moldam o estilo de um vinho branco.
 - **3.4.3 Clarificação e estabilização** (Avançado): Explique como um vinho branco é clarificado, estabilizado e filtrado antes do engarrafamento.
-- **3.4.4 Vinificação do rosé** (Básico): Descreva as formas de se fazer um rosé.
-- **3.4.5 Vinho laranja/âmbar** (Avançado): Explique como o vinho laranja é feito e qual é o seu sabor.
+- **3.4.4 Correções do mosto e estabilização** (Avançado): Explique por que e como os enólogos enriquecem, acidificam ou desacidificam o mosto, como a UE limita essas práticas por zona vitícola, e como a filtração de profundidade, de membrana e de fluxo cruzado, o dióxido de enxofre e o calor mantêm um vinho microbiologicamente estável, e o que cada um custa em estilo.
+- **3.4.5 Vinificação do rosé** (Básico): Descreva as formas de se fazer um rosé.
+- **3.4.6 Vinho laranja/âmbar** (Avançado): Explique como o vinho laranja é feito e qual é o seu sabor.
 
 ### 3.5 Castas brancas internacionalmente importantes
 

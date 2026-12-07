@@ -17,7 +17,8 @@ La vid, el viñedo y por qué importa el lugar
 - **1.1.5 Gestión del viñedo** (Intermedio): Describe las principales decisiones del viticultor a lo largo del año, desde la poda hasta la vendimia.
 - **1.1.6 Sistemas de conducción y el canopy** (Avanzado): Compara los sistemas de conducción y explica cómo la gestión del canopy influye en la maduración.
 - **1.1.7 Enfermedades de la vid** (Avanzado): Reconoce las principales enfermedades fúngicas, virales y bacterianas de la vid y cómo las combaten los viticultores.
-- **1.1.8 Agricultura orgánica, biodinámica y sostenible** (Avanzado): Distingue la viticultura orgánica, biodinámica y sostenible, y sus certificaciones.
+- **1.1.8 Amenazas en el viñedo y protección** (Avanzado): Explica cómo las heladas primaverales, el frío extremo del invierno, el granizo, la sequía, los animales, los virus, la nutrición y la lluvia en la vendimia afectan al rendimiento, la calidad y el precio, y compara el coste y los límites de las medidas que emplean los viticultores contra cada uno.
+- **1.1.9 Agricultura orgánica, biodinámica y sostenible** (Avanzado): Distingue la viticultura orgánica, biodinámica y sostenible, y sus certificaciones.
 
 ## 2. Cata
 
@@ -67,8 +68,9 @@ Estilos blancos, crianza sobre lías y cata
 - **3.4.1 Vinificación en blanco, del prensado al embotellado** (Básico): Describe cómo se elabora un vino blanco, desde el prensado y desfangado hasta el embotellado.
 - **3.4.2 Dando forma a un vino blanco** (Intermedio): Explica cómo la fermentación, la fermentación maloláctica y el contacto con las lías dan forma al estilo de un vino blanco.
 - **3.4.3 Clarificación y estabilización** (Avanzado): Explica cómo se clarifica, estabiliza y filtra un vino blanco antes del embotellado.
-- **3.4.4 Vinificación del rosado** (Básico): Describe las distintas formas de elaborar un rosado.
-- **3.4.5 Vino naranja/ámbar** (Avanzado): Explica cómo se elabora el vino naranja y a qué sabe.
+- **3.4.4 Ajustes del mosto y estabilización** (Avanzado): Explica por qué y cómo los enólogos enriquecen, acidifican o desacidifican el mosto, cómo la UE limita estas prácticas según la zona vitícola, y cómo la filtración en profundidad, por membrana y de flujo tangencial, el dióxido de azufre y el calor mantienen un vino microbiológicamente estable, y qué cuesta cada uno en estilo.
+- **3.4.5 Vinificación del rosado** (Básico): Describe las distintas formas de elaborar un rosado.
+- **3.4.6 Vino naranja/ámbar** (Avanzado): Explica cómo se elabora el vino naranja y a qué sabe.
 
 ### 3.5 Uvas blancas de importancia internacional
 

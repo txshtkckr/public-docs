@@ -17,7 +17,8 @@ La vite, il vigneto e perché il luogo conta
 - **1.1.5 Gestione del vigneto** (Intermedio): Descrivi le principali decisioni del viticoltore nel corso dell’anno, dalla potatura alla vendemmia.
 - **1.1.6 Sistemi di allevamento e chioma** (Avanzato): Confronta i sistemi di allevamento e spiega come la gestione della chioma influisce sulla maturazione.
 - **1.1.7 Malattie della vite** (Avanzato): Riconosci le principali malattie fungine, virali e batteriche della vite e come i viticoltori le combattono.
-- **1.1.8 Agricoltura biologica, biodinamica e sostenibile** (Avanzato): Distingui la viticoltura biologica, biodinamica e sostenibile e le relative certificazioni.
+- **1.1.8 Rischi del vigneto e protezione** (Avanzato): Spiega come gelate primaverili, gelo invernale, grandine, siccità, animali, virus, nutrizione e pioggia in vendemmia influiscono su resa, qualità e prezzo, e confronta il costo e i limiti delle misure che i viticoltori adottano contro ciascuno.
+- **1.1.9 Agricoltura biologica, biodinamica e sostenibile** (Avanzato): Distingui la viticoltura biologica, biodinamica e sostenibile e le relative certificazioni.
 
 ## 2. Degustazione
 
@@ -67,8 +68,9 @@ Stili bianchi, sur lie e degustazione
 - **3.4.1 La vinificazione in bianco, dalla pressatura all’imbottigliamento** (Base): Descrivi come si produce un vino bianco, dalla pressatura e decantazione all’imbottigliamento.
 - **3.4.2 Definire lo stile di un vino bianco** (Intermedio): Spiega come fermentazione, fermentazione malolattica e contatto sui lieviti definiscono lo stile di un vino bianco.
 - **3.4.3 Chiarifica e stabilizzazione** (Avanzato): Spiega come un vino bianco viene chiarificato, stabilizzato e filtrato prima dell’imbottigliamento.
-- **3.4.4 La vinificazione del rosato** (Base): Descrivi i diversi modi in cui si produce il vino rosato.
-- **3.4.5 Vino arancione/ambrato** (Avanzato): Spiega come si produce il vino arancione e che sapore ha.
+- **3.4.4 Correzioni del mosto e stabilizzazione** (Avanzato): Spiega perché e come i produttori arricchiscono, acidificano o disacidificano il mosto, come l’UE limita queste pratiche per zona viticola, e come la filtrazione di profondità, a membrana e tangenziale, l’anidride solforosa e il calore mantengono un vino microbiologicamente stabile, e che cosa costa ciascuna in termini di stile.
+- **3.4.5 La vinificazione del rosato** (Base): Descrivi i diversi modi in cui si produce il vino rosato.
+- **3.4.6 Vino arancione/ambrato** (Avanzato): Spiega come si produce il vino arancione e che sapore ha.
 
 ### 3.5 Vitigni bianchi di importanza internazionale
 

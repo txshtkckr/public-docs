@@ -17,7 +17,8 @@ The vine, the vineyard and why place matters
 - **1.1.5 Vineyard management** (Intermediate): Describe the grower’s main decisions through the year, from pruning to harvest.
 - **1.1.6 Training systems and the canopy** (Advanced): Compare training systems and explain how canopy management shapes ripening.
 - **1.1.7 Vine diseases** (Advanced): Recognise the main fungal, viral and bacterial vine diseases and how growers fight them.
-- **1.1.8 Organic, biodynamic and sustainable farming** (Advanced): Distinguish organic, biodynamic and sustainable viticulture and their certifications.
+- **1.1.8 Vineyard hazards and protection** (Advanced): Explain how frost, winter freeze, hail, drought, animals, viruses, nutrition, and rain at harvest affect yield, quality, and price, and compare the cost and limits of the measures growers use against each.
+- **1.1.9 Organic, biodynamic and sustainable farming** (Advanced): Distinguish organic, biodynamic and sustainable viticulture and their certifications.
 
 ## 2. Tasting
 
@@ -67,8 +68,9 @@ White styles, sur lie, and tasting
 - **3.4.1 White winemaking from pressing to bottle** (Basic): Describe how a white wine is made, from pressing and settling to bottling.
 - **3.4.2 Shaping a white wine** (Intermediate): Explain how fermentation, malolactic conversion, and lees contact shape a white wine’s style.
 - **3.4.3 Fining and stabilisation** (Advanced): Explain how a white wine is fined, stabilised, and filtered before bottling.
-- **3.4.4 Rosé winemaking** (Basic): Describe the ways rosé is made.
-- **3.4.5 Orange/amber wine** (Advanced): Explain how orange wine is made and how it tastes.
+- **3.4.4 Must adjustments and stabilisation** (Advanced): Explain why and how winemakers enrich, acidify, or deacidify must, how the EU limits these by wine-growing zone, and how depth, membrane, and cross-flow filtration, sulfur dioxide, and heat keep a wine microbiologically stable, with what each costs in style.
+- **3.4.5 Rosé winemaking** (Basic): Describe the ways rosé is made.
+- **3.4.6 Orange/amber wine** (Advanced): Explain how orange wine is made and how it tastes.
 
 ### 3.5 Internationally important white grapes
 

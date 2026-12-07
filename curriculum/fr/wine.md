@@ -17,7 +17,8 @@ La vigne, le vignoble et l’importance du lieu
 - **1.1.5 La gestion du vignoble** (Intermédiaire): Décrivez les principales décisions du vigneron au fil de l’année, de la taille aux vendanges.
 - **1.1.6 Modes de conduite et gestion du feuillage** (Avancé): Comparez les modes de conduite et expliquez comment la gestion du feuillage influence la maturation.
 - **1.1.7 Les maladies de la vigne** (Avancé): Reconnaissez les principales maladies fongiques, virales et bactériennes de la vigne et les moyens de lutte des vignerons.
-- **1.1.8 Agriculture biologique, biodynamique et durable** (Avancé): Distinguez la viticulture biologique, biodynamique et durable, ainsi que leurs certifications.
+- **1.1.8 Les aléas du vignoble et la protection des vignes** (Avancé): Expliquez comment le gel de printemps, le gel d’hiver, la grêle, la sécheresse, les animaux, les virus, la nutrition et la pluie aux vendanges influent sur le rendement, la qualité et le prix, et comparez le coût et les limites des mesures que les vignerons emploient contre chacun.
+- **1.1.9 Agriculture biologique, biodynamique et durable** (Avancé): Distinguez la viticulture biologique, biodynamique et durable, ainsi que leurs certifications.
 
 ## 2. La dégustation
 
@@ -67,8 +68,9 @@ Styles blancs, sur lie et dégustation
 - **3.4.1 La vinification en blanc, du pressurage à la mise en bouteille** (Basique): Décrivez comment un vin blanc est élaboré, du pressurage et du débourbage jusqu’à la mise en bouteille.
 - **3.4.2 Façonner un vin blanc** (Intermédiaire): Expliquez comment la fermentation, la fermentation malolactique et l’élevage sur lies façonnent le style d’un vin blanc.
 - **3.4.3 Collage et stabilisation** (Avancé): Expliquez comment un vin blanc est collé, stabilisé et filtré avant la mise en bouteille.
-- **3.4.4 La vinification du rosé** (Basique): Décrivez les différentes méthodes d’élaboration du rosé.
-- **3.4.5 Le vin orange/ambré** (Avancé): Expliquez comment le vin orange est élaboré et quel goût il a.
+- **3.4.4 Les corrections du moût et la stabilisation** (Avancé): Expliquez pourquoi et comment les vinificateurs enrichissent, acidifient ou désacidifient le moût, comment l’UE encadre ces pratiques selon la zone viticole, et comment la filtration en profondeur, sur membrane et tangentielle, le dioxyde de soufre et la chaleur assurent la stabilité microbiologique d’un vin, avec ce que chacun coûte en style.
+- **3.4.5 La vinification du rosé** (Basique): Décrivez les différentes méthodes d’élaboration du rosé.
+- **3.4.6 Le vin orange/ambré** (Avancé): Expliquez comment le vin orange est élaboré et quel goût il a.
 
 ### 3.5 Cépages blancs d’importance internationale
 

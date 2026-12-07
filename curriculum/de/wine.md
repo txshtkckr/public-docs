@@ -17,7 +17,8 @@ Die Rebe, der Weinberg und warum der Ort zählt
 - **1.1.5 Weinbergmanagement** (Mittelstufe): Beschreibe die wichtigsten Entscheidungen des Winzers im Jahresverlauf, vom Rebschnitt bis zur Lese.
 - **1.1.6 Erziehungssysteme und das Blätterdach** (Oberstufe): Vergleiche Erziehungssysteme und erkläre, wie die Laubwandpflege die Reifung beeinflusst.
 - **1.1.7 Rebkrankheiten** (Oberstufe): Erkenne die wichtigsten Pilz-, Virus- und Bakterienkrankheiten der Rebe und wie Winzer sie bekämpfen.
-- **1.1.8 Biologischer, biodynamischer und nachhaltiger Anbau** (Oberstufe): Unterscheide biologischen, biodynamischen und nachhaltigen Weinbau sowie ihre Zertifizierungen.
+- **1.1.8 Gefahren im Weinberg und Schutzmaßnahmen** (Oberstufe): Erkläre, wie Spätfrost, Winterfrost, Hagel, Trockenheit, Tiere, Viren, Nährstoffversorgung und Regen zur Lese Ertrag, Qualität und Preis beeinflussen, und vergleiche Kosten und Grenzen der Maßnahmen, die Winzer jeweils dagegen einsetzen.
+- **1.1.9 Biologischer, biodynamischer und nachhaltiger Anbau** (Oberstufe): Unterscheide biologischen, biodynamischen und nachhaltigen Weinbau sowie ihre Zertifizierungen.
 
 ## 2. Verkostung
 
@@ -67,8 +68,9 @@ Weiße Stile, Ausbau sur lie und Verkostung
 - **3.4.1 Weißweinherstellung von der Pressung bis zur Flasche** (Grundstufe): Beschreibe, wie ein Weißwein hergestellt wird, von Pressung und Vorklärung bis zur Abfüllung.
 - **3.4.2 Einen Weißwein formen** (Mittelstufe): Erkläre, wie Gärung, malolaktische Gärung und Hefekontakt den Stil eines Weißweins prägen.
 - **3.4.3 Schönung und Stabilisierung** (Oberstufe): Erkläre, wie ein Weißwein vor der Abfüllung geschönt, stabilisiert und filtriert wird.
-- **3.4.4 Roséweinherstellung** (Grundstufe): Beschreibe die verschiedenen Arten, Rosé herzustellen.
-- **3.4.5 Orange-/Amber-Wein** (Oberstufe): Erkläre, wie Orange Wine hergestellt wird und wie er schmeckt.
+- **3.4.4 Mostkorrekturen und Stabilisierung** (Oberstufe): Erkläre, warum und wie Winzer Most anreichern, säuern oder entsäuern, wie die EU dies nach Weinbauzonen begrenzt und wie Tiefen-, Membran- und Querstromfiltration, Schwefeldioxid und Hitze einen Wein mikrobiologisch stabil halten, und was jedes Verfahren den Stil kostet.
+- **3.4.5 Roséweinherstellung** (Grundstufe): Beschreibe die verschiedenen Arten, Rosé herzustellen.
+- **3.4.6 Orange-/Amber-Wein** (Oberstufe): Erkläre, wie Orange Wine hergestellt wird und wie er schmeckt.
 
 ### 3.5 International wichtige Weißweinsorten
 
