@@ -224,11 +224,16 @@ Bourgogne, Bordeaux, Champagne, Barolo, Rioja et Moselle
 
 - **4.9.1 Les États-Unis** (Intermédiaire): Décrivez les principales régions viticoles américaines.
 - **4.9.2 Règles d’étiquetage américaines** (Avancé): Expliquez les règles américaines pour indiquer le cépage, l’origine et le millésime sur l’étiquette.
-- **4.9.3 Zinfandel/Primitivo** (Intermédiaire): Reconnaissez le Zinfandel et le Primitivo et sachez où ils sont cultivés.
-- **4.9.4 Petite Sirah/Durif** (Avancé): Reconnaissez la Petite Sirah, le rouge noir de Californie, connu sous le nom de Durif en Australie.
-- **4.9.5 L’Argentine et le Malbec** (Intermédiaire): Décrivez les régions d’Argentine et reconnaissez le Malbec.
-- **4.9.6 Torrontés** (Avancé): Reconnaissez le Torrontés, le blanc aromatique de l’Argentine, à son meilleur en Salta.
-- **4.9.7 Le Chili et le Carmenère** (Intermédiaire): Décrivez les régions du Chili et reconnaissez le Carmenère.
+- **4.9.3 Les régions de Californie en détail** (Avancé): Expliquez en quoi le brouillard, la fraîcheur du Pacifique, l’altitude et le prix des raisins façonnent le style et le prix des vins des principales AVA de Californie.
+- **4.9.4 L’État de Washington, l’Oregon et New York** (Avancé): Comparez la manière dont l’ombre pluviométrique et l’irrigation dans l’État de Washington, un climat maritime frais en Oregon et l’effet modérateur des lacs à New York façonnent leurs vins.
+- **4.9.5 Le Canada et le vin de glace** (Avancé): Expliquez comment l’effet modérateur des lacs et les conditions désertiques façonnent les vins canadiens, et pourquoi le vin de glace est élaboré ainsi et coûte ce qu’il coûte.
+- **4.9.6 Zinfandel/Primitivo** (Intermédiaire): Reconnaissez le Zinfandel et le Primitivo et sachez où ils sont cultivés.
+- **4.9.7 Petite Sirah/Durif** (Avancé): Reconnaissez la Petite Sirah, le rouge noir de Californie, connu sous le nom de Durif en Australie.
+- **4.9.8 L’Argentine et le Malbec** (Intermédiaire): Décrivez les régions d’Argentine et reconnaissez le Malbec.
+- **4.9.9 L’Argentine en détail** (Avancé): Expliquez en quoi l’altitude, la latitude, l’irrigation par l’eau de fonte des neiges, l’air sec, les sols et le système des indications géographiques façonnent le style et le prix des vins de Mendoza (Luján de Cuyo, Maipú et la vallée de l’Uco), de Salta, de San Juan et de Patagonie.
+- **4.9.10 Torrontés** (Avancé): Reconnaissez le Torrontés, le blanc aromatique de l’Argentine, à son meilleur en Salta.
+- **4.9.11 Le Chili et le Carmenère** (Intermédiaire): Décrivez les régions du Chili et reconnaissez le Carmenère.
+- **4.9.12 Le Chili en détail** (Avancé): Expliquez en quoi le courant de Humboldt, la cordillère côtière, la fraîcheur andine, les précipitations et le système de dénominations, avec ses mentions Costa, Entre Cordilleras et Andes, façonnent le style et le prix des vins du Chili, de l’Elqui au Bío-Bío.
 
 ### 4.10 Australie, Nouvelle-Zélande et Afrique du Sud
 

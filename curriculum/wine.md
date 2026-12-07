@@ -224,11 +224,16 @@ USA, Argentina and Chile
 
 - **4.9.1 The United States** (Intermediate): Describe the main US wine regions.
 - **4.9.2 US label rules** (Advanced): Explain the US rules for naming a grape, place, and vintage on a label.
-- **4.9.3 Zinfandel/Primitivo** (Intermediate): Recognise Zinfandel and Primitivo and where they grow.
-- **4.9.4 Petite Sirah/Durif** (Advanced): Recognise Petite Sirah, California’s inky red, known as Durif in Australia.
-- **4.9.5 Argentina and Malbec** (Intermediate): Describe Argentina’s regions and recognise Malbec.
-- **4.9.6 Torrontés** (Advanced): Recognise Torrontés, Argentina’s aromatic white, at its best in Salta.
-- **4.9.7 Chile and Carmenère** (Intermediate): Describe Chile’s regions and recognise Carmenère.
+- **4.9.3 California’s regions in depth** (Advanced): Explain how fog, Pacific cooling, elevation, and the price of grapes shape the style and price of wines from California’s main AVAs.
+- **4.9.4 Washington, Oregon, and New York** (Advanced): Compare how rain shadow and irrigation in Washington, a cool maritime climate in Oregon, and lake moderation in New York shape their wines.
+- **4.9.5 Canada and Icewine** (Advanced): Explain how lake moderation and desert conditions shape Canadian wines, and why Icewine is made as it is and costs what it does.
+- **4.9.6 Zinfandel/Primitivo** (Intermediate): Recognise Zinfandel and Primitivo and where they grow.
+- **4.9.7 Petite Sirah/Durif** (Advanced): Recognise Petite Sirah, California’s inky red, known as Durif in Australia.
+- **4.9.8 Argentina and Malbec** (Intermediate): Describe Argentina’s regions and recognise Malbec.
+- **4.9.9 Argentina in depth** (Advanced): Explain how altitude, latitude, snowmelt irrigation, dry air, soils, and the Geographical Indication system shape the style and price of the wines of Mendoza (Luján de Cuyo, Maipú, and the Uco Valley), Salta, San Juan, and Patagonia.
+- **4.9.10 Torrontés** (Advanced): Recognise Torrontés, Argentina’s aromatic white, at its best in Salta.
+- **4.9.11 Chile and Carmenère** (Intermediate): Describe Chile’s regions and recognise Carmenère.
+- **4.9.12 Chile in depth** (Advanced): Explain how the Humboldt Current, the coastal range, Andean cooling, rainfall, and the denomination system with its Costa, Entre Cordilleras, and Andes terms shape the style and price of Chile’s wines from Elqui to Bío-Bío.
 
 ### 4.10 Australia, New Zealand and South Africa
 

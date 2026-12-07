@@ -224,11 +224,16 @@ Stati Uniti, Argentina e Cile
 
 - **4.9.1 Gli Stati Uniti** (Intermedio): Descrivi le principali regioni vinicole statunitensi.
 - **4.9.2 Regole di etichettatura USA** (Avanzato): Spiega le regole statunitensi per indicare vitigno, origine e annata in etichetta.
-- **4.9.3 Zinfandel/Primitivo** (Intermedio): Riconosci lo Zinfandel e il Primitivo e sappi dove vengono coltivati.
-- **4.9.4 Petite Sirah/Durif** (Avanzato): Riconosci la Petite Sirah, il rosso scuro della California, conosciuto come Durif in Australia.
-- **4.9.5 Argentina e Malbec** (Intermedio): Descrivi le regioni dell’Argentina e riconosci il Malbec.
-- **4.9.6 Torrontés** (Avanzato): Riconosci il Torrontés, il bianco aromatico dell’Argentina, al suo meglio a Salta.
-- **4.9.7 Cile e Carmenère** (Intermedio): Descrivi le regioni del Cile e riconosci il Carmenère.
+- **4.9.3 Le regioni della California nel dettaglio** (Avanzato): Spiega come nebbia, raffrescamento del Pacifico, altitudine e prezzo delle uve determinano lo stile e il prezzo dei vini delle principali AVA della California.
+- **4.9.4 Washington, Oregon e New York** (Avanzato): Confronta come l’ombra pluviometrica e l’irrigazione nel Washington, il clima marittimo fresco dell’Oregon e l’effetto mitigatore dei laghi a New York determinano i loro vini.
+- **4.9.5 Il Canada e l’Icewine** (Avanzato): Spiega come l’effetto mitigatore dei laghi e le condizioni desertiche determinano i vini canadesi, e perché l’Icewine si produce in quel modo e costa quanto costa.
+- **4.9.6 Zinfandel/Primitivo** (Intermedio): Riconosci lo Zinfandel e il Primitivo e sappi dove vengono coltivati.
+- **4.9.7 Petite Sirah/Durif** (Avanzato): Riconosci la Petite Sirah, il rosso scuro della California, conosciuto come Durif in Australia.
+- **4.9.8 Argentina e Malbec** (Intermedio): Descrivi le regioni dell’Argentina e riconosci il Malbec.
+- **4.9.9 Argentina nel dettaglio** (Avanzato): Spiega come altitudine, latitudine, irrigazione con l’acqua del disgelo, aria secca, suoli e sistema delle Indicazioni Geografiche determinano lo stile e il prezzo dei vini di Mendoza (Luján de Cuyo, Maipú e Valle de Uco), Salta, San Juan e Patagonia.
+- **4.9.10 Torrontés** (Avanzato): Riconosci il Torrontés, il bianco aromatico dell’Argentina, al suo meglio a Salta.
+- **4.9.11 Cile e Carmenère** (Intermedio): Descrivi le regioni del Cile e riconosci il Carmenère.
+- **4.9.12 Cile nel dettaglio** (Avanzato): Spiega come la corrente di Humboldt, la cordigliera costiera, il raffrescamento andino, le precipitazioni e il sistema delle denominazioni, con i termini Costa, Entre Cordilleras e Andes, determinano lo stile e il prezzo dei vini cileni dall’Elqui al Bío-Bío.
 
 ### 4.10 Australia, Nuova Zelanda e Sudafrica
 

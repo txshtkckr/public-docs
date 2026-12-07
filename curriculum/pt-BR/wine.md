@@ -224,11 +224,16 @@ EUA, Argentina e Chile
 
 - **4.9.1 Os Estados Unidos** (Intermediário): Descreva as principais regiões vinícolas dos EUA.
 - **4.9.2 Regras de rotulagem dos EUA** (Avançado): Explique as regras dos EUA para indicar a uva, a origem e a safra no rótulo.
-- **4.9.3 Zinfandel/Primitivo** (Intermediário): Reconheça o Zinfandel e o Primitivo e onde são cultivados.
-- **4.9.4 Petite Sirah/Durif** (Avançado): Identifique a Petite Sirah, o tinto escuro e intenso da Califórnia, conhecido como Durif na Austrália.
-- **4.9.5 Argentina e Malbec** (Intermediário): Descreva as regiões da Argentina e reconheça o Malbec.
-- **4.9.6 Torrontés** (Avançado): Identifique a Torrontés, a branca aromática da Argentina, em seu melhor em Salta.
-- **4.9.7 Chile e Carmenère** (Intermediário): Descreva as regiões do Chile e reconheça o Carmenère.
+- **4.9.3 As regiões da Califórnia em profundidade** (Avançado): Explique como a névoa, o resfriamento do Pacífico, a altitude e o preço das uvas moldam o estilo e o preço dos vinhos das principais AVAs da Califórnia.
+- **4.9.4 Washington, Oregon e Nova York** (Avançado): Compare como a sombra de chuva e a irrigação em Washington, um clima marítimo fresco no Oregon e a moderação dos lagos em Nova York moldam seus vinhos.
+- **4.9.5 Canadá e Icewine** (Avançado): Explique como a moderação dos lagos e as condições desérticas moldam os vinhos canadenses, e por que o Icewine é feito como é e custa o que custa.
+- **4.9.6 Zinfandel/Primitivo** (Intermediário): Reconheça o Zinfandel e o Primitivo e onde são cultivados.
+- **4.9.7 Petite Sirah/Durif** (Avançado): Identifique a Petite Sirah, o tinto escuro e intenso da Califórnia, conhecido como Durif na Austrália.
+- **4.9.8 Argentina e Malbec** (Intermediário): Descreva as regiões da Argentina e reconheça o Malbec.
+- **4.9.9 Argentina em profundidade** (Avançado): Explique como a altitude, a latitude, a irrigação com água do degelo, o ar seco, os solos e o sistema de Indicações Geográficas moldam o estilo e o preço dos vinhos de Mendoza (Luján de Cuyo, Maipú e Vale de Uco), Salta, San Juan e Patagônia.
+- **4.9.10 Torrontés** (Avançado): Identifique a Torrontés, a branca aromática da Argentina, em seu melhor em Salta.
+- **4.9.11 Chile e Carmenère** (Intermediário): Descreva as regiões do Chile e reconheça o Carmenère.
+- **4.9.12 Chile em profundidade** (Avançado): Explique como a Corrente de Humboldt, a cordilheira costeira, o resfriamento andino, a chuva e o sistema de denominações, com seus termos Costa, Entre Cordilleras e Andes, moldam o estilo e o preço dos vinhos do Chile, do Elqui ao Bío-Bío.
 
 ### 4.10 Austrália, Nova Zelândia e África do Sul
 

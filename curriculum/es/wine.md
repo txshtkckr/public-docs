@@ -224,11 +224,16 @@ Estados Unidos, Argentina y Chile
 
 - **4.9.1 Estados Unidos** (Intermedio): Describe las principales regiones vitivinícolas de Estados Unidos.
 - **4.9.2 Normas de etiquetado de EE. UU.** (Avanzado): Explica las normas de Estados Unidos para indicar la uva, el origen y la añada en la etiqueta.
-- **4.9.3 Zinfandel/Primitivo** (Intermedio): Reconoce el Zinfandel y el Primitivo, y dónde se cultivan.
-- **4.9.4 Petite Sirah/Durif** (Avanzado): Reconoce la Petite Sirah, el tinto oscuro y denso de California, conocido como Durif en Australia.
-- **4.9.5 Argentina y el Malbec** (Intermedio): Describe las regiones de Argentina y reconoce el Malbec.
-- **4.9.6 Torrontés** (Avanzado): Reconoce el Torrontés, el blanco aromático de Argentina, en su mejor expresión en Salta.
-- **4.9.7 Chile y la Carmenère** (Intermedio): Describe las regiones de Chile y reconoce la Carmenère.
+- **4.9.3 Las regiones de California en profundidad** (Avanzado): Explica cómo la niebla, el enfriamiento del Pacífico, la altitud y el precio de la uva determinan el estilo y el precio de los vinos de las principales AVA de California.
+- **4.9.4 Washington, Oregón y Nueva York** (Avanzado): Compara cómo la sombra orográfica y el riego en Washington, un clima marítimo fresco en Oregón y la moderación de los lagos en Nueva York determinan sus vinos.
+- **4.9.5 Canadá y el vino de hielo** (Avanzado): Explica cómo la moderación de los lagos y las condiciones desérticas determinan los vinos canadienses, y por qué el vino de hielo se elabora como se elabora y cuesta lo que cuesta.
+- **4.9.6 Zinfandel/Primitivo** (Intermedio): Reconoce el Zinfandel y el Primitivo, y dónde se cultivan.
+- **4.9.7 Petite Sirah/Durif** (Avanzado): Reconoce la Petite Sirah, el tinto oscuro y denso de California, conocido como Durif en Australia.
+- **4.9.8 Argentina y el Malbec** (Intermedio): Describe las regiones de Argentina y reconoce el Malbec.
+- **4.9.9 Argentina en profundidad** (Avanzado): Explica cómo la altitud, la latitud, el riego con agua de deshielo, el aire seco, los suelos y el sistema de Indicación Geográfica determinan el estilo y el precio de los vinos de Mendoza (Luján de Cuyo, Maipú y el Valle de Uco), Salta, San Juan y la Patagonia.
+- **4.9.10 Torrontés** (Avanzado): Reconoce el Torrontés, el blanco aromático de Argentina, en su mejor expresión en Salta.
+- **4.9.11 Chile y la Carmenère** (Intermedio): Describe las regiones de Chile y reconoce la Carmenère.
+- **4.9.12 Chile en profundidad** (Avanzado): Explica cómo la corriente de Humboldt, la cordillera de la Costa, el enfriamiento andino, las lluvias y el sistema de denominaciones, con sus menciones Costa, Entre Cordilleras y Andes, determinan el estilo y el precio de los vinos de Chile, de Elqui a Bío-Bío.
 
 ### 4.10 Australia, Nueva Zelanda y Sudáfrica
 

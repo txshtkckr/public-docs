@@ -224,11 +224,16 @@ USA, Argentinien und Chile
 
 - **4.9.1 Die Vereinigten Staaten** (Mittelstufe): Beschreibe die wichtigsten Weinregionen der USA.
 - **4.9.2 US-Etikettierungsvorschriften** (Oberstufe): Erkläre die US-Regeln für Rebsorte, Herkunft und Jahrgang auf dem Etikett.
-- **4.9.3 Zinfandel/Primitivo** (Mittelstufe): Erkenne Zinfandel und Primitivo und wisse, wo sie angebaut werden.
-- **4.9.4 Petite Sirah/Durif** (Oberstufe): Erkenne Petite Sirah, Kaliforniens tiefdunklen Rotwein, in Australien als Durif bekannt.
-- **4.9.5 Argentinien und Malbec** (Mittelstufe): Beschreibe die Regionen Argentiniens und erkenne Malbec.
-- **4.9.6 Torrontés** (Oberstufe): Erkenne Torrontés, Argentiniens aromatische Weiße, am besten in Salta.
-- **4.9.7 Chile und Carmenère** (Mittelstufe): Beschreibe die Regionen Chiles und erkenne Carmenère.
+- **4.9.3 Kaliforniens Regionen im Detail** (Oberstufe): Erkläre, wie Nebel, pazifische Kühlung, Höhenlage und der Traubenpreis Stil und Preis der Weine aus Kaliforniens wichtigsten AVAs prägen.
+- **4.9.4 Washington, Oregon und New York** (Oberstufe): Vergleiche, wie Regenschatten und Bewässerung in Washington, ein kühles maritimes Klima in Oregon und der mildernde Einfluss der Seen in New York ihre Weine prägen.
+- **4.9.5 Kanada und Eiswein** (Oberstufe): Erkläre, wie der mildernde Einfluss der Seen und wüstenhafte Bedingungen kanadische Weine prägen und warum Eiswein so erzeugt wird, wie er erzeugt wird, und kostet, was er kostet.
+- **4.9.6 Zinfandel/Primitivo** (Mittelstufe): Erkenne Zinfandel und Primitivo und wisse, wo sie angebaut werden.
+- **4.9.7 Petite Sirah/Durif** (Oberstufe): Erkenne Petite Sirah, Kaliforniens tiefdunklen Rotwein, in Australien als Durif bekannt.
+- **4.9.8 Argentinien und Malbec** (Mittelstufe): Beschreibe die Regionen Argentiniens und erkenne Malbec.
+- **4.9.9 Argentinien im Detail** (Oberstufe): Erkläre, wie Höhenlage, Breitengrad, Bewässerung mit Schmelzwasser, trockene Luft, Böden und das System der geografischen Angaben Stil und Preis der Weine aus Mendoza (Luján de Cuyo, Maipú und das Uco-Tal), Salta, San Juan und Patagonien prägen.
+- **4.9.10 Torrontés** (Oberstufe): Erkenne Torrontés, Argentiniens aromatische Weiße, am besten in Salta.
+- **4.9.11 Chile und Carmenère** (Mittelstufe): Beschreibe die Regionen Chiles und erkenne Carmenère.
+- **4.9.12 Chile im Detail** (Oberstufe): Erkläre, wie der Humboldtstrom, das Küstengebirge, die Kühlung durch die Anden, die Niederschläge und das Denominationssystem mit seinen Angaben Costa, Entre Cordilleras und Andes Stil und Preis der chilenischen Weine vom Elqui bis zum Bío-Bío prägen.
 
 ### 4.10 Australien, Neuseeland und Südafrika
 
