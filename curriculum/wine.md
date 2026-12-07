@@ -274,6 +274,8 @@ Glassware, decanting, cellar management, wine faults & food pairing
 - **5.1.9 Judging quality** (Intermediate): Judge a wine’s quality by its balance, length, intensity, and complexity.
 - **5.1.10 Describe and justify** (Advanced): Describe a wine and justify a quality and readiness judgement.
 - **5.1.11 Food and wine** (Basic): Pair food and wine and explain why a pairing works.
+- **5.1.12 Service at the table** (Advanced): Explain the order in which wines are served across a meal and the reason for each step of table service: presenting the bottle, the host’s taste, pouring, sparkling and by-the-glass service, glass care, and the service kit.
+- **5.1.13 Recommending a wine** (Advanced): Explain how to recommend a wine to a guest or customer: finding out the occasion, food, preferences, sensitivities, and budget, matching style, quality, readiness, and price, and explaining two or three options in plain words.
 
 ### 5.2 Final review
 

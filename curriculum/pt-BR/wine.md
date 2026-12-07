@@ -274,6 +274,8 @@ Taças, decantação, gestão de adega, defeitos do vinho e harmonização com a
 - **5.1.9 Avaliando a qualidade** (Intermediário): Julgue a qualidade de um vinho pelo equilíbrio, persistência, intensidade e complexidade.
 - **5.1.10 Descrever e justificar** (Avançado): Descreva um vinho e justifique um julgamento de qualidade e prontidão para consumo.
 - **5.1.11 Comida e vinho** (Básico): Harmonize comida e vinho e explique por que uma harmonização funciona.
+- **5.1.12 Serviço à mesa** (Avançado): Explique a ordem em que os vinhos são servidos ao longo de uma refeição e o motivo de cada etapa do serviço à mesa: a apresentação da garrafa, a prova do anfitrião, o serviço nas taças, o serviço de espumantes e de vinho em taça, o cuidado com as taças e o equipamento de serviço.
+- **5.1.13 Recomendar um vinho** (Avançado): Explique como recomendar um vinho a um convidado ou cliente: descobrir a ocasião, a comida, as preferências, as sensibilidades e o orçamento, combinar estilo, qualidade, prontidão para beber e preço, e explicar duas ou três opções em palavras simples.
 
 ### 5.2 Revisão final
 

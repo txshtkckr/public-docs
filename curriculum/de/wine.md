@@ -274,6 +274,8 @@ Gläserkunde, Dekantieren, Kellerführung, Weinfehler und Speisenkombination
 - **5.1.9 Qualität beurteilen** (Mittelstufe): Beurteile die Qualität eines Weins nach Balance, Länge, Intensität und Komplexität.
 - **5.1.10 Beschreiben und begründen** (Oberstufe): Beschreibe einen Wein und begründe ein Urteil zu Qualität und Trinkreife.
 - **5.1.11 Speise und Wein** (Grundstufe): Kombiniere Speisen und Wein und erkläre, warum eine Kombination funktioniert.
+- **5.1.12 Service am Tisch** (Oberstufe): Erkläre, in welcher Reihenfolge Weine über ein Menü serviert werden, und den Grund für jeden Schritt des Tischservice: Präsentieren der Flasche, Probeschluck des Gastgebers, Einschenken, Service von Schaumwein und glasweise ausgeschenktem Wein, Glaspflege und Ausrüstung.
+- **5.1.13 Einen Wein empfehlen** (Oberstufe): Erkläre, wie du einem Gast oder Kunden einen Wein empfiehlst: Anlass, Essen, Vorlieben, Unverträglichkeiten und Budget erfragen, Stil, Qualität, Trinkreife und Preis abstimmen und zwei oder drei Optionen in einfachen Worten erklären.
 
 ### 5.2 Abschlusswiederholung
 

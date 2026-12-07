@@ -274,6 +274,8 @@ Cristalería, decantación, gestión de bodega, defectos del vino y maridaje
 - **5.1.9 Evaluación de la calidad** (Intermedio): Juzga la calidad de un vino por su equilibrio, persistencia, intensidad y complejidad.
 - **5.1.10 Describir y justificar** (Avanzado): Describe un vino y justifica un juicio de calidad y de punto óptimo de consumo.
 - **5.1.11 Comida y vino** (Básico): Marida comida y vino, y explica por qué funciona un maridaje.
+- **5.1.12 Servicio en la mesa** (Avanzado): Explica el orden en que se sirven los vinos a lo largo de una comida y el motivo de cada paso del servicio en la mesa: la presentación de la botella, la prueba del anfitrión, el servicio en copa, el servicio de espumosos y por copas, el cuidado de las copas y el equipo de servicio.
+- **5.1.13 Recomendar un vino** (Avanzado): Explica cómo recomendar un vino a un comensal o cliente: averiguar la ocasión, la comida, las preferencias, las sensibilidades y el presupuesto, ajustar estilo, calidad, punto de madurez y precio, y explicar dos o tres opciones con palabras sencillas.
 
 ### 5.2 Repaso final
 

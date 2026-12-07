@@ -274,6 +274,8 @@ Verres, décantation, gestion de cave, défauts du vin et accords mets-vins
 - **5.1.9 Juger la qualité** (Intermédiaire): Jugez la qualité d’un vin à son équilibre, sa longueur, son intensité et sa complexité.
 - **5.1.10 Décrire et justifier** (Avancé): Décrivez un vin et justifiez un jugement sur sa qualité et sa maturité.
 - **5.1.11 Mets et vins** (Basique): Accordez mets et vins et expliquez pourquoi un accord fonctionne.
+- **5.1.12 Le service à table** (Avancé): Expliquez l’ordre de service des vins au fil d’un repas et la raison de chaque étape du service à table : présentation de la bouteille, dégustation de l’hôte, service, service des effervescents et au verre, entretien des verres et matériel de service.
+- **5.1.13 Recommander un vin** (Avancé): Expliquez comment recommander un vin à un client : se renseigner sur l’occasion, le plat, ses préférences, ses sensibilités et son budget, accorder style, qualité, degré de maturité et prix, et présenter deux ou trois options avec des mots simples.
 
 ### 5.2 Révision finale
 
