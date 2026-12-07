@@ -241,10 +241,14 @@ Regioni, etichettatura e Pinotage
 
 - **4.10.1 Australia** (Intermedio): Descrivi le principali regioni dell’Australia e i loro vitigni.
 - **4.10.2 Le GI australiane** (Avanzato): Spiega i livelli delle GI australiane e le regole di etichettatura.
-- **4.10.3 Nuova Zelanda** (Intermedio): Descrivi le principali regioni della Nuova Zelanda e i loro vitigni.
-- **4.10.4 Regole di etichettatura neozelandesi** (Avanzato): Spiega il sistema GI della Nuova Zelanda e le sue regole di etichettatura.
-- **4.10.5 Sudafrica e Pinotage** (Intermedio): Descrivi le principali regioni e i vitigni del Sudafrica, e riconosci il Pinotage e un Cape Blend.
-- **4.10.6 Wine of Origin** (Avanzato): Spiega i livelli del sistema Wine of Origin sudafricano e che cosa significa Estate Wine.
+- **4.10.3 Le regioni di volume dell’entroterra australiano** (Avanzato): Spiega come caldo, scarse precipitazioni, irrigazione dal sistema Murray–Darling, terreni pianeggianti, meccanizzazione e grandi cantine determinano lo stile e il prezzo dei vini di Riverland, Murray Darling e Riverina, e come le esportazioni di vino sfuso, i dazi cinesi e la sovrapproduzione li hanno colpiti.
+- **4.10.4 Victoria, Tasmania e Great Southern** (Avanzato): Spiega come brezze marine, latitudine, Oceano Australe, suoli e vigneti piccoli e lavorati a mano determinano lo stile e il prezzo dei vini di Geelong, Heathcote, Goulburn Valley, Tasmania e Great Southern.
+- **4.10.5 Nuova Zelanda** (Intermedio): Descrivi le principali regioni della Nuova Zelanda e i loro vitigni.
+- **4.10.6 Regole di etichettatura neozelandesi** (Avanzato): Spiega il sistema GI della Nuova Zelanda e le sue regole di etichettatura.
+- **4.10.7 Nuova Zelanda nel dettaglio** (Avanzato): Spiega come latitudine, clima marittimo, ombra pluviometrica delle Alpi Meridionali, forte insolazione e raggi UV, notti fresche e gelate determinano lo stile e il prezzo dei vini neozelandesi, confrontando le valli del Wairau e dell’Awatere a Marlborough con Gisborne, Nelson, Canterbury e la Waipara Valley.
+- **4.10.8 Sudafrica e Pinotage** (Intermedio): Descrivi le principali regioni e i vitigni del Sudafrica, e riconosci il Pinotage e un Cape Blend.
+- **4.10.9 Wine of Origin** (Avanzato): Spiega i livelli del sistema Wine of Origin sudafricano e che cosa significa Estate Wine.
+- **4.10.10 Sudafrica nel dettaglio** (Avanzato): Spiega come la corrente del Benguela, il Cape Doctor che soffia da sud-est, le montagne, le piogge invernali, l’irrigazione, le vecchie viti non irrigate e i suoli determinano lo stile e il prezzo dei vini della Coastal Region (Paarl, Durbanville e Swartland), della Breede River Valley (Robertson e Worcester) e della Cape South Coast (Elgin, Walker Bay con Hemel-en-Aarde, ed Elim).
 
 ## 5. Servire e valutare il vino
 

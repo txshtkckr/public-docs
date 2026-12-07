@@ -241,10 +241,14 @@ Regions, labeling and Pinotage
 
 - **4.10.1 Australia** (Intermediate): Describe Australia’s main regions and their grapes.
 - **4.10.2 Australian GIs** (Advanced): Explain Australia’s GI hierarchy and its label rules.
-- **4.10.3 New Zealand** (Intermediate): Describe New Zealand’s main regions and their grapes.
-- **4.10.4 New Zealand label rules** (Advanced): Explain New Zealand’s GI system and its label rules.
-- **4.10.5 South Africa and Pinotage** (Intermediate): Describe South Africa’s main regions and grapes, and recognize Pinotage and a Cape Blend.
-- **4.10.6 Wine of Origin** (Advanced): Explain South Africa’s Wine of Origin units and what Estate Wine means.
+- **4.10.3 Australia’s inland volume regions** (Advanced): Explain how heat, low rainfall, irrigation from the Murray–Darling system, flat land, mechanisation, and large wineries shape the style and price of wine from the Riverland, Murray Darling, and Riverina, and how bulk exports, the China duties, and oversupply have affected them.
+- **4.10.4 Victoria, Tasmania, and Great Southern** (Advanced): Explain how sea breezes, latitude, the Southern Ocean, soils, and small-scale, hand-worked vineyards shape the style and price of the wines of Geelong, Heathcote, the Goulburn Valley, Tasmania, and Great Southern.
+- **4.10.5 New Zealand** (Intermediate): Describe New Zealand’s main regions and their grapes.
+- **4.10.6 New Zealand label rules** (Advanced): Explain New Zealand’s GI system and its label rules.
+- **4.10.7 New Zealand in depth** (Advanced): Explain how latitude, the maritime climate, the Southern Alps’ rain shadow, high sunshine and UV, cool nights, and frost shape the style and price of New Zealand’s wines, comparing Marlborough’s Wairau and Awatere valleys with Gisborne, Nelson, Canterbury, and the Waipara Valley.
+- **4.10.8 South Africa and Pinotage** (Intermediate): Describe South Africa’s main regions and grapes, and recognize Pinotage and a Cape Blend.
+- **4.10.9 Wine of Origin** (Advanced): Explain South Africa’s Wine of Origin units and what Estate Wine means.
+- **4.10.10 South Africa in depth** (Advanced): Explain how the Benguela Current, the south-easterly Cape Doctor, mountains, winter rain, irrigation, dryland old vines, and soils shape the style and price of the wines of the Coastal Region (Paarl, Durbanville, and Swartland), the Breede River Valley (Robertson and Worcester), and the Cape South Coast (Elgin, Walker Bay with Hemel-en-Aarde, and Elim).
 
 ## 5. Serving and judging wine
 

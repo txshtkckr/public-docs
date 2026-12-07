@@ -241,10 +241,14 @@ Regionen, Etikettierung und Pinotage
 
 - **4.10.1 Australien** (Mittelstufe): Beschreibe die wichtigsten Regionen Australiens und ihre Rebsorten.
 - **4.10.2 Australische GIs** (Oberstufe): Erkläre die GI-Ebenen Australiens und seine Etikettierungsregeln.
-- **4.10.3 Neuseeland** (Mittelstufe): Beschreibe die wichtigsten Regionen Neuseelands und ihre Rebsorten.
-- **4.10.4 Neuseelands Etikettierungsregeln** (Oberstufe): Erkläre das GI-System Neuseelands und seine Etikettierungsregeln.
-- **4.10.5 Südafrika und Pinotage** (Mittelstufe): Beschreibe die wichtigsten Regionen und Rebsorten Südafrikas und erkenne Pinotage und einen Cape Blend.
-- **4.10.6 Wine of Origin** (Oberstufe): Erkläre die Ebenen des südafrikanischen Wine-of-Origin-Systems und was Estate Wine bedeutet.
+- **4.10.3 Australiens Massenweinregionen im Landesinneren** (Oberstufe): Erkläre, wie Hitze, geringe Niederschläge, Bewässerung aus dem Murray-Darling-System, flaches Land, Mechanisierung und große Kellereien Stil und Preis der Weine aus Riverland, Murray Darling und Riverina prägen und wie sich Fassweinexporte, die chinesischen Zölle und das Überangebot auf sie ausgewirkt haben.
+- **4.10.4 Victoria, Tasmanien und Great Southern** (Oberstufe): Erkläre, wie Meeresbrisen, Breitenlage, der Südliche Ozean, Böden und kleine, von Hand bewirtschaftete Weinberge Stil und Preis der Weine von Geelong, Heathcote, dem Goulburn Valley, Tasmanien und Great Southern prägen.
+- **4.10.5 Neuseeland** (Mittelstufe): Beschreibe die wichtigsten Regionen Neuseelands und ihre Rebsorten.
+- **4.10.6 Neuseelands Etikettierungsregeln** (Oberstufe): Erkläre das GI-System Neuseelands und seine Etikettierungsregeln.
+- **4.10.7 Neuseeland im Detail** (Oberstufe): Erkläre, wie Breitenlage, das maritime Klima, der Regenschatten der Südalpen, viel Sonne und UV-Strahlung, kühle Nächte und Frost Stil und Preis der neuseeländischen Weine prägen, und vergleiche dabei Marlboroughs Wairau und Awatere Valley mit Gisborne, Nelson, Canterbury und dem Waipara Valley.
+- **4.10.8 Südafrika und Pinotage** (Mittelstufe): Beschreibe die wichtigsten Regionen und Rebsorten Südafrikas und erkenne Pinotage und einen Cape Blend.
+- **4.10.9 Wine of Origin** (Oberstufe): Erkläre die Ebenen des südafrikanischen Wine-of-Origin-Systems und was Estate Wine bedeutet.
+- **4.10.10 Südafrika im Detail** (Oberstufe): Erkläre, wie der Benguelastrom, der südöstliche Cape Doctor, Berge, Winterregen, Bewässerung, alte unbewässerte Reben und Böden Stil und Preis der Weine der Coastal Region (Paarl, Durbanville und Swartland), des Breede River Valley (Robertson und Worcester) und der Cape South Coast (Elgin, Walker Bay mit Hemel-en-Aarde und Elim) prägen.
 
 ## 5. Wein servieren und beurteilen
 

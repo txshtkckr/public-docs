@@ -241,10 +241,14 @@ Regiões, rotulagem e Pinotage
 
 - **4.10.1 Austrália** (Intermediário): Descreva as principais regiões da Austrália e suas uvas.
 - **4.10.2 As GIs da Austrália** (Avançado): Explique os níveis de GI da Austrália e suas regras de rotulagem.
-- **4.10.3 Nova Zelândia** (Intermediário): Descreva as principais regiões da Nova Zelândia e suas uvas.
-- **4.10.4 Regras de rotulagem da Nova Zelândia** (Avançado): Explique o sistema de GI da Nova Zelândia e suas regras de rotulagem.
-- **4.10.5 África do Sul e Pinotage** (Intermediário): Descreva as principais regiões e uvas da África do Sul, e reconheça o Pinotage e um Cape Blend.
-- **4.10.6 Wine of Origin** (Avançado): Explique os níveis do sistema Wine of Origin da África do Sul e o que significa Estate Wine.
+- **4.10.3 As regiões de volume do interior da Austrália** (Avançado): Explique como o calor, a pouca chuva, a irrigação pelo sistema Murray–Darling, o terreno plano, a mecanização e as grandes vinícolas moldam o estilo e o preço dos vinhos da Riverland, de Murray Darling e da Riverina, e como as exportações a granel, as tarifas da China e o excesso de oferta os afetaram.
+- **4.10.4 Vitória, Tasmânia e Great Southern** (Avançado): Explique como as brisas marinhas, a latitude, o Oceano Austral, os solos e os vinhedos pequenos e trabalhados à mão moldam o estilo e o preço dos vinhos de Geelong, Heathcote, Goulburn Valley, Tasmânia e Great Southern.
+- **4.10.5 Nova Zelândia** (Intermediário): Descreva as principais regiões da Nova Zelândia e suas uvas.
+- **4.10.6 Regras de rotulagem da Nova Zelândia** (Avançado): Explique o sistema de GI da Nova Zelândia e suas regras de rotulagem.
+- **4.10.7 Nova Zelândia em profundidade** (Avançado): Explique como a latitude, o clima marítimo, a sombra de chuva dos Alpes do Sul, a alta insolação e radiação UV, as noites frescas e a geada moldam o estilo e o preço dos vinhos da Nova Zelândia, comparando os vales de Wairau e Awatere, em Marlborough, com Gisborne, Nelson, Canterbury e o Vale de Waipara.
+- **4.10.8 África do Sul e Pinotage** (Intermediário): Descreva as principais regiões e uvas da África do Sul, e reconheça o Pinotage e um Cape Blend.
+- **4.10.9 Wine of Origin** (Avançado): Explique os níveis do sistema Wine of Origin da África do Sul e o que significa Estate Wine.
+- **4.10.10 África do Sul em profundidade** (Avançado): Explique como a Corrente de Benguela, o vento de sudeste Cape Doctor, as montanhas, a chuva de inverno, a irrigação, as vinhas velhas de sequeiro e os solos moldam o estilo e o preço dos vinhos da Coastal Region (Paarl, Durbanville e Swartland), do Breede River Valley (Robertson e Worcester) e da Cape South Coast (Elgin, Walker Bay com Hemel-en-Aarde, e Elim).
 
 ## 5. Servir e avaliar o vinho
 

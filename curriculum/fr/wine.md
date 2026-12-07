@@ -241,10 +241,14 @@ Régions, étiquetage et pinotage
 
 - **4.10.1 L’Australie** (Intermédiaire): Décrivez les principales régions d’Australie et leurs cépages.
 - **4.10.2 Les IG australiennes** (Avancé): Expliquez les niveaux d’IG de l’Australie et ses règles d’étiquetage.
-- **4.10.3 La Nouvelle-Zélande** (Intermédiaire): Décrivez les principales régions de Nouvelle-Zélande et leurs cépages.
-- **4.10.4 Règles d’étiquetage néo-zélandaises** (Avancé): Expliquez le système d’IG de la Nouvelle-Zélande et ses règles d’étiquetage.
-- **4.10.5 L’Afrique du Sud et le Pinotage** (Intermédiaire): Décrivez les principales régions et les cépages d’Afrique du Sud, et reconnaissez le Pinotage et un Cape Blend.
-- **4.10.6 Wine of Origin** (Avancé): Expliquez les niveaux du système Wine of Origin sud-africain et ce que signifie Estate Wine.
+- **4.10.3 Les régions de volume de l’intérieur australien** (Avancé): Expliquez comment la chaleur, la faiblesse des pluies, l’irrigation par le système Murray–Darling, le terrain plat, la mécanisation et les grandes caves façonnent le style et le prix des vins du Riverland, de Murray Darling et de la Riverina, et comment les exportations en vrac, les droits de douane chinois et la surproduction les ont affectés.
+- **4.10.4 Le Victoria, la Tasmanie et Great Southern** (Avancé): Expliquez comment les brises marines, la latitude, l’océan Austral, les sols et les petits vignobles travaillés à la main façonnent le style et le prix des vins de Geelong, de Heathcote, de la Goulburn Valley, de Tasmanie et de Great Southern.
+- **4.10.5 La Nouvelle-Zélande** (Intermédiaire): Décrivez les principales régions de Nouvelle-Zélande et leurs cépages.
+- **4.10.6 Règles d’étiquetage néo-zélandaises** (Avancé): Expliquez le système d’IG de la Nouvelle-Zélande et ses règles d’étiquetage.
+- **4.10.7 La Nouvelle-Zélande en détail** (Avancé): Expliquez comment la latitude, le climat maritime, l’ombre pluviométrique des Alpes du Sud, le fort ensoleillement et les UV, les nuits fraîches et le gel façonnent le style et le prix des vins de Nouvelle-Zélande, en comparant les vallées de la Wairau et de l’Awatere, à Marlborough, avec Gisborne, Nelson, Canterbury et la Waipara Valley.
+- **4.10.8 L’Afrique du Sud et le Pinotage** (Intermédiaire): Décrivez les principales régions et les cépages d’Afrique du Sud, et reconnaissez le Pinotage et un Cape Blend.
+- **4.10.9 Wine of Origin** (Avancé): Expliquez les niveaux du système Wine of Origin sud-africain et ce que signifie Estate Wine.
+- **4.10.10 L’Afrique du Sud en détail** (Avancé): Expliquez comment le courant de Benguela, le Cape Doctor (vent de sud-est), les montagnes, les pluies d’hiver, l’irrigation, les vieilles vignes non irriguées et les sols façonnent le style et le prix des vins de la Coastal Region (Paarl, Durbanville et Swartland), de la Breede River Valley (Robertson et Worcester) et de la Cape South Coast (Elgin, Walker Bay avec Hemel-en-Aarde, et Elim).
 
 ## 5. Servir et juger le vin
 
