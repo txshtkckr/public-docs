@@ -277,6 +277,7 @@ Cristalería, decantación, gestión de bodega, defectos del vino y maridaje
 - **5.1.11 Comida y vino** (Básico): Marida comida y vino, y explica por qué funciona un maridaje.
 - **5.1.12 Servicio en la mesa** (Avanzado): Explica el orden en que se sirven los vinos a lo largo de una comida y el motivo de cada paso del servicio en la mesa: la presentación de la botella, la prueba del anfitrión, el servicio en copa, el servicio de espumosos y por copas, el cuidado de las copas y el equipo de servicio.
 - **5.1.13 Recomendar un vino** (Avanzado): Explica cómo recomendar un vino a un comensal o cliente: averiguar la ocasión, la comida, las preferencias, las sensibilidades y el presupuesto, ajustar estilo, calidad, punto de madurez y precio, y explicar dos o tres opciones con palabras sencillas.
+- **5.1.14 Tamaños de botella, medidas de servicio y costes del vino** (Avanzado): Calcula el porcentaje de coste, el precio de carta a partir de un coste objetivo, los precios por copa y las botellas necesarias para un evento, e identifica los tamaños de botella habituales, las medidas que da cada botella y los términos del oficio que usa un local para controlar sus existencias de vino.
 
 ### 5.2 Repaso final
 

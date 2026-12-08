@@ -277,6 +277,7 @@ Calici, decantazione, gestione della cantina, difetti del vino e abbinamenti gas
 - **5.1.11 Cibo e vino** (Base): Abbina cibo e vino e spiega perché un abbinamento funziona.
 - **5.1.12 Servizio al tavolo** (Avanzato): Spiega l’ordine in cui si servono i vini durante un pasto e il motivo di ogni fase del servizio al tavolo: presentazione della bottiglia, assaggio dell’anfitrione, mescita, servizio degli spumanti e al bicchiere, cura dei bicchieri e attrezzatura di servizio.
 - **5.1.13 Consigliare un vino** (Avanzato): Spiega come consigliare un vino a un ospite o a un cliente: scoprire occasione, cibo, preferenze, sensibilità e budget, abbinare stile, qualità, prontezza e prezzo, e spiegare due o tre opzioni con parole semplici.
+- **5.1.14 Formati di bottiglia, mescite e costi del vino** (Avanzato): Calcola la percentuale di costo, il prezzo in carta a partire da un costo obiettivo, i prezzi al bicchiere e le bottiglie necessarie per un evento, e riconosci i formati di bottiglia standard, le mescite per bottiglia e i termini del mestiere che un locale usa per controllare le scorte di vino.
 
 ### 5.2 Ripasso finale
 

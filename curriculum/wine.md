@@ -277,6 +277,7 @@ Glassware, decanting, cellar management, wine faults & food pairing
 - **5.1.11 Food and wine** (Basic): Pair food and wine and explain why a pairing works.
 - **5.1.12 Service at the table** (Advanced): Explain the order in which wines are served across a meal and the reason for each step of table service: presenting the bottle, the host’s taste, pouring, sparkling and by-the-glass service, glass care, and the service kit.
 - **5.1.13 Recommending a wine** (Advanced): Explain how to recommend a wine to a guest or customer: finding out the occasion, food, preferences, sensitivities, and budget, matching style, quality, readiness, and price, and explaining two or three options in plain words.
+- **5.1.14 Bottle sizes, pours, and wine costing** (Advanced): Calculate cost percentage, list price from a target cost, glass prices, and bottles needed for an event, and identify standard bottle sizes, pours per bottle, and the trade terms a venue uses to control its wine stock.
 
 ### 5.2 Final review
 

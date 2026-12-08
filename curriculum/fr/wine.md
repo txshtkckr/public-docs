@@ -277,6 +277,7 @@ Verres, décantation, gestion de cave, défauts du vin et accords mets-vins
 - **5.1.11 Mets et vins** (Basique): Accordez mets et vins et expliquez pourquoi un accord fonctionne.
 - **5.1.12 Le service à table** (Avancé): Expliquez l’ordre de service des vins au fil d’un repas et la raison de chaque étape du service à table : présentation de la bouteille, dégustation de l’hôte, service, service des effervescents et au verre, entretien des verres et matériel de service.
 - **5.1.13 Recommander un vin** (Avancé): Expliquez comment recommander un vin à un client : se renseigner sur l’occasion, le plat, ses préférences, ses sensibilités et son budget, accorder style, qualité, degré de maturité et prix, et présenter deux ou trois options avec des mots simples.
+- **5.1.14 Formats de bouteille, doses et calcul du prix du vin** (Avancé): Calculez le pourcentage de coût, le prix carte à partir d’un coût visé, le prix au verre et le nombre de bouteilles nécessaires pour un événement, et identifiez les formats de bouteille courants, le nombre de doses par bouteille et les termes du métier qu’un établissement utilise pour contrôler son stock de vin.
 
 ### 5.2 Révision finale
 

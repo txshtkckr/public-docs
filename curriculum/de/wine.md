@@ -277,6 +277,7 @@ Gläserkunde, Dekantieren, Kellerführung, Weinfehler und Speisenkombination
 - **5.1.11 Speise und Wein** (Grundstufe): Kombiniere Speisen und Wein und erkläre, warum eine Kombination funktioniert.
 - **5.1.12 Service am Tisch** (Oberstufe): Erkläre, in welcher Reihenfolge Weine über ein Menü serviert werden, und den Grund für jeden Schritt des Tischservice: Präsentieren der Flasche, Probeschluck des Gastgebers, Einschenken, Service von Schaumwein und glasweise ausgeschenktem Wein, Glaspflege und Ausrüstung.
 - **5.1.13 Einen Wein empfehlen** (Oberstufe): Erkläre, wie du einem Gast oder Kunden einen Wein empfiehlst: Anlass, Essen, Vorlieben, Unverträglichkeiten und Budget erfragen, Stil, Qualität, Trinkreife und Preis abstimmen und zwei oder drei Optionen in einfachen Worten erklären.
+- **5.1.14 Flaschengrößen, Ausschankmengen und Weinkalkulation** (Oberstufe): Berechne die Wareneinsatzquote, den Kartenpreis aus einem Ziel-Wareneinsatz, Glaspreise und die für eine Veranstaltung nötigen Flaschen, und benenne die üblichen Flaschengrößen, die Gläser pro Flasche und die Fachbegriffe, mit denen ein Betrieb seinen Weinbestand kontrolliert.
 
 ### 5.2 Abschlusswiederholung
 
