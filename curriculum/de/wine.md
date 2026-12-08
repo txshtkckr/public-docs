@@ -224,6 +224,7 @@ Burgund, Bordeaux, Champagne, Barolo, Rioja und die Mosel
 - **4.8.4 Barolo und Barbaresco** (Oberstufe): Lerne die Dörfer und Lagennamen von Barolo und Barbaresco kennen.
 - **4.8.5 Rioja: Zonen, Dörfer und Reifegrad** (Oberstufe): Lerne die Zonen, Dorfweine und Reifekategorien der Rioja kennen.
 - **4.8.6 Mosel, Rheingau und VDP** (Oberstufe): Lerne die Benennung von Einzellagen und die VDP-Klassifikation kennen.
+- **4.8.7 Der Preis einer Flasche** (Oberstufe): Erkläre, wie Land, Ertrag, Eiche, Verpackung, Abgaben und Steuern, Handelsmargen, Ruf, Knappheit, Jahrgang und Kritikerbewertungen den Preis eines Weins ausmachen, warum zwei Weine aus derselben Region unterschiedlich viel kosten und warum Champagner mehr kostet als Schaumwein nach der Tankmethode.
 
 ### 4.9 Amerika
 

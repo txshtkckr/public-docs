@@ -224,6 +224,7 @@ Burgundy, Bordeaux, Champagne, Barolo, Rioja and the Mosel
 - **4.8.4 Barolo and Barbaresco** (Advanced): Explain Barolo’s and Barbaresco’s villages and vineyard names.
 - **4.8.5 Rioja: zones, villages and age** (Advanced): Explain Rioja’s zones, village wines and ageing categories.
 - **4.8.6 The Mosel, the Rheingau and the VDP** (Advanced): Explain single-vineyard naming and the VDP classification.
+- **4.8.7 The price of a bottle** (Advanced): Explain how land, yield, oak, packaging, duty and tax, trade margins, reputation, scarcity, vintage, and critics’ scores make up a wine’s price, why two wines from one region differ in price, and why Champagne costs more than tank-method sparkling wine.
 
 ### 4.9 The Americas
 

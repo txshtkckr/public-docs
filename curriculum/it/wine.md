@@ -224,6 +224,7 @@ Borgogna, Bordeaux, Champagne, Barolo, Rioja e Mosella
 - **4.8.4 Barolo e Barbaresco** (Avanzato): Scopri i villaggi e i nomi dei vigneti di Barolo e Barbaresco.
 - **4.8.5 Rioja: zone, villaggi ed età** (Avanzato): Scopri le zone della Rioja, i vini di villaggio e le categorie di invecchiamento.
 - **4.8.6 Mosella, Rheingau e VDP** (Avanzato): Scopri la denominazione dei vigneti singoli e la classificazione VDP.
+- **4.8.7 Il prezzo di una bottiglia** (Avanzato): Spiega come terra, resa, rovere, confezionamento, accise e tasse, margini commerciali, reputazione, scarsità, annata e punteggi dei critici compongono il prezzo di un vino, perché due vini della stessa regione hanno prezzi diversi e perché lo Champagne costa più di uno spumante metodo Charmat.
 
 ### 4.9 Le Americhe
 

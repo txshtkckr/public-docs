@@ -224,6 +224,7 @@ Borgoña, Burdeos, Champagne, Barolo, Rioja y el Mosela
 - **4.8.4 Barolo y Barbaresco** (Avanzado): Explica los pueblos y los nombres de viñedo de Barolo y Barbaresco.
 - **4.8.5 Rioja: zonas, pueblos y crianza** (Avanzado): Explica las zonas de Rioja, los vinos de pueblo y las categorías de crianza.
 - **4.8.6 El Mosela, el Rheingau y la VDP** (Avanzado): Explica la denominación de viñedos individuales y la clasificación de la VDP.
+- **4.8.7 El precio de una botella** (Avanzado): Explica cómo la tierra, el rendimiento, el roble, el envasado, los impuestos especiales y demás impuestos, los márgenes comerciales, la reputación, la escasez, la añada y las puntuaciones de los críticos componen el precio de un vino, por qué dos vinos de una misma región difieren en precio y por qué el Champagne cuesta más que un espumoso de método en tanque.
 
 ### 4.9 América
 

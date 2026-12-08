@@ -224,6 +224,7 @@ Bourgogne, Bordeaux, Champagne, Barolo, Rioja et Moselle
 - **4.8.4 Barolo et Barbaresco** (Avancé): Expliquez les villages et les noms de vignobles de Barolo et de Barbaresco.
 - **4.8.5 La Rioja : zones, villages et âge** (Avancé): Expliquez les zones de la Rioja, les vins de village et les catégories de vieillissement.
 - **4.8.6 La Moselle, le Rheingau et le VDP** (Avancé): Expliquez la dénomination des vignobles monopoles et la classification du VDP.
+- **4.8.7 Le prix d’une bouteille** (Avancé): Expliquez comment la terre, le rendement, le chêne, le conditionnement, les droits d’accise et les taxes, les marges commerciales, la réputation, la rareté, le millésime et les notes des critiques composent le prix d’un vin, pourquoi deux vins d’une même région n’ont pas le même prix, et pourquoi le champagne coûte plus cher qu’un vin effervescent élaboré en cuve close.
 
 ### 4.9 Les Amériques
 

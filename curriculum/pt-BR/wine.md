@@ -224,6 +224,7 @@ Borgonha, Bordeaux, Champagne, Barolo, Rioja e Mosela
 - **4.8.4 Barolo e Barbaresco** (Avançado): Explique as vilas e os nomes de vinhedos de Barolo e Barbaresco.
 - **4.8.5 Rioja: zonas, vilas e idade** (Avançado): Explique as zonas de Rioja, os vinhos de vila e as categorias de envelhecimento.
 - **4.8.6 O Mosel, o Rheingau e o VDP** (Avançado): Explique a nomenclatura de vinhedos únicos e a classificação VDP.
+- **4.8.7 O preço de uma garrafa** (Avançado): Explique como a terra, o rendimento, o carvalho, a embalagem, o imposto especial de consumo e demais impostos, as margens comerciais, a reputação, a escassez, a safra e as notas dos críticos compõem o preço de um vinho, por que dois vinhos de uma mesma região têm preços diferentes e por que o Champagne custa mais do que um espumante de método tanque.
 
 ### 4.9 As Américas
 
