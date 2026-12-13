@@ -95,6 +95,7 @@ The traditional and tank methods, Champagne and Prosecco
 - **3.6.6 Other ways to make sparkling wine** (Advanced): Describe the steps of the ancestral, transfer, tank, and Asti methods and of carbonation, and explain why each suits its grapes and price point.
 - **3.6.7 Sparkling wines of Europe beyond Champagne** (Advanced): Explain how grapes, minimum lees ageing, production method, and scale shape the style and price of Crémant, Saumur and Vouvray sparkling, Cava’s Guarda and Guarda Superior tiers, German and Austrian Sekt, and English sparkling wine.
 - **3.6.8 New World traditional-method sparkling** (Advanced): Explain how latitude, altitude, and fog let Tasmania, the Yarra Valley, the Adelaide Hills, Marlborough, Anderson Valley, Carneros, and the Cap Classique producers grow high-acid base wine for traditional-method sparkling, and how lees time and hand harvesting shape its price.
+- **3.6.9 Tasting non-vintage and vintage sparkling** (Advanced): Taste and compare a non-vintage traditional method wine with a vintage or New World one.
 
 ### 3.7 Sweet and fortified wines
 
@@ -105,10 +106,13 @@ Sweet wines, Port, Sherry and Madeira
 - **3.7.3 Fortified wine and Port** (Basic): Explain how fortification works and how Port is made.
 - **3.7.4 Sherry** (Basic): Explain how the styles of Sherry are made.
 - **3.7.5 Solera and flor** (Advanced): Explain how the solera and flor shape Sherry.
-- **3.7.6 Madeira and Vin Doux Naturel** (Advanced): Explain how Madeira and Vin Doux Naturel are made.
-- **3.7.7 Madeira: estufagem and canteiro** (Advanced): Compare Madeira’s estufagem and canteiro ageing.
-- **3.7.8 Port in depth** (Advanced): Explain how the Douro’s three subregions, its schist terraces, the benefício, rapid extraction and fortification, and oxidative or reductive maturation shape the style, categories, and price of Port, including Reserve Tawny, declared Vintage, Single Quinta Vintage, and Crusted.
-- **3.7.9 Fortified Muscats** (Advanced): Compare Rutherglen Muscat and Muscat de Beaumes-de-Venise, explaining how climate, grape, fortification, oxidative or protected ageing, and the Rutherglen age tiers shape their colour, flavour, sweetness, and price.
+- **3.7.6 Tasting Fino, Oloroso, and Cream** (Advanced): Taste and compare a biologically aged, an oxidatively aged, and a sweetened Sherry.
+- **3.7.7 Madeira and Vin Doux Naturel** (Advanced): Explain how Madeira and Vin Doux Naturel are made.
+- **3.7.8 Madeira: estufagem and canteiro** (Advanced): Compare Madeira’s estufagem and canteiro ageing.
+- **3.7.9 Port in depth** (Advanced): Explain how the Douro’s three subregions, its schist terraces, the benefício, rapid extraction and fortification, and oxidative or reductive maturation shape the style, categories, and price of Port, including Reserve Tawny, declared Vintage, Single Quinta Vintage, and Crusted.
+- **3.7.10 Tasting LBV and aged Tawny** (Advanced): Taste and compare a Late Bottled Vintage Port with an aged Tawny.
+- **3.7.11 Fortified Muscats** (Advanced): Compare Rutherglen Muscat and Muscat de Beaumes-de-Venise, explaining how climate, grape, fortification, oxidative or protected ageing, and the Rutherglen age tiers shape their colour, flavour, sweetness, and price.
+- **3.7.12 Tasting fortified Muscats** (Advanced): Taste and compare a young Muscat de Beaumes-de-Venise with an aged Rutherglen Muscat.
 
 ### 3.8 Wine chemistry
 
@@ -144,9 +148,10 @@ Regions and grapes, from Bordeaux to the Rhône
 - **4.2.7 Marsanne / Roussanne and Melon de Bourgogne** (Advanced): Recognise the Northern Rhône’s white pair and Melon de Bourgogne, the grape of Muscadet.
 - **4.2.8 Petit Verdot, Cinsault and Trousseau / Poulsard** (Advanced): Recognise three more French reds: Bordeaux’s Petit Verdot, Cinsault from the south and the Jura’s Trousseau and Poulsard.
 - **4.2.9 Burgundy beyond the Côte d’Or** (Advanced): Explain how altitude, site, soil, yields, and reputation make the wines of the Hautes Côtes, the Côte Chalonnaise, the Mâconnais, and Beaujolais differ in style and price from those of the Côte d’Or.
-- **4.2.10 The Loire in depth** (Advanced): Explain how the Loire’s climate gradient, soils, and vintage variation shape the styles of Muscadet, Anjou-Saumur, Touraine, and the Central Vineyards.
-- **4.2.11 The Rhône in depth** (Advanced): Explain how climate, slope, soils, and appellation rules shape the style and price of Northern and Southern Rhône wines.
-- **4.2.12 South West France and the South in depth** (Advanced): Explain how Atlantic and Mediterranean climates, local grapes, and the IGP and appellation models shape the style and price of wines from South West France, Languedoc-Roussillon, and Bandol.
+- **4.2.10 Jura and Switzerland** (Advanced): Explain how cool mountain climates, native grapes, the yeast veil, and steep, costly vineyards shape the style, price, and scarcity of Jura and Swiss wines.
+- **4.2.11 The Loire in depth** (Advanced): Explain how the Loire’s climate gradient, soils, and vintage variation shape the styles of Muscadet, Anjou-Saumur, Touraine, and the Central Vineyards.
+- **4.2.12 The Rhône in depth** (Advanced): Explain how climate, slope, soils, and appellation rules shape the style and price of Northern and Southern Rhône wines.
+- **4.2.13 South West France and the South in depth** (Advanced): Explain how Atlantic and Mediterranean climates, local grapes, and the IGP and appellation models shape the style and price of wines from South West France, Languedoc-Roussillon, and Bandol.
 
 ### 4.3 Italy
 
@@ -191,10 +196,11 @@ Regions, German labelling and Furmint
 - **4.5.7 Hungary and Tokaj** (Intermediate): Describe how Tokaji Aszú is made from nobly rotten Furmint, how its label shows sweetness, and how it tastes.
 - **4.5.8 Tokaj beyond Aszú** (Advanced): Explain how Tokaj was delimited and how Szamorodni, Eszencia, and dry Furmint are made.
 - **4.5.9 Furmint** (Intermediate): Recognise Furmint and compare it with the lesson’s other white grapes.
+- **4.5.10 Central and Eastern Europe in brief** (Advanced): Explain how climate, native grapes, market history, and war shape the wines of Slovenia, Croatia, Poland, Romania, Moldova, Ukraine, Bulgaria, and Georgia, including qvevri amber wine.
 
-### 4.6 Greece
+### 4.6 Greece and the Levant
 
-Santorini, northern Greece and the Peloponnese
+Greece, Lebanon, and Israel
 
 - **4.6.1 Greece** (Advanced): Describe Greece’s climate, its main wine regions and how its PDOs tie a place to a grape.
 - **4.6.2 Santorini** (Advanced): Explain how Santorini’s volcanic soil, wind and basket-trained vines shape its wines, and know Nykteri and Vinsanto.
@@ -203,60 +209,68 @@ Santorini, northern Greece and the Peloponnese
 - **4.6.5 Xinomavro** (Advanced): Recognise Xinomavro and compare it with Nebbiolo.
 - **4.6.6 The Peloponnese** (Advanced): Describe Nemea, Mantinia and Mavrodaphne of Patras, and explain what Retsina is.
 - **4.6.7 Agiorgitiko** (Advanced): Recognise Agiorgitiko, Greece’s most widely planted red grape.
-- **4.6.8 Tasting Assyrtiko and Xinomavro** (Advanced): Taste and describe a Santorini white and a Naoussa red side by side.
+- **4.6.8 Lebanon and Israel** (Advanced): Explain how altitude, climate, and history shape the wines of Lebanon’s Bekaa Valley and Israel’s hill regions, including kosher production.
+- **4.6.9 Tasting Assyrtiko and Xinomavro** (Advanced): Taste and describe a Santorini white and a Naoussa red side by side.
 
-### 4.7 Terroir
+### 4.7 China and Japan
+
+Ningxia, Shandong, Yamanashi, and Koshu
+
+- **4.7.1 China and Japan** (Advanced): Explain how cold, dry winters in Ningxia and summer rain in Shandong and Japan shape viticulture, grape choice, style, and cost in China and Japan.
+
+### 4.8 Terroir
 
 Site, soil, rootstock, clone and vine age
 
-- **4.7.1 Vine energy and climate scale** (Advanced): Explain how a vine turns sunlight into sugar, and climate at macro, meso and micro scale.
-- **4.7.2 Soils** (Advanced): Explain how soil drainage, heat and chemistry, and soil types, shape a wine, with classic examples.
-- **4.7.3 Aspect, altitude and site climate** (Advanced): Explain how aspect, altitude, diurnal range and water stress show in the glass.
-- **4.7.4 Rootstock, clone and vine age** (Advanced): Explain how rootstock, clone and vine age shape a wine.
+- **4.8.1 Vine energy and climate scale** (Advanced): Explain how a vine turns sunlight into sugar, and climate at macro, meso and micro scale.
+- **4.8.2 Soils** (Advanced): Explain how soil drainage, heat and chemistry, and soil types, shape a wine, with classic examples.
+- **4.8.3 Aspect, altitude and site climate** (Advanced): Explain how aspect, altitude, diurnal range and water stress show in the glass.
+- **4.8.4 Rootstock, clone and vine age** (Advanced): Explain how rootstock, clone and vine age shape a wine.
 
-### 4.8 Classic regions in depth
+### 4.9 Classic regions in depth
 
 Burgundy, Bordeaux, Champagne, Barolo, Rioja and the Mosel
 
-- **4.8.1 Burgundy: the Côte d’Or** (Advanced): Explain the Côte d’Or’s villages and vineyard classifications.
-- **4.8.2 Bordeaux commune by commune** (Advanced): Explain Bordeaux’s communes and classifications.
-- **4.8.3 Champagne: villages and crus** (Advanced): Explain Champagne’s villages and cru classification.
-- **4.8.4 Barolo and Barbaresco** (Advanced): Explain Barolo’s and Barbaresco’s villages and vineyard names.
-- **4.8.5 Rioja: zones, villages and age** (Advanced): Explain Rioja’s zones, village wines and ageing categories.
-- **4.8.6 The Mosel, the Rheingau and the VDP** (Advanced): Explain single-vineyard naming and the VDP classification.
-- **4.8.7 The price of a bottle** (Advanced): Explain how land, yield, oak, packaging, duty and tax, trade margins, reputation, scarcity, vintage, and critics’ scores make up a wine’s price, why two wines from one region differ in price, and why Champagne costs more than tank-method sparkling wine.
+- **4.9.1 Burgundy: the Côte d’Or** (Advanced): Explain the Côte d’Or’s villages and vineyard classifications.
+- **4.9.2 Bordeaux commune by commune** (Advanced): Explain Bordeaux’s communes and classifications.
+- **4.9.3 Champagne: villages and crus** (Advanced): Explain Champagne’s villages and cru classification.
+- **4.9.4 Barolo and Barbaresco** (Advanced): Explain Barolo’s and Barbaresco’s villages and vineyard names.
+- **4.9.5 Rioja: zones, villages and age** (Advanced): Explain Rioja’s zones, village wines and ageing categories.
+- **4.9.6 The Mosel, the Rheingau and the VDP** (Advanced): Explain single-vineyard naming and the VDP classification.
+- **4.9.7 The price of a bottle** (Advanced): Explain how land, yield, oak, packaging, duty and tax, trade margins, reputation, scarcity, vintage, and critics’ scores make up a wine’s price, why two wines from one region differ in price, and why Champagne costs more than tank-method sparkling wine.
 
-### 4.9 The Americas
+### 4.10 The Americas
 
 USA, Argentina and Chile
 
-- **4.9.1 The United States** (Intermediate): Describe the main US wine regions.
-- **4.9.2 US label rules** (Advanced): Explain the US rules for naming a grape, place, and vintage on a label.
-- **4.9.3 California’s regions in depth** (Advanced): Explain how fog, Pacific cooling, elevation, and the price of grapes shape the style and price of wines from California’s main AVAs.
-- **4.9.4 Washington, Oregon, and New York** (Advanced): Compare how rain shadow and irrigation in Washington, a cool maritime climate in Oregon, and lake moderation in New York shape their wines.
-- **4.9.5 Canada and Icewine** (Advanced): Explain how lake moderation and desert conditions shape Canadian wines, and why Icewine is made as it is and costs what it does.
-- **4.9.6 Zinfandel/Primitivo** (Intermediate): Recognise Zinfandel and Primitivo and where they grow.
-- **4.9.7 Petite Sirah/Durif** (Advanced): Recognise Petite Sirah, California’s inky red, known as Durif in Australia.
-- **4.9.8 Argentina and Malbec** (Intermediate): Describe Argentina’s regions and recognise Malbec.
-- **4.9.9 Argentina in depth** (Advanced): Explain how altitude, latitude, snowmelt irrigation, dry air, soils, and the Geographical Indication system shape the style and price of the wines of Mendoza (Luján de Cuyo, Maipú, and the Uco Valley), Salta, San Juan, and Patagonia.
-- **4.9.10 Torrontés** (Advanced): Recognise Torrontés, Argentina’s aromatic white, at its best in Salta.
-- **4.9.11 Chile and Carmenère** (Intermediate): Describe Chile’s regions and recognise Carmenère.
-- **4.9.12 Chile in depth** (Advanced): Explain how the Humboldt Current, the coastal range, Andean cooling, rainfall, and the denomination system with its Costa, Entre Cordilleras, and Andes terms shape the style and price of Chile’s wines from Elqui to Bío-Bío.
+- **4.10.1 The United States** (Intermediate): Describe the main US wine regions.
+- **4.10.2 US label rules** (Advanced): Explain the US rules for naming a grape, place, and vintage on a label.
+- **4.10.3 California’s regions in depth** (Advanced): Explain how fog, Pacific cooling, elevation, and the price of grapes shape the style and price of wines from California’s main AVAs.
+- **4.10.4 Washington, Oregon, and New York** (Advanced): Compare how rain shadow and irrigation in Washington, a cool maritime climate in Oregon, and lake moderation in New York shape their wines.
+- **4.10.5 Canada and Icewine** (Advanced): Explain how lake moderation and desert conditions shape Canadian wines, and why Icewine is made as it is and costs what it does.
+- **4.10.6 Zinfandel/Primitivo** (Intermediate): Recognise Zinfandel and Primitivo and where they grow.
+- **4.10.7 Petite Sirah/Durif** (Advanced): Recognise Petite Sirah, California’s inky red, known as Durif in Australia.
+- **4.10.8 Argentina and Malbec** (Intermediate): Describe Argentina’s regions and recognise Malbec.
+- **4.10.9 Argentina in depth** (Advanced): Explain how altitude, latitude, snowmelt irrigation, dry air, soils, and the Geographical Indication system shape the style and price of the wines of Mendoza (Luján de Cuyo, Maipú, and the Uco Valley), Salta, San Juan, and Patagonia.
+- **4.10.10 Torrontés** (Advanced): Recognise Torrontés, Argentina’s aromatic white, at its best in Salta.
+- **4.10.11 Chile and Carmenère** (Intermediate): Describe Chile’s regions and recognise Carmenère.
+- **4.10.12 Chile in depth** (Advanced): Explain how the Humboldt Current, the coastal range, Andean cooling, rainfall, and the denomination system with its Costa, Entre Cordilleras, and Andes terms shape the style and price of Chile’s wines from Elqui to Bío-Bío.
+- **4.10.13 Uruguay and Tannat** (Advanced): Explain how Uruguay’s humid Atlantic climate, soils, and vineyard and winery choices shape the style of its Tannat, and compare it with Tannat from Madiran.
 
-### 4.10 Australia, New Zealand and South Africa
+### 4.11 Australia, New Zealand and South Africa
 
 Regions, labelling and Pinotage
 
-- **4.10.1 Australia** (Intermediate): Describe Australia’s main regions and their grapes.
-- **4.10.2 Australian GIs** (Advanced): Explain Australia’s GI hierarchy and its label rules.
-- **4.10.3 Australia’s inland volume regions** (Advanced): Explain how heat, low rainfall, irrigation from the Murray–Darling system, flat land, mechanisation, and large wineries shape the style and price of wine from the Riverland, Murray Darling, and Riverina, and how bulk exports, the China duties, and oversupply have affected them.
-- **4.10.4 Victoria, Tasmania, and Great Southern** (Advanced): Explain how sea breezes, latitude, the Southern Ocean, soils, and small-scale, hand-worked vineyards shape the style and price of the wines of Geelong, Heathcote, the Goulburn Valley, Tasmania, and Great Southern.
-- **4.10.5 New Zealand** (Intermediate): Describe New Zealand’s main regions and their grapes.
-- **4.10.6 New Zealand label rules** (Advanced): Explain New Zealand’s GI system and its label rules.
-- **4.10.7 New Zealand in depth** (Advanced): Explain how latitude, the maritime climate, the Southern Alps’ rain shadow, high sunshine and UV, cool nights, and frost shape the style and price of New Zealand’s wines, comparing Marlborough’s Wairau and Awatere valleys with Gisborne, Nelson, Canterbury, and the Waipara Valley.
-- **4.10.8 South Africa and Pinotage** (Intermediate): Describe South Africa’s main regions and grapes, and recognise Pinotage and a Cape Blend.
-- **4.10.9 Wine of Origin** (Advanced): Explain South Africa’s Wine of Origin units and what Estate Wine means.
-- **4.10.10 South Africa in depth** (Advanced): Explain how the Benguela Current, the south-easterly Cape Doctor, mountains, winter rain, irrigation, dryland old vines, and soils shape the style and price of the wines of the Coastal Region (Paarl, Durbanville, and Swartland), the Breede River Valley (Robertson and Worcester), and the Cape South Coast (Elgin, Walker Bay with Hemel-en-Aarde, and Elim).
+- **4.11.1 Australia** (Intermediate): Describe Australia’s main regions and their grapes.
+- **4.11.2 Australian GIs** (Advanced): Explain Australia’s GI hierarchy and its label rules.
+- **4.11.3 Australia’s inland volume regions** (Advanced): Explain how heat, low rainfall, irrigation from the Murray–Darling system, flat land, mechanisation, and large wineries shape the style and price of wine from the Riverland, Murray Darling, and Riverina, and how bulk exports, the China duties, and oversupply have affected them.
+- **4.11.4 Victoria, Tasmania, and Great Southern** (Advanced): Explain how sea breezes, latitude, the Southern Ocean, soils, and small-scale, hand-worked vineyards shape the style and price of the wines of Geelong, Heathcote, the Goulburn Valley, Tasmania, and Great Southern.
+- **4.11.5 New Zealand** (Intermediate): Describe New Zealand’s main regions and their grapes.
+- **4.11.6 New Zealand label rules** (Advanced): Explain New Zealand’s GI system and its label rules.
+- **4.11.7 New Zealand in depth** (Advanced): Explain how latitude, the maritime climate, the Southern Alps’ rain shadow, high sunshine and UV, cool nights, and frost shape the style and price of New Zealand’s wines, comparing Marlborough’s Wairau and Awatere valleys with Gisborne, Nelson, Canterbury, and the Waipara Valley.
+- **4.11.8 South Africa and Pinotage** (Intermediate): Describe South Africa’s main regions and grapes, and recognise Pinotage and a Cape Blend.
+- **4.11.9 Wine of Origin** (Advanced): Explain South Africa’s Wine of Origin units and what Estate Wine means.
+- **4.11.10 South Africa in depth** (Advanced): Explain how the Benguela Current, the south-easterly Cape Doctor, mountains, winter rain, irrigation, dryland old vines, and soils shape the style and price of the wines of the Coastal Region (Paarl, Durbanville, and Swartland), the Breede River Valley (Robertson and Worcester), and the Cape South Coast (Elgin, Walker Bay with Hemel-en-Aarde, and Elim).
 
 ## 5. Serving and judging wine
 

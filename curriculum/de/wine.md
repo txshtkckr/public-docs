@@ -95,6 +95,7 @@ Traditionelle Methode und Tankgärung, Champagner und Prosecco
 - **3.6.6 Weitere Wege zur Schaumweinherstellung** (Oberstufe): Beschreibe die Schritte der ancestralen Methode, der Transfermethode, des Tankgärverfahrens und der Asti-Methode sowie der Karbonisierung, und erkläre, warum jede davon zu ihren Rebsorten und ihrer Preisklasse passt.
 - **3.6.7 Schaumweine Europas jenseits der Champagne** (Oberstufe): Erkläre, wie Rebsorten, Mindestdauer der Hefelagerung, Herstellungsmethode und Größenordnung Stil und Preis von Crémant, Schaumwein aus Saumur und Vouvray, den Cava-Stufen Guarda und Guarda Superior, deutschem und österreichischem Sekt und englischem Schaumwein prägen.
 - **3.6.8 Schaumwein der Neuen Welt nach der traditionellen Methode** (Oberstufe): Erkläre, wie Breitengrad, Höhenlage und Nebel es Tasmanien, dem Yarra Valley, den Adelaide Hills, Marlborough, dem Anderson Valley, Carneros und den Cap-Classique-Erzeugern ermöglichen, säurereichen Grundwein für Schaumwein nach der traditionellen Methode zu erzeugen, und wie Hefelagerzeit und Handlese seinen Preis prägen.
+- **3.6.9 Non-Vintage- und Jahrgangsschaumwein verkosten** (Oberstufe): Verkoste einen Non-Vintage-Wein nach der traditionellen Methode und vergleiche ihn mit einem Jahrgangswein oder einem Wein aus der Neuen Welt.
 
 ### 3.7 Süßweine und aufgespritete Weine
 
@@ -105,10 +106,13 @@ Süßweine, Portwein, Sherry und Madeira
 - **3.7.3 Likörwein und Portwein** (Grundstufe): Erkläre, wie die Aufspritung funktioniert und wie Portwein hergestellt wird.
 - **3.7.4 Sherry** (Grundstufe): Erkläre, wie die verschiedenen Sherry-Stile hergestellt werden.
 - **3.7.5 Solera und Flor** (Oberstufe): Erkläre, wie Solera und Flor den Sherry prägen.
-- **3.7.6 Madeira und Vin Doux Naturel** (Oberstufe): Erkläre, wie Madeira und Vin Doux Naturel hergestellt werden.
-- **3.7.7 Madeira: Estufagem und Canteiro** (Oberstufe): Vergleiche die Reifeverfahren estufagem und canteiro bei Madeira.
-- **3.7.8 Port im Detail** (Oberstufe): Erkläre, wie die drei Subregionen des Douro, seine Schieferterrassen, der Benefício, die schnelle Extraktion und Aufspritung sowie die oxidative oder reduktive Reifung Stil, Kategorien und Preis von Port prägen, einschließlich Reserve Tawny, deklariertem Vintage, Single Quinta Vintage und Crusted.
-- **3.7.9 Aufgespritete Muscats** (Oberstufe): Vergleiche Rutherglen Muscat und Muscat de Beaumes-de-Venise und erkläre, wie Klima, Rebsorte, Aufspritung, oxidative oder geschützte Reifung und die Altersklassen von Rutherglen ihre Farbe, ihren Geschmack, ihre Süße und ihren Preis prägen.
+- **3.7.6 Fino, Oloroso und Cream verkosten** (Oberstufe): Verkoste einen biologisch gereiften, einen oxidativ gereiften und einen gesüßten Sherry und vergleiche sie.
+- **3.7.7 Madeira und Vin Doux Naturel** (Oberstufe): Erkläre, wie Madeira und Vin Doux Naturel hergestellt werden.
+- **3.7.8 Madeira: Estufagem und Canteiro** (Oberstufe): Vergleiche die Reifeverfahren estufagem und canteiro bei Madeira.
+- **3.7.9 Port im Detail** (Oberstufe): Erkläre, wie die drei Subregionen des Douro, seine Schieferterrassen, der Benefício, die schnelle Extraktion und Aufspritung sowie die oxidative oder reduktive Reifung Stil, Kategorien und Preis von Port prägen, einschließlich Reserve Tawny, deklariertem Vintage, Single Quinta Vintage und Crusted.
+- **3.7.10 LBV und gereiften Tawny verkosten** (Oberstufe): Verkoste einen Late Bottled Vintage Port und vergleiche ihn mit einem gereiften Tawny.
+- **3.7.11 Aufgespritete Muscats** (Oberstufe): Vergleiche Rutherglen Muscat und Muscat de Beaumes-de-Venise und erkläre, wie Klima, Rebsorte, Aufspritung, oxidative oder geschützte Reifung und die Altersklassen von Rutherglen ihre Farbe, ihren Geschmack, ihre Süße und ihren Preis prägen.
+- **3.7.12 Aufgespritete Muscats verkosten** (Oberstufe): Verkoste einen jungen Muscat de Beaumes-de-Venise und vergleiche ihn mit einem gereiften Rutherglen Muscat.
 
 ### 3.8 Weinchemie
 
@@ -144,9 +148,10 @@ Regionen und Rebsorten von Bordeaux bis zur Rhône
 - **4.2.7 Marsanne / Roussanne und Melon de Bourgogne** (Oberstufe): Erkenne das weiße Paar der Nordrhoˆne und Melon de Bourgogne, die Traube von Muscadet.
 - **4.2.8 Petit Verdot, Cinsault und Trousseau / Poulsard** (Oberstufe): Erkenne drei weitere französische Rotweine: Petit Verdot aus Bordeaux, Cinsault aus dem Süden und Trousseau und Poulsard aus dem Jura.
 - **4.2.9 Burgund jenseits der Côte d’Or** (Oberstufe): Erkläre, wie Höhenlage, Lage, Boden, Erträge und Ruf die Weine der Hautes Côtes, der Côte Chalonnaise, des Mâconnais und des Beaujolais in Stil und Preis von denen der Côte d’Or unterscheiden.
-- **4.2.10 Die Loire im Detail** (Oberstufe): Erkläre, wie das Klimagefälle der Loire, ihre Böden und die Jahrgangsschwankungen die Stile von Muscadet, Anjou-Saumur, Touraine und den Weinbergen der Mitte prägen.
-- **4.2.11 Die Rhône im Detail** (Oberstufe): Erkläre, wie Klima, Hanglage, Böden und Appellationsregeln Stil und Preis der Weine der nördlichen und südlichen Rhône prägen.
-- **4.2.12 Südwestfrankreich und der Süden im Detail** (Oberstufe): Erkläre, wie atlantisches und mediterranes Klima, lokale Rebsorten sowie das IGP- und das Appellationsmodell Stil und Preis der Weine aus Südwestfrankreich, Languedoc-Roussillon und Bandol prägen.
+- **4.2.10 Jura und die Schweiz** (Oberstufe): Erkläre, wie kühles Bergklima, heimische Rebsorten, der Hefeschleier und steile, kostspielige Weinberge Stil, Preis und Knappheit der Weine aus dem Jura und der Schweiz prägen.
+- **4.2.11 Die Loire im Detail** (Oberstufe): Erkläre, wie das Klimagefälle der Loire, ihre Böden und die Jahrgangsschwankungen die Stile von Muscadet, Anjou-Saumur, Touraine und den Weinbergen der Mitte prägen.
+- **4.2.12 Die Rhône im Detail** (Oberstufe): Erkläre, wie Klima, Hanglage, Böden und Appellationsregeln Stil und Preis der Weine der nördlichen und südlichen Rhône prägen.
+- **4.2.13 Südwestfrankreich und der Süden im Detail** (Oberstufe): Erkläre, wie atlantisches und mediterranes Klima, lokale Rebsorten sowie das IGP- und das Appellationsmodell Stil und Preis der Weine aus Südwestfrankreich, Languedoc-Roussillon und Bandol prägen.
 
 ### 4.3 Italien
 
@@ -191,10 +196,11 @@ Regionen, deutsche Etikettierung und Furmint
 - **4.5.7 Ungarn und Tokaj** (Mittelstufe): Beschreibe, wie Tokaji Aszú aus edelfaulem Furmint entsteht, wie sein Etikett die Süße angibt und wie er schmeckt.
 - **4.5.8 Tokaj jenseits des Aszú** (Oberstufe): Erkläre, wie Tokaj abgegrenzt wurde und wie Szamorodni, Eszencia und trockener Furmint entstehen.
 - **4.5.9 Furmint** (Mittelstufe): Erkenne Furmint und vergleiche ihn mit den anderen weißen Rebsorten der Lektion.
+- **4.5.10 Mittel- und Osteuropa im Überblick** (Oberstufe): Erklären, wie Klima, heimische Rebsorten, Marktgeschichte und Krieg die Weine Sloweniens, Kroatiens, Polens, Rumäniens, Moldawiens, der Ukraine, Bulgariens und Georgiens prägen, einschließlich des Bernsteinweins aus dem Qvevri.
 
-### 4.6 Griechenland
+### 4.6 Griechenland und die Levante
 
-Santorini, Nordgriechenland und der Peloponnes
+Griechenland, Libanon und Israel
 
 - **4.6.1 Griechenland** (Oberstufe): Beschreibe Griechenlands Klima, seine wichtigsten Weinregionen und die Bindung seiner g.U. an eine Rebsorte.
 - **4.6.2 Santorini** (Oberstufe): Erkläre, wie Vulkanboden, Wind und korbförmig erzogene Reben die Weine Santorinis prägen, und lerne Nykteri und Vinsanto kennen.
@@ -203,60 +209,68 @@ Santorini, Nordgriechenland und der Peloponnes
 - **4.6.5 Xinomavro** (Oberstufe): Erkenne Xinomavro und vergleiche ihn mit Nebbiolo.
 - **4.6.6 Der Peloponnes** (Oberstufe): Beschreibe Nemea, Mantinia und Mavrodaphne von Patras und erkläre, was Retsina ist.
 - **4.6.7 Agiorgitiko** (Oberstufe): Erkenne Agiorgitiko, Griechenlands meistangebaute rote Rebsorte.
-- **4.6.8 Assyrtiko und Xinomavro verkosten** (Oberstufe): Verkoste und beschreibe einen Weißwein aus Santorini und einen Rotwein aus Naoussa nebeneinander.
+- **4.6.8 Libanon und Israel** (Oberstufe): Erkläre, wie Höhenlage, Klima und Geschichte die Weine des libanesischen Bekaa-Tals und der israelischen Hügelregionen prägen, einschließlich koscherer Herstellung.
+- **4.6.9 Assyrtiko und Xinomavro verkosten** (Oberstufe): Verkoste und beschreibe einen Weißwein aus Santorini und einen Rotwein aus Naoussa nebeneinander.
 
-### 4.7 Terroir
+### 4.7 China und Japan
+
+Ningxia, Shandong, Yamanashi und Koshu
+
+- **4.7.1 China und Japan** (Oberstufe): Erkläre, wie kalte, trockene Winter in Ningxia und Sommerregen in Shandong und Japan Weinbau, Rebsortenwahl, Stil und Kosten in China und Japan prägen.
+
+### 4.8 Terroir
 
 Lage, Boden, Unterlage, Klon und Rebalter
 
-- **4.7.1 Rebenenergie und Klimaskala** (Oberstufe): Erkläre, wie eine Rebe Sonnenlicht in Zucker umwandelt, und das Klima auf Makro-, Meso- und Mikroebene.
-- **4.7.2 Böden** (Oberstufe): Erkläre, wie Bodendrainage, -wärme und -chemie sowie Bodenarten einen Wein prägen, anhand klassischer Beispiele.
-- **4.7.3 Hangausrichtung, Höhenlage und Standortklima** (Oberstufe): Erkläre, wie sich Hangausrichtung, Höhenlage, Tag-Nacht-Temperaturunterschiede und Wasserstress im Glas zeigen.
-- **4.7.4 Unterlagsrebe, Klon und Rebalter** (Oberstufe): Erkläre, wie Unterlagsrebe, Klon und Rebalter einen Wein prägen.
+- **4.8.1 Rebenenergie und Klimaskala** (Oberstufe): Erkläre, wie eine Rebe Sonnenlicht in Zucker umwandelt, und das Klima auf Makro-, Meso- und Mikroebene.
+- **4.8.2 Böden** (Oberstufe): Erkläre, wie Bodendrainage, -wärme und -chemie sowie Bodenarten einen Wein prägen, anhand klassischer Beispiele.
+- **4.8.3 Hangausrichtung, Höhenlage und Standortklima** (Oberstufe): Erkläre, wie sich Hangausrichtung, Höhenlage, Tag-Nacht-Temperaturunterschiede und Wasserstress im Glas zeigen.
+- **4.8.4 Unterlagsrebe, Klon und Rebalter** (Oberstufe): Erkläre, wie Unterlagsrebe, Klon und Rebalter einen Wein prägen.
 
-### 4.8 Klassische Regionen im Detail
+### 4.9 Klassische Regionen im Detail
 
 Burgund, Bordeaux, Champagne, Barolo, Rioja und die Mosel
 
-- **4.8.1 Burgund: die Côte d’Or** (Oberstufe): Lerne die Gemeinden und Lagenklassifikationen der Côte d’Or kennen.
-- **4.8.2 Bordeaux Gemeinde für Gemeinde** (Oberstufe): Lerne die Gemeinden und Klassifikationen von Bordeaux kennen.
-- **4.8.3 Champagne: Dörfer und Crus** (Oberstufe): Lerne die Dörfer der Champagne und ihre Cru-Klassifikation kennen.
-- **4.8.4 Barolo und Barbaresco** (Oberstufe): Lerne die Dörfer und Lagennamen von Barolo und Barbaresco kennen.
-- **4.8.5 Rioja: Zonen, Dörfer und Reifegrad** (Oberstufe): Lerne die Zonen, Dorfweine und Reifekategorien der Rioja kennen.
-- **4.8.6 Mosel, Rheingau und VDP** (Oberstufe): Lerne die Benennung von Einzellagen und die VDP-Klassifikation kennen.
-- **4.8.7 Der Preis einer Flasche** (Oberstufe): Erkläre, wie Land, Ertrag, Eiche, Verpackung, Abgaben und Steuern, Handelsmargen, Ruf, Knappheit, Jahrgang und Kritikerbewertungen den Preis eines Weins ausmachen, warum zwei Weine aus derselben Region unterschiedlich viel kosten und warum Champagner mehr kostet als Schaumwein nach der Tankmethode.
+- **4.9.1 Burgund: die Côte d’Or** (Oberstufe): Lerne die Gemeinden und Lagenklassifikationen der Côte d’Or kennen.
+- **4.9.2 Bordeaux Gemeinde für Gemeinde** (Oberstufe): Lerne die Gemeinden und Klassifikationen von Bordeaux kennen.
+- **4.9.3 Champagne: Dörfer und Crus** (Oberstufe): Lerne die Dörfer der Champagne und ihre Cru-Klassifikation kennen.
+- **4.9.4 Barolo und Barbaresco** (Oberstufe): Lerne die Dörfer und Lagennamen von Barolo und Barbaresco kennen.
+- **4.9.5 Rioja: Zonen, Dörfer und Reifegrad** (Oberstufe): Lerne die Zonen, Dorfweine und Reifekategorien der Rioja kennen.
+- **4.9.6 Mosel, Rheingau und VDP** (Oberstufe): Lerne die Benennung von Einzellagen und die VDP-Klassifikation kennen.
+- **4.9.7 Der Preis einer Flasche** (Oberstufe): Erkläre, wie Land, Ertrag, Eiche, Verpackung, Abgaben und Steuern, Handelsmargen, Ruf, Knappheit, Jahrgang und Kritikerbewertungen den Preis eines Weins ausmachen, warum zwei Weine aus derselben Region unterschiedlich viel kosten und warum Champagner mehr kostet als Schaumwein nach der Tankmethode.
 
-### 4.9 Amerika
+### 4.10 Amerika
 
 USA, Argentinien und Chile
 
-- **4.9.1 Die Vereinigten Staaten** (Mittelstufe): Beschreibe die wichtigsten Weinregionen der USA.
-- **4.9.2 US-Etikettierungsvorschriften** (Oberstufe): Erkläre die US-Regeln für Rebsorte, Herkunft und Jahrgang auf dem Etikett.
-- **4.9.3 Kaliforniens Regionen im Detail** (Oberstufe): Erkläre, wie Nebel, pazifische Kühlung, Höhenlage und der Traubenpreis Stil und Preis der Weine aus Kaliforniens wichtigsten AVAs prägen.
-- **4.9.4 Washington, Oregon und New York** (Oberstufe): Vergleiche, wie Regenschatten und Bewässerung in Washington, ein kühles maritimes Klima in Oregon und der mildernde Einfluss der Seen in New York ihre Weine prägen.
-- **4.9.5 Kanada und Eiswein** (Oberstufe): Erkläre, wie der mildernde Einfluss der Seen und wüstenhafte Bedingungen kanadische Weine prägen und warum Eiswein so erzeugt wird, wie er erzeugt wird, und kostet, was er kostet.
-- **4.9.6 Zinfandel/Primitivo** (Mittelstufe): Erkenne Zinfandel und Primitivo und wisse, wo sie angebaut werden.
-- **4.9.7 Petite Sirah/Durif** (Oberstufe): Erkenne Petite Sirah, Kaliforniens tiefdunklen Rotwein, in Australien als Durif bekannt.
-- **4.9.8 Argentinien und Malbec** (Mittelstufe): Beschreibe die Regionen Argentiniens und erkenne Malbec.
-- **4.9.9 Argentinien im Detail** (Oberstufe): Erkläre, wie Höhenlage, Breitengrad, Bewässerung mit Schmelzwasser, trockene Luft, Böden und das System der geografischen Angaben Stil und Preis der Weine aus Mendoza (Luján de Cuyo, Maipú und das Uco-Tal), Salta, San Juan und Patagonien prägen.
-- **4.9.10 Torrontés** (Oberstufe): Erkenne Torrontés, Argentiniens aromatische Weiße, am besten in Salta.
-- **4.9.11 Chile und Carmenère** (Mittelstufe): Beschreibe die Regionen Chiles und erkenne Carmenère.
-- **4.9.12 Chile im Detail** (Oberstufe): Erkläre, wie der Humboldtstrom, das Küstengebirge, die Kühlung durch die Anden, die Niederschläge und das Denominationssystem mit seinen Angaben Costa, Entre Cordilleras und Andes Stil und Preis der chilenischen Weine vom Elqui bis zum Bío-Bío prägen.
+- **4.10.1 Die Vereinigten Staaten** (Mittelstufe): Beschreibe die wichtigsten Weinregionen der USA.
+- **4.10.2 US-Etikettierungsvorschriften** (Oberstufe): Erkläre die US-Regeln für Rebsorte, Herkunft und Jahrgang auf dem Etikett.
+- **4.10.3 Kaliforniens Regionen im Detail** (Oberstufe): Erkläre, wie Nebel, pazifische Kühlung, Höhenlage und der Traubenpreis Stil und Preis der Weine aus Kaliforniens wichtigsten AVAs prägen.
+- **4.10.4 Washington, Oregon und New York** (Oberstufe): Vergleiche, wie Regenschatten und Bewässerung in Washington, ein kühles maritimes Klima in Oregon und der mildernde Einfluss der Seen in New York ihre Weine prägen.
+- **4.10.5 Kanada und Eiswein** (Oberstufe): Erkläre, wie der mildernde Einfluss der Seen und wüstenhafte Bedingungen kanadische Weine prägen und warum Eiswein so erzeugt wird, wie er erzeugt wird, und kostet, was er kostet.
+- **4.10.6 Zinfandel/Primitivo** (Mittelstufe): Erkenne Zinfandel und Primitivo und wisse, wo sie angebaut werden.
+- **4.10.7 Petite Sirah/Durif** (Oberstufe): Erkenne Petite Sirah, Kaliforniens tiefdunklen Rotwein, in Australien als Durif bekannt.
+- **4.10.8 Argentinien und Malbec** (Mittelstufe): Beschreibe die Regionen Argentiniens und erkenne Malbec.
+- **4.10.9 Argentinien im Detail** (Oberstufe): Erkläre, wie Höhenlage, Breitengrad, Bewässerung mit Schmelzwasser, trockene Luft, Böden und das System der geografischen Angaben Stil und Preis der Weine aus Mendoza (Luján de Cuyo, Maipú und das Uco-Tal), Salta, San Juan und Patagonien prägen.
+- **4.10.10 Torrontés** (Oberstufe): Erkenne Torrontés, Argentiniens aromatische Weiße, am besten in Salta.
+- **4.10.11 Chile und Carmenère** (Mittelstufe): Beschreibe die Regionen Chiles und erkenne Carmenère.
+- **4.10.12 Chile im Detail** (Oberstufe): Erkläre, wie der Humboldtstrom, das Küstengebirge, die Kühlung durch die Anden, die Niederschläge und das Denominationssystem mit seinen Angaben Costa, Entre Cordilleras und Andes Stil und Preis der chilenischen Weine vom Elqui bis zum Bío-Bío prägen.
+- **4.10.13 Uruguay und Tannat** (Oberstufe): Erkläre, wie Uruguays feuchtes atlantisches Klima, seine Böden und die Entscheidungen in Weinberg und Keller den Stil seines Tannat prägen, und vergleiche ihn mit Tannat aus Madiran.
 
-### 4.10 Australien, Neuseeland und Südafrika
+### 4.11 Australien, Neuseeland und Südafrika
 
 Regionen, Etikettierung und Pinotage
 
-- **4.10.1 Australien** (Mittelstufe): Beschreibe die wichtigsten Regionen Australiens und ihre Rebsorten.
-- **4.10.2 Australische GIs** (Oberstufe): Erkläre die GI-Ebenen Australiens und seine Etikettierungsregeln.
-- **4.10.3 Australiens Massenweinregionen im Landesinneren** (Oberstufe): Erkläre, wie Hitze, geringe Niederschläge, Bewässerung aus dem Murray-Darling-System, flaches Land, Mechanisierung und große Kellereien Stil und Preis der Weine aus Riverland, Murray Darling und Riverina prägen und wie sich Fassweinexporte, die chinesischen Zölle und das Überangebot auf sie ausgewirkt haben.
-- **4.10.4 Victoria, Tasmanien und Great Southern** (Oberstufe): Erkläre, wie Meeresbrisen, Breitenlage, der Südliche Ozean, Böden und kleine, von Hand bewirtschaftete Weinberge Stil und Preis der Weine von Geelong, Heathcote, dem Goulburn Valley, Tasmanien und Great Southern prägen.
-- **4.10.5 Neuseeland** (Mittelstufe): Beschreibe die wichtigsten Regionen Neuseelands und ihre Rebsorten.
-- **4.10.6 Neuseelands Etikettierungsregeln** (Oberstufe): Erkläre das GI-System Neuseelands und seine Etikettierungsregeln.
-- **4.10.7 Neuseeland im Detail** (Oberstufe): Erkläre, wie Breitenlage, das maritime Klima, der Regenschatten der Südalpen, viel Sonne und UV-Strahlung, kühle Nächte und Frost Stil und Preis der neuseeländischen Weine prägen, und vergleiche dabei Marlboroughs Wairau und Awatere Valley mit Gisborne, Nelson, Canterbury und dem Waipara Valley.
-- **4.10.8 Südafrika und Pinotage** (Mittelstufe): Beschreibe die wichtigsten Regionen und Rebsorten Südafrikas und erkenne Pinotage und einen Cape Blend.
-- **4.10.9 Wine of Origin** (Oberstufe): Erkläre die Ebenen des südafrikanischen Wine-of-Origin-Systems und was Estate Wine bedeutet.
-- **4.10.10 Südafrika im Detail** (Oberstufe): Erkläre, wie der Benguelastrom, der südöstliche Cape Doctor, Berge, Winterregen, Bewässerung, alte unbewässerte Reben und Böden Stil und Preis der Weine der Coastal Region (Paarl, Durbanville und Swartland), des Breede River Valley (Robertson und Worcester) und der Cape South Coast (Elgin, Walker Bay mit Hemel-en-Aarde und Elim) prägen.
+- **4.11.1 Australien** (Mittelstufe): Beschreibe die wichtigsten Regionen Australiens und ihre Rebsorten.
+- **4.11.2 Australische GIs** (Oberstufe): Erkläre die GI-Ebenen Australiens und seine Etikettierungsregeln.
+- **4.11.3 Australiens Massenweinregionen im Landesinneren** (Oberstufe): Erkläre, wie Hitze, geringe Niederschläge, Bewässerung aus dem Murray-Darling-System, flaches Land, Mechanisierung und große Kellereien Stil und Preis der Weine aus Riverland, Murray Darling und Riverina prägen und wie sich Fassweinexporte, die chinesischen Zölle und das Überangebot auf sie ausgewirkt haben.
+- **4.11.4 Victoria, Tasmanien und Great Southern** (Oberstufe): Erkläre, wie Meeresbrisen, Breitenlage, der Südliche Ozean, Böden und kleine, von Hand bewirtschaftete Weinberge Stil und Preis der Weine von Geelong, Heathcote, dem Goulburn Valley, Tasmanien und Great Southern prägen.
+- **4.11.5 Neuseeland** (Mittelstufe): Beschreibe die wichtigsten Regionen Neuseelands und ihre Rebsorten.
+- **4.11.6 Neuseelands Etikettierungsregeln** (Oberstufe): Erkläre das GI-System Neuseelands und seine Etikettierungsregeln.
+- **4.11.7 Neuseeland im Detail** (Oberstufe): Erkläre, wie Breitenlage, das maritime Klima, der Regenschatten der Südalpen, viel Sonne und UV-Strahlung, kühle Nächte und Frost Stil und Preis der neuseeländischen Weine prägen, und vergleiche dabei Marlboroughs Wairau und Awatere Valley mit Gisborne, Nelson, Canterbury und dem Waipara Valley.
+- **4.11.8 Südafrika und Pinotage** (Mittelstufe): Beschreibe die wichtigsten Regionen und Rebsorten Südafrikas und erkenne Pinotage und einen Cape Blend.
+- **4.11.9 Wine of Origin** (Oberstufe): Erkläre die Ebenen des südafrikanischen Wine-of-Origin-Systems und was Estate Wine bedeutet.
+- **4.11.10 Südafrika im Detail** (Oberstufe): Erkläre, wie der Benguelastrom, der südöstliche Cape Doctor, Berge, Winterregen, Bewässerung, alte unbewässerte Reben und Böden Stil und Preis der Weine der Coastal Region (Paarl, Durbanville und Swartland), des Breede River Valley (Robertson und Worcester) und der Cape South Coast (Elgin, Walker Bay mit Hemel-en-Aarde und Elim) prägen.
 
 ## 5. Wein servieren und beurteilen
 
