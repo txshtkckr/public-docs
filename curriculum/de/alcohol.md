@@ -44,7 +44,7 @@ Vergleich von Ethanol, Methanol, Isopropanol und Butanol
 - **2.2.3 Vorlauf, Mittellauf und Nachlauf** (Mittelstufe): Erkläre Vorlauf, Mittellauf und Nachlauf und warum Brenner Schnitte setzen.
 - **2.2.4 Ethylenglykol und Glycerin** (Mittelstufe): Unterscheide Ethylenglykol von Glycerin und erkläre, warum eines davon giftig ist.
 
-### 2.3 Denaturierung
+### 2.3 Vergällung
 
 Warum und wie Ethanol für industrielle Zwecke ungenießbar gemacht wird
 
@@ -75,7 +75,7 @@ Kurzfristige und langfristige Auswirkungen des Alkoholkonsums
 
 - **3.2.1 Das Nervensystem** (Grundstufe): Erkläre, wie Alkohol das zentrale Nervensystem dämpft.
 - **3.2.2 Leber, Herz und Kalorien** (Grundstufe): Beschreibe die langfristigen Auswirkungen von Alkohol auf Leber und Herz sowie seinen Kaloriengehalt.
-- **3.2.3 Dehydrierung und Kater** (Grundstufe): Erkläre, wodurch Dehydrierung und Kater entstehen.
+- **3.2.3 Dehydratation und Kater** (Grundstufe): Erkläre, wodurch Dehydratation und Kater entstehen.
 - **3.2.4 Schlaf** (Grundstufe): Erkläre, wie Alkohol den Schlaf beeinflusst.
 - **3.2.5 Krebsrisiko** (Grundstufe): Erkläre, wie Alkohol das Krebsrisiko erhöht.
 - **3.2.6 Schwangerschaft** (Grundstufe): Erkläre die Risiken von Alkohol in der Schwangerschaft.

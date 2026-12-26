@@ -23,12 +23,12 @@ El proceso de producción de arroz a botella
 
 - **1.2.1 Pulido y preparación del arroz** (Básico): Explica por qué el arroz se pule, se lava, se remoja y se cuece al vapor.
 - **1.2.2 Kōji** (Básico): Explica cómo el kōji convierte el almidón del arroz en azúcar.
-- **1.2.3 Fermentación en resumen** (Básico): Describe cómo el starter y el mosto principal convierten el arroz en sake, y cómo la temperatura determina su estilo.
-- **1.2.4 El starter de levadura** (Intermedio): Compara los starters de levadura kimoto, yamahai y sokujō.
+- **1.2.3 Fermentación en resumen** (Básico): Describe cómo el pie de cuba y el mosto principal convierten el arroz en sake, y cómo la temperatura determina su estilo.
+- **1.2.4 El pie de cuba** (Intermedio): Compara los pies de cuba kimoto, yamahai y sokujō.
 - **1.2.5 Fermentación principal** (Intermedio): Describe la fermentación principal en tres etapas y la fermentación paralela múltiple.
 - **1.2.6 Prensado** (Intermedio): Compara las formas de prensar el sake y el efecto de cada una sobre él.
 - **1.2.7 Del prensado a la botella** (Básico): Describe los pasos desde el prensado hasta el embotellado: filtrado, pasteurización, dilución y maduración.
-- **1.2.8 Lo que controla el maestro cervecero** (Básico): Explica las principales decisiones que toma el maestro elaborador y cómo se reflejan en la copa.
+- **1.2.8 Lo que controla el elaborador** (Básico): Explica las principales decisiones que toma el maestro elaborador y cómo se reflejan en la copa.
 
 ### 1.3 Ciencia del sake
 
@@ -36,14 +36,14 @@ Kōji, arroz, fermentación y las cifras
 
 - **1.3.1 El kōji y sus enzimas** (Avanzado): Explica cómo los maestros elaboradores dirigen las enzimas del kōji para equilibrar el azúcar y el sabor.
 - **1.3.2 Ciencia del arroz** (Avanzado): Explica por qué el arroz para sake se comporta de forma distinta al arroz de mesa en la bodega.
-- **1.3.3 Control de la fermentación** (Avanzado): Explica cómo los maestros cerveceros dirigen y detienen la fermentación mediante la temperatura.
+- **1.3.3 Control de la fermentación** (Avanzado): Explica cómo los elaboradores dirigen y detienen la fermentación mediante la temperatura.
 - **1.3.4 Prensado y sabor** (Avanzado): Explica cómo la presión, el tiempo y la temperatura en el prensado cambian el sabor de un sake.
 - **1.3.5 Los números de la etiqueta** (Avanzado): Interpreta los valores de nihonshu-do, acidez y aminoácidos que aparecen en una etiqueta.
 - **1.3.6 Cepas de levadura Kyōkai** (Avanzado): Nombra las principales cepas de levadura Kyōkai y lo que aporta cada una a un sake.
 
 ## 2. Estilos y cata
 
-### 2.1 Grados y estilos de sake
+### 2.1 Categorías y estilos de sake
 
 Comprensión del sistema de clasificación
 
@@ -51,24 +51,24 @@ Comprensión del sistema de clasificación
 - **2.1.2 Alcohol añadido** (Básico): Explica por qué a algunos sakes se les añade alcohol y qué cambia esto.
 - **2.1.3 Las categorías de un vistazo** (Básico): Compara las categorías de sake una al lado de otra.
 - **2.1.4 Tipos especiales de sake** (Básico): Reconoce el sake nama, nigori, espumoso y envejecido.
-- **2.1.5 Ginjō-zukuri** (Intermedio): Explica cómo la elaboración al estilo ginjō crea aromas frutales.
+- **2.1.5 Ginjō-zukuri** (Intermedio): Explica cómo la elaboración al estilo ginjō crea aromas afrutados.
 - **2.1.6 El sake y el envejecimiento** (Intermedio): Explica cómo cambia el sake durante su almacenamiento.
-- **2.1.7 Hiyaoroshi y kōshū** (Intermedio): Describe el hiyaoroshi y el kōshū y cómo se elaboran.
+- **2.1.7 Hiyaoroshi y Koshu** (Intermedio): Describe el hiyaoroshi y el Koshu y cómo se elaboran.
 
-### 2.2 Degustación y evaluación
+### 2.2 Cata y evaluación
 
 Tipos de sabor, vocabulario sensorial y metodología de cata
 
 - **2.2.1 Perfiles de sabor del sake** (Intermedio): Describe los principales perfiles de sabor del sake.
 - **2.2.2 Ginjō y junmai: primeros pasos** (Básico): Compara un ginjō y un junmai uno al lado del otro.
-- **2.2.3 Aspecto** (Básico): Describe la limpidez y el color de un sake.
+- **2.2.3 Apariencia** (Básico): Describe la limpidez y el color de un sake.
 - **2.2.4 Aroma** (Básico): Describe los aromas de un sake y de dónde provienen.
-- **2.2.5 Sabor** (Básico): Describe la dulzura, la acidez, el umami y el cuerpo de un sake.
-- **2.2.6 Final** (Básico): Describe el final de boca de un sake.
-- **2.2.7 Evaluar un sake** (Básico): Evalúa la calidad de un sake y justifica tu valoración.
+- **2.2.5 Sabor** (Básico): Describe el dulzor, la acidez, el umami y el cuerpo de un sake.
+- **2.2.6 Final** (Básico): Describe el final de un sake.
+- **2.2.7 Evaluar un sake** (Básico): Evalúa la calidad de un sake y justifica tu evaluación.
 - **2.2.8 Kikizake** (Avanzado): Describe el método de cata kikizake y cómo se juzga el sake en los concursos.
 - **2.2.9 Cata de sake kimoto y sake moderno** (Intermedio): Compara un sake kimoto o yamahai con uno moderno.
-- **2.2.10 Cata de nama y kōshū** (Básico): Compara un nama con un kōshū.
+- **2.2.10 Cata de nama y Koshu** (Básico): Compara un nama con un Koshu.
 - **2.2.11 Defectos** (Avanzado): Reconoce el hine-ka, el nama-hine-ka y otros defectos del sake.
 
 ### 2.3 Más allá del sake

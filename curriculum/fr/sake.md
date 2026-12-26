@@ -53,7 +53,7 @@ Comprendre le système de classification
 - **2.1.4 Types de saké particuliers** (Basique): Reconnaissez le nama, le nigori, le saké pétillant et le saké vieilli.
 - **2.1.5 Ginjō-zukuri** (Intermédiaire): Expliquez comment le brassage de style ginjō crée des arômes fruités.
 - **2.1.6 Saké et vieillissement** (Intermédiaire): Expliquez comment le saké évolue au cours de sa conservation.
-- **2.1.7 Hiyaoroshi et kōshū** (Intermédiaire): Décrivez le hiyaoroshi et le kōshū, ainsi que leur méthode d’élaboration.
+- **2.1.7 Hiyaoroshi et koshu** (Intermédiaire): Décrivez le hiyaoroshi et le koshu, ainsi que leur méthode d’élaboration.
 
 ### 2.2 Dégustation et évaluation
 
@@ -68,7 +68,7 @@ Types de saveurs, vocabulaire sensoriel et méthodologie de dégustation
 - **2.2.7 Évaluer un saké** (Basique): Évaluez la qualité d’un saké et justifiez votre jugement.
 - **2.2.8 Kikizake** (Avancé): Décrivez la méthode de dégustation kikizake et la manière dont les concours jugent le saké.
 - **2.2.9 Déguster un saké kimoto et un saké moderne** (Intermédiaire): Comparez un saké kimoto ou yamahai avec un saké moderne.
-- **2.2.10 Déguster un nama et un kōshū** (Basique): Comparez un nama avec un kōshū.
+- **2.2.10 Déguster un nama et un koshu** (Basique): Comparez un nama avec un koshu.
 - **2.2.11 Défauts** (Avancé): Reconnaissez le hine-ka, le nama-hine-ka et les autres défauts du saké.
 
 ### 2.3 Au-delà du saké

@@ -99,15 +99,15 @@ Hefeweizen, ales sour, estilos fortes e inovação moderna
 
 Maçãs e peras fermentadas, e a planta da ginger beer
 
-- **2.6.1 O que são cidra, perada e cerveja de gengibre** (Básico): Descreva o que são cidra, perada e cerveja de gengibre, e como a lei define a cidra.
-- **2.6.2 Maçãs para cidra e peras para perada** (Intermediário): Classifique as maçãs para cidra por ácido e tanino, e explique como as peras para perada diferem.
-- **2.6.3 Como a cidra é feita** (Intermediário): Descreva como a cidra é prensada e fermentada, com leveduras selvagens ou cultivadas.
-- **2.6.4 Keeving, doçura e efervescência** (Intermediário): Explique o keeving e as outras formas pelas quais uma cidra mantém sua doçura e ganha efervescência.
-- **2.6.5 Tradições da cidra** (Intermediário): Cite as cidras e peradas protegidas da Grã-Bretanha, França, Espanha e Quebec.
+- **2.6.1 O que são sidra, perada e cerveja de gengibre** (Básico): Descreva o que são sidra, perada e cerveja de gengibre, e como a lei define a sidra.
+- **2.6.2 Maçãs para sidra e peras para perada** (Intermediário): Classifique as maçãs para sidra por ácido e tanino, e explique como as peras para perada diferem.
+- **2.6.3 Como a sidra é feita** (Intermediário): Descreva como a sidra é prensada e fermentada, com leveduras selvagens ou cultivadas.
+- **2.6.4 Keeving, doçura e efervescência** (Intermediário): Explique o keeving e as outras formas pelas quais uma sidra mantém sua doçura e ganha efervescência.
+- **2.6.5 Tradições da sidra** (Intermediário): Cite as sidras e peradas protegidas da Grã-Bretanha, França, Espanha e Quebec.
 - **2.6.6 Cerveja de gengibre** (Intermediário): Explique como a cerveja de gengibre fermentada difere do ginger ale, e o que é a planta da cerveja de gengibre.
-- **2.6.7 Degustação de cidra e perada** (Intermediário): Degustar cidra e perada, avaliando doçura, acidez, tanino e defeitos.
-- **2.6.8 Denominações francesas de cidra e perada** (Avançado): Apresente as principais regras de Pays d’Auge, Cornouaille, Pommeau de Normandie e Domfront.
-- **2.6.9 Sidra, sagardoa, cidra de gelo e Herefordshire** (Avançado): Compare as regras da cidra asturiana e basca, da cidra de gelo de Quebec e da cidra e perada de Herefordshire.
+- **2.6.7 Degustação de sidra e perada** (Intermediário): Degustar sidra e perada, avaliando doçura, acidez, tanino e defeitos.
+- **2.6.8 Denominações francesas de sidra e perada** (Avançado): Apresente as principais regras de Pays d’Auge, Cornouaille, Pommeau de Normandie e Domfront.
+- **2.6.9 Sidra, sagardoa, sidra de gelo e Herefordshire** (Avançado): Compare as regras da sidra asturiana e basca, da sidra de gelo de Quebec e da sidra e perada de Herefordshire.
 
 ## 3. Cerveja pelo mundo
 
@@ -141,7 +141,7 @@ O que um rótulo deve informar e como decifrá-lo
 
 ### 4.1 Serviço, harmonização e chope
 
-Temperatura, vidraria, harmonização com comida e sistemas de chope
+Temperatura, copos e taças, harmonização com comida e sistemas de chope
 
 - **4.1.1 Temperatura de serviço** (Básico): Sirva cada estilo de cerveja na temperatura certa.
 - **4.1.2 Taças e copos** (Básico): Escolha o copo ideal para cada estilo de cerveja.
@@ -162,7 +162,7 @@ Identificação e prevenção de defeitos comuns
 - **4.2.4 Ésteres** (Intermediário): Reconheça os defeitos causados por ésteres e saiba quando eles são desejáveis.
 - **4.2.5 DMS e fenólicos** (Intermediário): Reconheça os defeitos de DMS e de compostos fenólicos e identifique suas causas.
 - **4.2.6 Oxidação e contaminação** (Intermediário): Reconheça a oxidação e a contaminação e saiba como preveni-las.
-- **4.2.7 Light-strike (efeito da luz) e tabela de referência** (Intermediário): Reconheça o light-strike e use a tabela de referência de sabores indesejados.
+- **4.2.7 Gosto de luz e tabela de referência** (Intermediário): Reconheça o gosto de luz e use a tabela de referência de sabores indesejados.
 - **4.2.8 Treinamento de limiares** (Avançado): Explique como os painéis são treinados com cervejas contaminadas de propósito e como medem os limiares de percepção.
 - **4.2.9 Degustação para identificar defeitos** (Intermediário): Detecte sabores indesejados em uma degustação.
 

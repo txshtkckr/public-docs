@@ -49,7 +49,7 @@ Da colheita ao barril
 - **3.2.3 Conversão malolática e maturação** (Intermediário): Explique o que a conversão malolática e a maturação fazem a um vinho tinto.
 - **3.2.4 Carvalho** (Básico): Explique o que o carvalho confere a um vinho e quando os produtores evitam usá-lo.
 
-### 3.3 Castas tintas internacionalmente importantes
+### 3.3 Uvas tintas internacionalmente importantes
 
 Cabernet Sauvignon, Merlot, Syrah/Shiraz e Pinot Noir
 
@@ -72,7 +72,7 @@ Estilos de branco, sur lie e degustação
 - **3.4.5 Vinificação do rosé** (Básico): Descreva as formas de se fazer um rosé.
 - **3.4.6 Vinho laranja/âmbar** (Avançado): Explique como o vinho laranja é feito e qual é o seu sabor.
 
-### 3.5 Castas brancas internacionalmente importantes
+### 3.5 Uvas brancas internacionalmente importantes
 
 Chardonnay, Sauvignon Blanc, Pinot Grigio e Riesling
 
@@ -95,11 +95,11 @@ Métodos tradicional e de tanque, Champagne e Prosecco
 - **3.6.6 Outras formas de fazer vinho espumante** (Avançado): Descreva as etapas dos métodos ancestral, de transferência, Charmat e Asti e da carbonatação, e explique por que cada um convém às suas uvas e à sua faixa de preço.
 - **3.6.7 Vinhos espumantes da Europa além de Champagne** (Avançado): Explique como as uvas, o tempo mínimo sobre as borras, o método de produção e a escala moldam o estilo e o preço do Crémant, dos espumantes de Saumur e Vouvray, das categorias Guarda e Guarda Superior do Cava, do Sekt alemão e austríaco e do espumante inglês.
 - **3.6.8 Espumantes de método tradicional do Novo Mundo** (Avançado): Explique como a latitude, a altitude e a neblina permitem que a Tasmânia, o Yarra Valley, as Adelaide Hills, Marlborough, o Anderson Valley, Carneros e os produtores de Cap Classique produzam vinho base de alta acidez para espumantes de método tradicional, e como o tempo sobre as borras e a colheita manual moldam seu preço.
-- **3.6.9 Degustação de espumantes não vintage e vintage** (Avançado): Deguste e compare um vinho de método tradicional não vintage com um vintage ou do Novo Mundo.
+- **3.6.9 Degustação de espumantes sem safra e safrados** (Avançado): Deguste e compare um vinho de método tradicional sem safra com um safrado ou do Novo Mundo.
 
 ### 3.7 Vinhos doces e fortificados
 
-Vinhos doces, Porto, Jerez e Madeira
+Vinhos doces, Porto, Xerez e Madeira
 
 - **3.7.1 Vinificação de vinhos doces** (Básico): Explique as formas de deixar um vinho doce.
 - **3.7.2 Concentrando os açúcares da uva** (Intermediário): Explique a podridão nobre, a colheita tardia, a secagem e o vinho de gelo, e prove um vinho doce.
@@ -130,147 +130,155 @@ Vinhos doces, Porto, Jerez e Madeira
 
 Velho e Novo Mundo, indicações geográficas e hierarquias de qualidade
 
-- **4.1.1 Velho Mundo e Novo Mundo** (Básico): Compare o Velho e o Novo Mundo do vinho e explique o que o nome de uma vila revela.
+- **4.1.1 Velho Mundo e Novo Mundo** (Básico): Compare o Velho e o Novo Mundo do vinho e explique o que o nome de um vilarejo revela.
 - **4.1.2 Lendo um rótulo** (Básico): Leia as informações básicas de um rótulo de vinho e explique por que a rotulagem é importante.
 - **4.1.3 Indicações geográficas** (Intermediário): Explique as indicações geográficas e a classificação de vinhos da União Europeia.
 - **4.1.4 Hierarquias de qualidade** (Intermediário): Explique as hierarquias de qualidade nacionais e regionais.
 
-### 4.2 França
+### 4.2 Países do vinho em resumo
+
+França, Itália, Espanha, o Novo Mundo e o vinho espumante
+
+- **4.2.1 França, Itália e Espanha em resumo** (Básico): Citar as regiões mais conhecidas da França, da Itália e da Espanha e as uvas e os estilos pelos quais cada uma é conhecida.
+- **4.2.2 O Novo Mundo em resumo** (Básico): Associar as regiões mais conhecidas do Novo Mundo à uva com que cada uma ficou famosa.
+- **4.2.3 Vinho espumante em resumo** (Básico): Explicar de onde vêm as bolhas no método tradicional e no método em tanque, e qual é o sabor de cada um.
+
+### 4.3 França
 
 Regiões e uvas, de Bordeaux ao Rhône
 
-- **4.2.1 Bordeaux e Borgonha** (Intermediário): Descreva Bordeaux e a Borgonha, suas uvas e estilos.
-- **4.2.2 Champagne, Alsácia, Ródano e Vale do Loire** (Intermediário): Descreva as outras regiões clássicas da França e seus estilos.
-- **4.2.3 Languedoc-Roussillon e Provence** (Intermediário): Descreva o sul da França: os blends de Minervois, os vinhos varietais de Pays d’Oc e o rosé de Provence.
-- **4.2.4 Gamay e Grenache** (Intermediário): Reconheça as uvas Gamay e Grenache e onde são cultivadas.
-- **4.2.5 Cabernet Franc** (Avançado): Reconheça a Cabernet Franc e onde é cultivada.
-- **4.2.6 Chenin Blanc, Viognier, Gewürztraminer e Semillon** (Intermediário): Reconheça as uvas Chenin Blanc, Viognier, Gewürztraminer e Semillon e onde são cultivadas.
-- **4.2.7 Marsanne / Roussanne e Melon de Bourgogne** (Avançado): Identifique o casal de brancos do Vale do Rhône Setentrional e a Melon de Bourgogne, a uva de Muscadet.
-- **4.2.8 Petit Verdot, Cinsault e Trousseau / Poulsard** (Avançado): Identifique três tintos franceses a mais: o Petit Verdot de Bordeaux, a Cinsault do sul e a Trousseau e Poulsard da Jura.
-- **4.2.9 A Borgonha além da Côte d’Or** (Avançado): Explique como altitude, local, solo, rendimentos e reputação fazem os vinhos das Hautes Côtes, da Côte Chalonnaise, do Mâconnais e do Beaujolais diferirem em estilo e preço dos da Côte d’Or.
-- **4.2.10 O Jura e a Suíça** (Avançado): Explique como os climas frescos de montanha, as uvas nativas, o véu de levedura e os vinhedos íngremes e caros moldam o estilo, o preço e a escassez dos vinhos do Jura e da Suíça.
-- **4.2.11 O Loire em profundidade** (Avançado): Explique como o gradiente climático, os solos e a variação entre safras do Loire moldam os estilos de Muscadet, Anjou-Saumur, Touraine e dos vinhedos do centro.
-- **4.2.12 O Rhône em profundidade** (Avançado): Explique como clima, encosta, solos e regras das denominações moldam o estilo e o preço dos vinhos do Rhône Setentrional e Meridional.
-- **4.2.13 O Sudoeste da França e o Sul em profundidade** (Avançado): Explique como os climas atlântico e mediterrâneo, as uvas locais e os modelos de IGP e de denominação moldam o estilo e o preço dos vinhos do Sudoeste da França, do Languedoc-Roussillon e de Bandol.
+- **4.3.1 Bordeaux e Borgonha** (Intermediário): Descreva Bordeaux e a Borgonha, suas uvas e estilos.
+- **4.3.2 Champagne, Alsácia, Rhône e Vale do Loire** (Intermediário): Descreva as outras regiões clássicas da França e seus estilos.
+- **4.3.3 Languedoc-Roussillon e Provence** (Intermediário): Descreva o sul da França: os cortes de Minervois, os vinhos varietais de Pays d’Oc e o rosé de Provence.
+- **4.3.4 Gamay e Grenache** (Intermediário): Reconheça as uvas Gamay e Grenache e onde são cultivadas.
+- **4.3.5 Cabernet Franc** (Avançado): Reconheça a Cabernet Franc e onde é cultivada.
+- **4.3.6 Chenin Blanc, Viognier, Gewürztraminer e Semillon** (Intermediário): Reconheça as uvas Chenin Blanc, Viognier, Gewürztraminer e Semillon e onde são cultivadas.
+- **4.3.7 Marsanne / Roussanne e Melon de Bourgogne** (Avançado): Identifique o casal de brancos do Vale do Rhône Setentrional e a Melon de Bourgogne, a uva de Muscadet.
+- **4.3.8 Petit Verdot, Cinsault e Trousseau / Poulsard** (Avançado): Identifique três tintos franceses a mais: o Petit Verdot de Bordeaux, a Cinsault do sul e a Trousseau e Poulsard da Jura.
+- **4.3.9 A Borgonha além da Côte d’Or** (Avançado): Explique como altitude, local, solo, rendimentos e reputação fazem os vinhos das Hautes Côtes, da Côte Chalonnaise, do Mâconnais e do Beaujolais diferirem em estilo e preço dos da Côte d’Or.
+- **4.3.10 O Jura e a Suíça** (Avançado): Explique como os climas frios de montanha, as uvas nativas, o véu de levedura e os vinhedos íngremes e caros moldam o estilo, o preço e a escassez dos vinhos do Jura e da Suíça.
+- **4.3.11 O Loire em profundidade** (Avançado): Explique como o gradiente climático, os solos e a variação entre safras do Loire moldam os estilos de Muscadet, Anjou-Saumur, Touraine e dos vinhedos do centro.
+- **4.3.12 O Rhône em profundidade** (Avançado): Explique como clima, encosta, solos e regras das denominações moldam o estilo e o preço dos vinhos do Rhône Setentrional e Meridional.
+- **4.3.13 O Sudoeste da França e o Sul em profundidade** (Avançado): Explique como os climas atlântico e mediterrâneo, as uvas locais e os modelos de IGP e de denominação moldam o estilo e o preço dos vinhos do Sudoeste da França, do Languedoc-Roussillon e de Bandol.
 
-### 4.3 Itália
+### 4.4 Itália
 
 Regiões e uvas, do Piemonte ao sul
 
-- **4.3.1 As regiões vinícolas da Itália** (Intermediário): Nomeie as principais regiões vinícolas da Itália e o que cada uma produz.
-- **4.3.2 Itália em profundidade** (Intermediário): Descreva as principais regiões, uvas e classificações da Itália.
-- **4.3.3 Norte da Itália em profundidade** (Avançado): Explique como a altitude, o abrigo dos Alpes, os solos de encosta e de planície, os rendimentos e as regras de DOC e IGT moldam o estilo e o preço dos vinhos do Alto Ádige, do Trentino, de Collio, de Friuli Grave e das zonas Classico de Soave e Valpolicella.
-- **4.3.4 Centro da Itália em profundidade** (Avançado): Explique como as brisas do mar, os solos variados, os locais de colina, o solo vulcânico, os rendimentos e a reputação moldam o estilo e o preço de Bolgheri, Vino Nobile di Montepulciano, Orvieto e Frascati.
-- **4.3.5 Sul da Itália em profundidade** (Avançado): Explique como a altitude, os solos vulcânicos, o calor, as uvas de maturação tardia e o sistema de DOC e IGT da Sicília e da Puglia moldam o estilo e o preço de Taurasi, Greco di Tufo, Aglianico del Vulture, dos tintos da Puglia, da DOC Sicilia, de Terre Siciliane e do Etna.
-- **4.3.6 Sangiovese** (Intermediário): Reconheça a Sangiovese e os vinhos que ela produz na Toscana.
-- **4.3.7 Nebbiolo, Barbera, Corvina e Montepulciano** (Intermediário): Reconheça as outras principais uvas tintas da Itália e compare-as.
-- **4.3.8 Aglianico, Nerello Mascalese, Lambrusco, Lagrein e Sagrantino** (Avançado): Identifique cinco tintos italianos a mais, do espumante do Lambrusco ao tanino robusto de Sagrantino, e onde cada um é cultivado.
-- **4.3.9 Garganega, Fiano, Verdicchio e Cortese** (Intermediário): Reconheça as principais uvas brancas da Itália e compare-as.
-- **4.3.10 Arneis e Falanghina / Greco** (Avançado): Identifique a Arneis do Piemonte e a Falanghina e Greco da Campânia.
+- **4.4.1 As regiões vinícolas da Itália** (Intermediário): Nomeie as principais regiões vinícolas da Itália e o que cada uma produz.
+- **4.4.2 Itália em profundidade** (Intermediário): Descreva as principais regiões, uvas e classificações da Itália.
+- **4.4.3 Norte da Itália em profundidade** (Avançado): Explique como a altitude, o abrigo dos Alpes, os solos de encosta e de planície, os rendimentos e as regras de DOC e IGT moldam o estilo e o preço dos vinhos do Alto Adige, do Trentino, de Collio, de Friuli Grave e das zonas Classico de Soave e Valpolicella.
+- **4.4.4 Centro da Itália em profundidade** (Avançado): Explique como as brisas do mar, os solos variados, os locais de colina, o solo vulcânico, os rendimentos e a reputação moldam o estilo e o preço de Bolgheri, Vino Nobile di Montepulciano, Orvieto e Frascati.
+- **4.4.5 Sul da Itália em profundidade** (Avançado): Explique como a altitude, os solos vulcânicos, o calor, as uvas de maturação tardia e o sistema de DOC e IGT da Sicília e da Puglia moldam o estilo e o preço de Taurasi, Greco di Tufo, Aglianico del Vulture, dos tintos da Puglia, da DOC Sicilia, de Terre Siciliane e do Etna.
+- **4.4.6 Sangiovese** (Intermediário): Reconheça a Sangiovese e os vinhos que ela produz na Toscana.
+- **4.4.7 Nebbiolo, Barbera, Corvina e Montepulciano** (Intermediário): Reconheça as outras principais uvas tintas da Itália e compare-as.
+- **4.4.8 Aglianico, Nerello Mascalese, Lambrusco, Lagrein e Sagrantino** (Avançado): Identifique cinco tintos italianos a mais, do espumante do Lambrusco ao tanino robusto de Sagrantino, e onde cada um é cultivado.
+- **4.4.9 Garganega, Fiano, Verdicchio e Cortese** (Intermediário): Reconheça as principais uvas brancas da Itália e compare-as.
+- **4.4.10 Arneis e Falanghina / Greco** (Avançado): Identifique a Arneis do Piemonte e a Falanghina e Greco da Campânia.
 
-### 4.4 Espanha e Portugal
+### 4.5 Espanha e Portugal
 
 Regiões, Tempranillo, Albariño e termos de envelhecimento espanhóis
 
-- **4.4.1 Espanha** (Intermediário): Descreva as principais regiões vinícolas da Espanha e o que elas produzem.
-- **4.4.2 Tempranillo** (Intermediário): Reconheça a Tempranillo e onde ela é cultivada.
-- **4.4.3 Termos de envelhecimento espanhóis** (Intermediário): Explique Crianza, Reserva e Gran Reserva.
-- **4.4.4 Norte da Espanha além de Rioja** (Avançado): Explique como a altitude, a chuva, os solos, a idade das vinhas e os rendimentos permitidos moldam o estilo e o preço dos vinhos de Calatayud, Cariñena, Penedès, Toro, Rueda, Bierzo e do Vino de la Tierra de Castilla y León.
-- **4.4.5 Centro e sudeste da Espanha, e Vinos de Pago** (Avançado): Explique como um clima quente e seco, a escolha das uvas e as regras de rendimento definem o estilo e o preço dos vinhos de La Mancha, Valdepeñas, Valencia, Jumilla e Yecla, e descreva o que um Vino de Pago exige.
-- **4.4.6 Albariño** (Intermediário): Reconheça a Albariño e onde ela é cultivada.
-- **4.4.7 Verdejo, Viura, Xarel·lo, Graciano, Mencía, Godello e Bobal** (Avançado): Identifique as outras uvas principais da Espanha e as regiões que as definem, de Verdejo de Rueda até Bobal de Utiel-Requena.
-- **4.4.8 Portugal** (Avançado): Descreva as principais regiões e uvas de vinhos de mesa de Portugal.
-- **4.4.9 Portugal: Dão, Bairrada, Lisboa e Alentejo** (Avançado): Descreva as categorias DOC e Vinho Regional de Portugal e explique como as montanhas, o Atlântico, o calor e a irrigação moldam os vinhos do Dão, da Bairrada, de Lisboa e do Alentejo.
-- **4.4.10 Verdelho, Malvasia e Tinta Barroca / Tinto Cão** (Avançado): Identifique a Verdelho e Malvasia da Madeira e duas das uvas de Porto do Douro.
+- **4.5.1 Espanha** (Intermediário): Descreva as principais regiões vinícolas da Espanha e o que elas produzem.
+- **4.5.2 Tempranillo** (Intermediário): Reconheça a Tempranillo e onde ela é cultivada.
+- **4.5.3 Termos de envelhecimento espanhóis** (Intermediário): Explique Crianza, Reserva e Gran Reserva.
+- **4.5.4 Norte da Espanha além de Rioja** (Avançado): Explique como a altitude, a chuva, os solos, a idade das vinhas e os rendimentos permitidos moldam o estilo e o preço dos vinhos de Calatayud, Cariñena, Penedès, Toro, Rueda, Bierzo e do Vino de la Tierra de Castilla y León.
+- **4.5.5 Centro e sudeste da Espanha, e Vinos de Pago** (Avançado): Explique como um clima quente e seco, a escolha das uvas e as regras de rendimento definem o estilo e o preço dos vinhos de La Mancha, Valdepeñas, Valencia, Jumilla e Yecla, e descreva o que um Vino de Pago exige.
+- **4.5.6 Albariño** (Intermediário): Reconheça a Albariño e onde ela é cultivada.
+- **4.5.7 Verdejo, Viura, Xarel·lo, Graciano, Mencía, Godello e Bobal** (Avançado): Identifique as outras uvas principais da Espanha e as regiões que as definem, de Verdejo de Rueda até Bobal de Utiel-Requena.
+- **4.5.8 Portugal** (Avançado): Descreva as principais regiões e uvas de vinhos de mesa de Portugal.
+- **4.5.9 Portugal: Dão, Bairrada, Lisboa e Alentejo** (Avançado): Descreva as categorias DOC e Vinho Regional de Portugal e explique como as montanhas, o Atlântico, o calor e a irrigação moldam os vinhos do Dão, da Bairrada, de Lisboa e do Alentejo.
+- **4.5.10 Verdelho, Malvasia e Tinta Barroca / Tinto Cão** (Avançado): Identifique a Verdelho e Malvasia da Madeira e duas das uvas de Porto do Douro.
 
-### 4.5 Alemanha, Áustria e Hungria
+### 4.6 Alemanha, Áustria e Hungria
 
 Regiões, rotulagem alemã e Furmint
 
-- **4.5.1 Alemanha e seus rótulos** (Intermediário): Descreva as regiões da Alemanha e saiba ler um rótulo de vinho alemão.
-- **4.5.2 Nahe, Rheinhessen, Pfalz, Baden e Franken** (Avançado): Explique como o clima, os solos, as uvas e a estrutura do Nahe, do Rheinhessen, do Pfalz, do Baden e do Franken moldam o estilo, a qualidade e o preço de seus vinhos.
-- **4.5.3 Pinot Blanc, Müller-Thurgau e Silvaner** (Avançado): Identifique as outras uvas brancas da Alemanha e onde cada uma atinge seu melhor potencial.
-- **4.5.4 Áustria** (Avançado): Descreva as principais regiões e uvas da Áustria.
-- **4.5.5 Weinviertel e Burgenland** (Avançado): Compare o Grüner Veltliner do Weinviertel com os tintos e os vinhos doces do Burgenland, explicando cada estilo a partir do clima, do solo e das regras da DAC.
-- **4.5.6 Grüner Veltliner** (Avançado): Identifique a Grüner Veltliner, o branco assinatura da Áustria.
-- **4.5.7 Hungria e Tokaj** (Intermediário): Descreva como o Tokaji Aszú é feito de Furmint botritizada, como o rótulo indica a doçura e qual é o seu sabor.
-- **4.5.8 Tokaj além do Aszú** (Avançado): Explique como Tokaj foi delimitada e como são feitos seus Szamorodni, Eszencia e Furmint seco.
-- **4.5.9 Furmint** (Intermediário): Reconheça a Furmint e compare-a com as outras uvas brancas da lição.
-- **4.5.10 Europa Central e Oriental em resumo** (Avançado): Explicar como o clima, as uvas nativas, a história dos mercados e a guerra moldam os vinhos da Eslovênia, da Croácia, da Polônia, da Romênia, da Moldávia, da Ucrânia, da Bulgária e da Geórgia, incluindo o vinho âmbar de qvevri.
+- **4.6.1 Alemanha e seus rótulos** (Intermediário): Descreva as regiões da Alemanha e saiba ler um rótulo de vinho alemão.
+- **4.6.2 Nahe, Rheinhessen, Pfalz, Baden e Franken** (Avançado): Explique como o clima, os solos, as uvas e a estrutura do Nahe, do Rheinhessen, do Pfalz, do Baden e do Franken moldam o estilo, a qualidade e o preço de seus vinhos.
+- **4.6.3 Pinot Blanc, Müller-Thurgau e Silvaner** (Avançado): Identifique as outras uvas brancas da Alemanha e onde cada uma atinge seu melhor potencial.
+- **4.6.4 Áustria** (Avançado): Descreva as principais regiões e uvas da Áustria.
+- **4.6.5 Weinviertel e Burgenland** (Avançado): Compare o Grüner Veltliner do Weinviertel com os tintos e os vinhos doces do Burgenland, explicando cada estilo a partir do clima, do solo e das regras da DAC.
+- **4.6.6 Grüner Veltliner** (Avançado): Identifique a Grüner Veltliner, o branco assinatura da Áustria.
+- **4.6.7 Hungria e Tokaj** (Intermediário): Descreva como o Tokaji Aszú é feito de Furmint botritizada, como o rótulo indica a doçura e qual é o seu sabor.
+- **4.6.8 Tokaj além do Aszú** (Avançado): Explique como Tokaj foi delimitada e como são feitos seus Szamorodni, Eszencia e Furmint seco.
+- **4.6.9 Furmint** (Intermediário): Reconheça a Furmint e compare-a com as outras uvas brancas da lição.
+- **4.6.10 Europa Central e Oriental em resumo** (Avançado): Explicar como o clima, as uvas nativas, a história dos mercados e a guerra moldam os vinhos da Eslovênia, da Croácia, da Polônia, da Romênia, da Moldávia, da Ucrânia, da Bulgária e da Geórgia, incluindo o vinho âmbar de qvevri.
 
-### 4.6 Grécia e Levante
+### 4.7 Grécia e Levante
 
 Grécia, Líbano e Israel
 
-- **4.6.1 Grécia** (Avançado): Descreva o clima da Grécia, suas principais regiões vinícolas e como suas DOPs ligam um lugar a uma uva.
-- **4.6.2 Santorini** (Avançado): Explique como o solo vulcânico, o vento e as videiras conduzidas em cesto moldam os vinhos de Santorini, e conheça o Nykteri e o Vinsanto.
-- **4.6.3 Assyrtiko** (Avançado): Identifique a Assyrtiko, a uva branca que mantém a acidez em clima quente.
-- **4.6.4 Naoussa e Amyndeon** (Avançado): Descreva Naoussa e Amyndeon, as denominações de Xinomavro do norte da Grécia, e seus estilos.
-- **4.6.5 Xinomavro** (Avançado): Identifique a Xinomavro e compare-a com a Nebbiolo.
-- **4.6.6 O Peloponeso** (Avançado): Descreva Nemeia, Mantineia e Mavrodaphne de Patras, e explique o que é o Retsina.
-- **4.6.7 Agiorgitiko** (Avançado): Identifique a Agiorgitiko, a uva tinta mais plantada da Grécia.
-- **4.6.8 Líbano e Israel** (Avançado): Explique como a altitude, o clima e a história moldam os vinhos do vale do Bekaa, no Líbano, e das regiões de colinas de Israel, incluindo a produção kosher.
-- **4.6.9 Degustação de Assyrtiko e Xinomavro** (Avançado): Deguste e descreva lado a lado um branco de Santorini e um tinto de Naoussa.
+- **4.7.1 Grécia** (Avançado): Descreva o clima da Grécia, suas principais regiões vinícolas e como suas DOPs ligam um lugar a uma uva.
+- **4.7.2 Santorini** (Avançado): Explique como o solo vulcânico, o vento e as videiras conduzidas em cesto moldam os vinhos de Santorini, e conheça o Nykteri e o Vinsanto.
+- **4.7.3 Assyrtiko** (Avançado): Identifique a Assyrtiko, a uva branca que mantém a acidez em clima quente.
+- **4.7.4 Naoussa e Amyndeon** (Avançado): Descreva Naoussa e Amyndeon, as denominações de Xinomavro do norte da Grécia, e seus estilos.
+- **4.7.5 Xinomavro** (Avançado): Identifique a Xinomavro e compare-a com a Nebbiolo.
+- **4.7.6 O Peloponeso** (Avançado): Descreva Nemeia, Mantineia e Mavrodaphne de Patras, e explique o que é o Retsina.
+- **4.7.7 Agiorgitiko** (Avançado): Identifique a Agiorgitiko, a uva tinta mais plantada da Grécia.
+- **4.7.8 Líbano e Israel** (Avançado): Explique como a altitude, o clima e a história moldam os vinhos do vale do Bekaa, no Líbano, e das regiões de colinas de Israel, incluindo a produção kosher.
+- **4.7.9 Degustação de Assyrtiko e Xinomavro** (Avançado): Deguste e descreva lado a lado um branco de Santorini e um tinto de Naoussa.
 
-### 4.7 China e Japão
+### 4.8 China e Japão
 
 Ningxia, Shandong, Yamanashi e Koshu
 
-- **4.7.1 China e Japão** (Avançado): Explique como os invernos frios e secos de Ningxia e a chuva de verão em Shandong e no Japão moldam a viticultura, a escolha das uvas, o estilo e o custo na China e no Japão.
+- **4.8.1 China e Japão** (Avançado): Explique como os invernos frios e secos de Ningxia e a chuva de verão em Shandong e no Japão moldam a viticultura, a escolha das uvas, o estilo e o custo na China e no Japão.
 
-### 4.8 Terroir
+### 4.9 Terroir
 
 Local, solo, porta-enxerto, clone e idade da videira
 
-- **4.8.1 Energia da videira e escala climática** (Avançado): Explique como a videira transforma luz solar em açúcar, e o clima em escala macro, meso e micro.
-- **4.8.2 Solos** (Avançado): Explique como a drenagem, o calor e a química do solo, além dos tipos de solo, moldam um vinho, com exemplos clássicos.
-- **4.8.3 Exposição solar, altitude e clima do local** (Avançado): Explique como exposição solar, altitude, amplitude térmica diária e estresse hídrico se manifestam no copo.
-- **4.8.4 Porta-enxerto, clone e idade da videira** (Avançado): Explique como porta-enxerto, clone e idade da videira moldam um vinho.
+- **4.9.1 Energia da videira e escala climática** (Avançado): Explique como a videira transforma luz solar em açúcar, e o clima em escala macro, meso e micro.
+- **4.9.2 Solos** (Avançado): Explique como a drenagem, o calor e a química do solo, além dos tipos de solo, moldam um vinho, com exemplos clássicos.
+- **4.9.3 Exposição solar, altitude e clima do local** (Avançado): Explique como exposição solar, altitude, amplitude térmica diária e estresse hídrico se manifestam no copo.
+- **4.9.4 Porta-enxerto, clone e idade da videira** (Avançado): Explique como porta-enxerto, clone e idade da videira moldam um vinho.
 
-### 4.9 Regiões clássicas em profundidade
+### 4.10 Regiões clássicas em profundidade
 
-Borgonha, Bordeaux, Champagne, Barolo, Rioja e Mosela
+Borgonha, Bordeaux, Champagne, Barolo, Rioja e Mosel
 
-- **4.9.1 Borgonha: a Côte d’Or** (Avançado): Explique as vilas da Côte d’Or e as classificações de vinhedos.
-- **4.9.2 Bordeaux, comuna por comuna** (Avançado): Explique as comunas de Bordeaux e suas classificações.
-- **4.9.3 Champagne: vilas e crus** (Avançado): Explique as vilas de Champagne e a classificação de crus.
-- **4.9.4 Barolo e Barbaresco** (Avançado): Explique as vilas e os nomes de vinhedos de Barolo e Barbaresco.
-- **4.9.5 Rioja: zonas, vilas e idade** (Avançado): Explique as zonas de Rioja, os vinhos de vila e as categorias de envelhecimento.
-- **4.9.6 O Mosel, o Rheingau e o VDP** (Avançado): Explique a nomenclatura de vinhedos únicos e a classificação VDP.
-- **4.9.7 O preço de uma garrafa** (Avançado): Explique como a terra, o rendimento, o carvalho, a embalagem, o imposto especial de consumo e demais impostos, as margens comerciais, a reputação, a escassez, a safra e as notas dos críticos compõem o preço de um vinho, por que dois vinhos de uma mesma região têm preços diferentes e por que o Champagne custa mais do que um espumante de método tanque.
+- **4.10.1 Borgonha: a Côte d’Or** (Avançado): Explique os vilarejos da Côte d’Or e as classificações de vinhedos.
+- **4.10.2 Bordeaux, comuna por comuna** (Avançado): Explique as comunas de Bordeaux e suas classificações.
+- **4.10.3 Champagne: vilarejos e crus** (Avançado): Explique os vilarejos de Champagne e a classificação de crus.
+- **4.10.4 Barolo e Barbaresco** (Avançado): Explique os vilarejos e os nomes de vinhedos de Barolo e Barbaresco.
+- **4.10.5 Rioja: zonas, vilarejos e idade** (Avançado): Explique as zonas de Rioja, os vinhos de vilarejo e as categorias de envelhecimento.
+- **4.10.6 O Mosel, o Rheingau e o VDP** (Avançado): Explique a nomenclatura de vinhedos únicos e a classificação VDP.
+- **4.10.7 O preço de uma garrafa** (Avançado): Explique como a terra, o rendimento, o carvalho, a embalagem, o imposto especial de consumo e demais impostos, as margens comerciais, a reputação, a escassez, a safra e as notas dos críticos compõem o preço de um vinho, por que dois vinhos de uma mesma região têm preços diferentes e por que o Champagne custa mais do que um espumante de método tanque.
 
-### 4.10 As Américas
+### 4.11 As Américas
 
 EUA, Argentina e Chile
 
-- **4.10.1 Os Estados Unidos** (Intermediário): Descreva as principais regiões vinícolas dos EUA.
-- **4.10.2 Regras de rotulagem dos EUA** (Avançado): Explique as regras dos EUA para indicar a uva, a origem e a safra no rótulo.
-- **4.10.3 As regiões da Califórnia em profundidade** (Avançado): Explique como a névoa, o resfriamento do Pacífico, a altitude e o preço das uvas moldam o estilo e o preço dos vinhos das principais AVAs da Califórnia.
-- **4.10.4 Washington, Oregon e Nova York** (Avançado): Compare como a sombra de chuva e a irrigação em Washington, um clima marítimo fresco no Oregon e a moderação dos lagos em Nova York moldam seus vinhos.
-- **4.10.5 Canadá e Icewine** (Avançado): Explique como a moderação dos lagos e as condições desérticas moldam os vinhos canadenses, e por que o Icewine é feito como é e custa o que custa.
-- **4.10.6 Zinfandel/Primitivo** (Intermediário): Reconheça o Zinfandel e o Primitivo e onde são cultivados.
-- **4.10.7 Petite Sirah/Durif** (Avançado): Identifique a Petite Sirah, o tinto escuro e intenso da Califórnia, conhecido como Durif na Austrália.
-- **4.10.8 Argentina e Malbec** (Intermediário): Descreva as regiões da Argentina e reconheça o Malbec.
-- **4.10.9 Argentina em profundidade** (Avançado): Explique como a altitude, a latitude, a irrigação com água do degelo, o ar seco, os solos e o sistema de Indicações Geográficas moldam o estilo e o preço dos vinhos de Mendoza (Luján de Cuyo, Maipú e Vale de Uco), Salta, San Juan e Patagônia.
-- **4.10.10 Torrontés** (Avançado): Identifique a Torrontés, a branca aromática da Argentina, em seu melhor em Salta.
-- **4.10.11 Chile e Carmenère** (Intermediário): Descreva as regiões do Chile e reconheça o Carmenère.
-- **4.10.12 Chile em profundidade** (Avançado): Explique como a Corrente de Humboldt, a cordilheira costeira, o resfriamento andino, a chuva e o sistema de denominações, com seus termos Costa, Entre Cordilleras e Andes, moldam o estilo e o preço dos vinhos do Chile, do Elqui ao Bío-Bío.
-- **4.10.13 Uruguai e a Tannat** (Avançado): Explique como o clima atlântico úmido do Uruguai, os solos e as escolhas no vinhedo e na vinícola moldam o estilo da sua Tannat, e compare-a com a Tannat de Madiran.
+- **4.11.1 Os Estados Unidos** (Intermediário): Descreva as principais regiões vinícolas dos EUA.
+- **4.11.2 Regras de rotulagem dos EUA** (Avançado): Explique as regras dos EUA para indicar a uva, a origem e a safra no rótulo.
+- **4.11.3 As regiões da Califórnia em profundidade** (Avançado): Explique como a névoa, o resfriamento do Pacífico, a altitude e o preço das uvas moldam o estilo e o preço dos vinhos das principais AVAs da Califórnia.
+- **4.11.4 Washington, Oregon e Nova York** (Avançado): Compare como a sombra de chuva e a irrigação em Washington, um clima marítimo frio no Oregon e a moderação dos lagos em Nova York moldam seus vinhos.
+- **4.11.5 Canadá e Icewine** (Avançado): Explique como a moderação dos lagos e as condições desérticas moldam os vinhos canadenses, e por que o Icewine é feito como é e custa o que custa.
+- **4.11.6 Zinfandel/Primitivo** (Intermediário): Reconheça o Zinfandel e o Primitivo e onde são cultivados.
+- **4.11.7 Petite Sirah/Durif** (Avançado): Identifique a Petite Sirah, o tinto escuro e intenso da Califórnia, conhecido como Durif na Austrália.
+- **4.11.8 Argentina e Malbec** (Intermediário): Descreva as regiões da Argentina e reconheça o Malbec.
+- **4.11.9 Argentina em profundidade** (Avançado): Explique como a altitude, a latitude, a irrigação com água do degelo, o ar seco, os solos e o sistema de Indicações Geográficas moldam o estilo e o preço dos vinhos de Mendoza (Luján de Cuyo, Maipú e Vale de Uco), Salta, San Juan e Patagônia.
+- **4.11.10 Torrontés** (Avançado): Identifique a Torrontés, a branca aromática da Argentina, em seu melhor em Salta.
+- **4.11.11 Chile e Carmenère** (Intermediário): Descreva as regiões do Chile e reconheça o Carmenère.
+- **4.11.12 Chile em profundidade** (Avançado): Explique como a Corrente de Humboldt, a cordilheira costeira, o resfriamento andino, a chuva e o sistema de denominações, com seus termos Costa, Entre Cordilleras e Andes, moldam o estilo e o preço dos vinhos do Chile, do Elqui ao Bío-Bío.
+- **4.11.13 Uruguai e a Tannat** (Avançado): Explique como o clima atlântico úmido do Uruguai, os solos e as escolhas no vinhedo e na vinícola moldam o estilo da sua Tannat, e compare-a com a Tannat de Madiran.
 
-### 4.11 Austrália, Nova Zelândia e África do Sul
+### 4.12 Austrália, Nova Zelândia e África do Sul
 
 Regiões, rotulagem e Pinotage
 
-- **4.11.1 Austrália** (Intermediário): Descreva as principais regiões da Austrália e suas uvas.
-- **4.11.2 As GIs da Austrália** (Avançado): Explique os níveis de GI da Austrália e suas regras de rotulagem.
-- **4.11.3 As regiões de volume do interior da Austrália** (Avançado): Explique como o calor, a pouca chuva, a irrigação pelo sistema Murray–Darling, o terreno plano, a mecanização e as grandes vinícolas moldam o estilo e o preço dos vinhos da Riverland, de Murray Darling e da Riverina, e como as exportações a granel, as tarifas da China e o excesso de oferta os afetaram.
-- **4.11.4 Vitória, Tasmânia e Great Southern** (Avançado): Explique como as brisas marinhas, a latitude, o Oceano Austral, os solos e os vinhedos pequenos e trabalhados à mão moldam o estilo e o preço dos vinhos de Geelong, Heathcote, Goulburn Valley, Tasmânia e Great Southern.
-- **4.11.5 Nova Zelândia** (Intermediário): Descreva as principais regiões da Nova Zelândia e suas uvas.
-- **4.11.6 Regras de rotulagem da Nova Zelândia** (Avançado): Explique o sistema de GI da Nova Zelândia e suas regras de rotulagem.
-- **4.11.7 Nova Zelândia em profundidade** (Avançado): Explique como a latitude, o clima marítimo, a sombra de chuva dos Alpes do Sul, a alta insolação e radiação UV, as noites frescas e a geada moldam o estilo e o preço dos vinhos da Nova Zelândia, comparando os vales de Wairau e Awatere, em Marlborough, com Gisborne, Nelson, Canterbury e o Vale de Waipara.
-- **4.11.8 África do Sul e Pinotage** (Intermediário): Descreva as principais regiões e uvas da África do Sul, e reconheça o Pinotage e um Cape Blend.
-- **4.11.9 Wine of Origin** (Avançado): Explique os níveis do sistema Wine of Origin da África do Sul e o que significa Estate Wine.
-- **4.11.10 África do Sul em profundidade** (Avançado): Explique como a Corrente de Benguela, o vento de sudeste Cape Doctor, as montanhas, a chuva de inverno, a irrigação, as vinhas velhas de sequeiro e os solos moldam o estilo e o preço dos vinhos da Coastal Region (Paarl, Durbanville e Swartland), do Breede River Valley (Robertson e Worcester) e da Cape South Coast (Elgin, Walker Bay com Hemel-en-Aarde, e Elim).
+- **4.12.1 Austrália** (Intermediário): Descreva as principais regiões da Austrália e suas uvas.
+- **4.12.2 As IGs da Austrália** (Avançado): Explique os níveis de IG da Austrália e suas regras de rotulagem.
+- **4.12.3 As regiões de volume do interior da Austrália** (Avançado): Explique como o calor, a pouca chuva, a irrigação pelo sistema Murray–Darling, o terreno plano, a mecanização e as grandes vinícolas moldam o estilo e o preço dos vinhos da Riverland, de Murray Darling e da Riverina, e como as exportações a granel, as tarifas da China e o excesso de oferta os afetaram.
+- **4.12.4 Vitória, Tasmânia e Great Southern** (Avançado): Explique como as brisas marinhas, a latitude, o Oceano Austral, os solos e os vinhedos pequenos e trabalhados à mão moldam o estilo e o preço dos vinhos de Geelong, Heathcote, Goulburn Valley, Tasmânia e Great Southern.
+- **4.12.5 Nova Zelândia** (Intermediário): Descreva as principais regiões da Nova Zelândia e suas uvas.
+- **4.12.6 Regras de rotulagem da Nova Zelândia** (Avançado): Explique o sistema de IG da Nova Zelândia e suas regras de rotulagem.
+- **4.12.7 Nova Zelândia em profundidade** (Avançado): Explique como a latitude, o clima marítimo, a sombra de chuva dos Alpes do Sul, a alta insolação e radiação UV, as noites frescas e a geada moldam o estilo e o preço dos vinhos da Nova Zelândia, comparando os vales de Wairau e Awatere, em Marlborough, com Gisborne, Nelson, Canterbury e o Vale de Waipara.
+- **4.12.8 África do Sul e Pinotage** (Intermediário): Descreva as principais regiões e uvas da África do Sul, e reconheça o Pinotage e um Cape Blend.
+- **4.12.9 Wine of Origin** (Avançado): Explique os níveis do sistema Wine of Origin da África do Sul e o que significa Estate Wine.
+- **4.12.10 África do Sul em profundidade** (Avançado): Explique como a Corrente de Benguela, o vento de sudeste Cape Doctor, as montanhas, a chuva de inverno, a irrigação, as vinhas velhas de sequeiro e os solos moldam o estilo e o preço dos vinhos da Coastal Region (Paarl, Durbanville e Swartland), do Breede River Valley (Robertson e Worcester) e da Cape South Coast (Elgin, Walker Bay com Hemel-en-Aarde, e Elim).
 
 ## 5. Servir e avaliar o vinho
 
@@ -285,7 +293,7 @@ Taças, decantação, gestão de adega, defeitos do vinho e harmonização com a
 - **5.1.5 Oxidação, gosto de rolha, calor e luz** (Básico): Reconheça oxidação, gosto de rolha e danos causados por calor e luz.
 - **5.1.6 Defeitos do vinho em resumo** (Intermediário): Reconheça os defeitos mais comuns do vinho pelo cheiro.
 - **5.1.7 Defeitos de enxofre, leveduras e bactérias** (Avançado): Reconheça defeitos causados por enxofre, leveduras e bactérias.
-- **5.1.8 Defeitos no limiar de percepção** (Avançado): Julgue quando um defeito está logo abaixo ou acima do que a maioria dos provadores percebe.
+- **5.1.8 Defeitos no limiar de percepção** (Avançado): Julgue quando um defeito está logo abaixo ou acima do que a maioria dos degustadores percebe.
 - **5.1.9 Avaliando a qualidade** (Intermediário): Julgue a qualidade de um vinho pelo equilíbrio, persistência, intensidade e complexidade.
 - **5.1.10 Descrever e justificar** (Avançado): Descreva um vinho e justifique um julgamento de qualidade e prontidão para consumo.
 - **5.1.11 Comida e vinho** (Básico): Harmonize comida e vinho e explique por que uma harmonização funciona.

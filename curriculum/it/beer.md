@@ -8,7 +8,7 @@ Ogni argomento ha un livello. Base copre l’essenziale per parlare della materi
 
 ### 1.1 Come si produce la birra
 
-Dal grano al bicchiere: il processo di fermentazione
+Dal cereale al bicchiere: il processo di fermentazione
 
 - **1.1.1 Benvenuto** (Base): Orientati nel corso sulla birra e nei suoi tre livelli.
 - **1.1.2 Ale e lager** (Base): Distingui le ale dalle lager in base al lievito e alla temperatura di fermentazione.
@@ -21,9 +21,9 @@ Malto, luppolo, lievito, acqua e additivi
 - **1.2.1 Il malto** (Base): Spiega che cosa dona il malto a una birra: zuccheri, colore e sapore.
 - **1.2.2 Il luppolo** (Base): Spiega che cosa dona il luppolo a una birra e in quali forme i birrai lo acquistano.
 - **1.2.3 Il lievito** (Base): Spiega che cosa fa il lievito in una birra e in che cosa differiscono i lieviti ale e lager.
-- **1.2.4 Lieviti da birra di frumento, selvaggi e altamente flocculanti** (Intermedio): Distingui i lieviti da birra di frumento, selvaggi e altamente flocculanti in base a ciò che fanno alla birra.
+- **1.2.4 Lieviti da birra di frumento, selvatici e altamente flocculanti** (Intermedio): Distingui i lieviti da birra di frumento, selvatici e altamente flocculanti in base a ciò che fanno alla birra.
 - **1.2.5 L’acqua di produzione** (Intermedio): Spiega come i minerali dell’acqua di produzione influenzano lo stile di una birra.
-- **1.2.6 Gli adjunct** (Intermedio): Spiega perché i birrai aggiungono gli adjunct e che cosa cambiano in una birra.
+- **1.2.6 I succedanei** (Intermedio): Spiega perché i birrai aggiungono i succedanei e che cosa cambiano in una birra.
 - **1.2.7 I quattro ingredienti insieme** (Base): Riassumi che cosa apportano alla birra malto, luppolo, lievito e acqua.
 
 ### 1.3 Scienza della birrificazione
@@ -44,7 +44,7 @@ Valutazione sensoriale e metodologia di degustazione
 - **2.1.1 Per iniziare** (Base): Confronta tre birre fianco a fianco con un metodo strutturato.
 - **2.1.2 Aspetto** (Base): Descrivi il colore, la limpidezza e la schiuma di una birra.
 - **2.1.3 Aroma** (Base): Descrivi gli aromi di una birra e la loro intensità.
-- **2.1.4 Sapore e sensazioni in bocca** (Base): Descrivi il sapore e le sensazioni tattili di una birra in bocca.
+- **2.1.4 Sapore e sensazione in bocca** (Base): Descrivi il sapore e la sensazione in bocca di una birra.
 - **2.1.5 Da dove arrivano i sapori** (Intermedio): Risali ai sapori di una birra partendo da malto, tostatura, luppoli e lievito.
 - **2.1.6 Finale** (Base): Descrivi il finale di una birra e quanto dura.
 - **2.1.7 Valutare una birra** (Base): Valuta la qualità di una birra e motiva il tuo giudizio.
@@ -54,7 +54,7 @@ Valutazione sensoriale e metodologia di degustazione
 Tradizione inglese, craft americano e ale tedesche
 
 - **2.2.1 La tradizione delle ale inglesi** (Base): Descrivi la tradizione delle ale inglesi e i suoi stili principali.
-- **2.2.2 Le ale artigianali americane** (Base): Descrivi come i birrai artigianali americani hanno reinventato la pale ale e la IPA.
+- **2.2.2 Le ale artigianali americane** (Base): Descrivi come i birrai artigianali americani hanno reinventato la pale ale e l’IPA.
 - **2.2.3 Le ale tedesche** (Intermedio): Descrivi gli stili di ale tedesche e come vengono prodotti.
 - **2.2.4 Lievito e stile di ale** (Intermedio): Spiega come il ceppo di lievito definisce uno stile di ale.
 - **2.2.5 Degustare le ale** (Base): Confronta nel bicchiere ale di tradizioni diverse.
@@ -66,7 +66,7 @@ Trappiste, fattoriane, lambic e acide fiamminghe
 
 - **2.3.1 Ale trappiste e d’abbazia** (Intermedio): Descrivi le ale trappiste e d’abbazia e gli stili che producono.
 - **2.3.2 Birre di fattoria e witbier** (Intermedio): Descrivi saison, bière de garde e witbier.
-- **2.3.3 Lambic** (Intermedio): Spiega la fermentazione spontanea e la famiglia delle lambic.
+- **2.3.3 Lambic** (Intermedio): Spiega la fermentazione spontanea e la famiglia dei lambic.
 - **2.3.4 Flemish sour ale** (Intermedio): Descrivi le Flemish red e brown ale e come vengono acidificate.
 - **2.3.5 Gli stili belgi e acidi in sintesi** (Intermedio): Scopri quali sono gli stili belgi e acidi e che cosa distingue ciascuno.
 
@@ -75,10 +75,10 @@ Trappiste, fattoriane, lambic e acide fiamminghe
 Pilsner, Helles, Bock, Dunkel e Märzen
 
 - **2.4.1 La nascita della Pilsner** (Base): Spiega come è nata la Pilsner e perché ha cambiato il modo di fare la birra.
-- **2.4.2 Come funziona la maturazione a freddo** (Intermedio): Spiega come la maturazione a freddo rende pulita una lager.
+- **2.4.2 Come funziona la lagerizzazione** (Intermedio): Spiega come la lagerizzazione rende pulita una lager.
 - **2.4.3 Pilsner e Helles** (Base): Descrivi la Pilsner tedesca e la Helles.
 - **2.4.4 Lager scure e stagionali** (Intermedio): Descrivi la Dunkel, le lager stagionali di Monaco, la Vienna lager e la Schwarzbier.
-- **2.4.5 American light lager** (Base): Descrivi la American light lager e come gli aggiunti ne definiscono il carattere.
+- **2.4.5 American light lager** (Base): Descrivi la American light lager e come i succedanei ne definiscono il carattere.
 - **2.4.6 Gli stili lager in sintesi** (Base): Scopri quali sono i principali stili lager e che cosa distingue ciascuno.
 - **2.4.7 Degustare le lager** (Base): Confronta le lager nel bicchiere.
 
@@ -91,7 +91,7 @@ Hefeweizen, ale acide, stili forti e innovazione moderna
 - **2.5.3 Birre forti e birre affumicate** (Intermedio): Descrivi le birre forti e le birre affumicate.
 - **2.5.4 Gli stili craft moderni** (Intermedio): Descrivi gli stili craft moderni e da dove provengono.
 - **2.5.5 Degustare birre di frumento e birre acide** (Intermedio): Confronta le birre di frumento e le birre acide nel bicchiere.
-- **2.5.6 Gli stili wheat e sour in sintesi** (Intermedio): Riconosci gli stili wheat e sour e che cosa distingue ciascuno.
+- **2.5.6 Gli stili di frumento e acidi in sintesi** (Intermedio): Riconosci gli stili di frumento e quelli acidi e che cosa distingue ciascuno.
 - **2.5.7 Giudicare una birra in base alle linee guida** (Avanzato): Valuta una birra secondo le linee guida del suo stile.
 - **2.5.8 Degustare secondo lo stile** (Intermedio): Valuta una birra rispetto al suo stile durante una degustazione.
 
@@ -101,7 +101,7 @@ Mele e pere fermentate, e la pianta della ginger beer
 
 - **2.6.1 Cosa sono il sidro, il perry e la ginger beer** (Base): Descrivi cosa sono il sidro, il perry e la ginger beer e come la legge definisce il sidro.
 - **2.6.2 Mele da sidro e pere da perry** (Intermedio): Classifica le mele da sidro in base ad acidità e tannino, e spiega in cosa differiscono le pere da perry.
-- **2.6.3 Come si produce il sidro** (Intermedio): Delinea come il sidro viene pressato e fermentato, con lievito selvaggio o selezionato.
+- **2.6.3 Come si produce il sidro** (Intermedio): Delinea come il sidro viene pressato e fermentato, con lievito selvatico o selezionato.
 - **2.6.4 Keeving, dolcezza e frizzantezza** (Intermedio): Spiega il keeving e gli altri modi in cui un sidro mantiene la sua dolcezza e ottiene la sua frizzantezza.
 - **2.6.5 Tradizioni del sidro** (Intermedio): Indica i sidri e i perry protetti di Gran Bretagna, Francia, Spagna e Quebec.
 - **2.6.6 Ginger beer** (Intermedio): Spiega come la ginger beer fermentata differisce dal ginger ale, e cos’è la ginger beer plant.
@@ -162,7 +162,7 @@ Identificazione e prevenzione dei difetti comuni
 - **4.2.4 Esteri** (Intermedio): Riconosci i difetti legati agli esteri e quando gli esteri sono desiderati.
 - **4.2.5 DMS e fenoli** (Intermedio): Riconosci i difetti da DMS e da fenoli e individua le loro cause.
 - **4.2.6 Ossidazione e contaminazione** (Intermedio): Riconosci l’ossidazione e la contaminazione e come prevenirle.
-- **4.2.7 Gusto di luce e tabella di riferimento** (Intermedio): Riconosci il gusto di luce e usa la tabella di riferimento dei difetti aromatici.
+- **4.2.7 Colpo di luce e tabella di riferimento** (Intermedio): Riconosci il colpo di luce e usa la tabella di riferimento dei difetti aromatici.
 - **4.2.8 Allenamento alle soglie** (Avanzato): Spiega come i panel si allenano con birre addizionate e misurano le soglie.
 - **4.2.9 Degustare alla ricerca dei difetti** (Intermedio): Individua i difetti aromatici in una degustazione.
 

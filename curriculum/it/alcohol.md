@@ -14,7 +14,7 @@ Come il gusto, l’olfatto e la percezione del sapore funzionano in tutte le bev
 - **1.1.2 I cinque gusti di base** (Base): Indica i cinque gusti di base e da dove proviene ciascuno in una bevanda.
 - **1.1.3 L’olfatto** (Base): Spiega l’olfatto ortonasale e retronasale e perché l’olfatto costituisce la maggior parte del sapore.
 - **1.1.4 Ruote degli aromi e soglie** (Intermedio): Usa una ruota degli aromi e spiega le soglie sensoriali.
-- **1.1.5 Sensazioni tattili e temperatura** (Base): Spiega come le sensazioni tattili, la temperatura e la fatica sensoriale cambiano ciò che percepiamo.
+- **1.1.5 Sensazione in bocca e temperatura** (Base): Spiega come la sensazione in bocca, la temperatura e la fatica sensoriale cambiano ciò che percepiamo.
 - **1.1.6 Difetti presenti in ogni bevanda** (Intermedio): Riconosci i difetti che si trovano in ogni tipo di bevanda.
 
 ## 2. La chimica dell’alcol

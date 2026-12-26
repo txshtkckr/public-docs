@@ -42,7 +42,7 @@ Lúpulo, levadura, agua y malta en profundidad
 Evaluación sensorial y metodología de cata
 
 - **2.1.1 Primeros pasos** (Básico): Compara tres cervezas lado a lado con un método estructurado.
-- **2.1.2 Aspecto** (Básico): Describe el color, la claridad y la espuma de una cerveza.
+- **2.1.2 Apariencia** (Básico): Describe el color, la limpidez y la espuma de una cerveza.
 - **2.1.3 Aroma** (Básico): Describe los aromas de una cerveza y su intensidad.
 - **2.1.4 Sabor y sensación en boca** (Básico): Describe el sabor y la sensación en boca de una cerveza.
 - **2.1.5 De dónde vienen los sabores** (Intermedio): Rastrea los sabores de una cerveza hasta su malta, tostado, lúpulo y levadura.
@@ -51,7 +51,7 @@ Evaluación sensorial y metodología de cata
 
 ### 2.2 Estilos de ale
 
-Tradición inglesa, artesanales americanas y Ales alemanas
+Tradición inglesa, artesanales americanas y ales alemanas
 
 - **2.2.1 La tradición de las ales inglesas** (Básico): Describe la tradición de las ales inglesas y sus principales estilos.
 - **2.2.2 Las ales artesanales estadounidenses** (Básico): Describe cómo los cerveceros artesanales estadounidenses reinventaron la pale ale y la IPA.
@@ -66,7 +66,7 @@ Sour trappista, de granja, lambic y flamencos
 
 - **2.3.1 Ales trapenses y de abadía** (Intermedio): Describe las ales trapenses y de abadía y los estilos que elaboran.
 - **2.3.2 Ales rurales y witbier** (Intermedio): Describe la saison, la bière de garde y la witbier.
-- **2.3.3 Lambic** (Intermedio): Explica la fermentación espontánea y la familia de los lambic.
+- **2.3.3 Lambic** (Intermedio): Explica la fermentación espontánea y la familia de las lambics.
 - **2.3.4 Cervezas ácidas flamencas** (Intermedio): Describe las ales rojas y marrones flamencas y cómo se acidifican.
 - **2.3.5 Estilos belgas y ácidos de un vistazo** (Intermedio): Nombra los estilos belgas y ácidos y qué distingue a cada uno.
 
@@ -162,7 +162,7 @@ Identificación y prevención de defectos comunes
 - **4.2.4 Ésteres** (Intermedio): Reconoce los defectos causados por ésteres y cuándo se buscan.
 - **4.2.5 DMS y fenoles** (Intermedio): Reconoce los defectos de DMS y de fenoles e identifica sus causas.
 - **4.2.6 Oxidación y contaminación** (Intermedio): Reconoce la oxidación y la contaminación, y cómo prevenirlas.
-- **4.2.7 Sabor a luz y tabla de referencia** (Intermedio): Reconoce el sabor a luz y usa la tabla de referencia de sabores defectuosos.
+- **4.2.7 Golpe de luz y tabla de referencia** (Intermedio): Reconoce el golpe de luz y usa la tabla de referencia de sabores defectuosos.
 - **4.2.8 Entrenamiento de umbrales** (Avanzado): Explica cómo se entrenan los paneles con cervezas dopadas y cómo se miden los umbrales.
 - **4.2.9 Cata de defectos** (Intermedio): Detecta sabores defectuosos en una cata.
 

@@ -14,15 +14,15 @@ Aprende las herramientas esenciales que todo barman necesita: cocteleras, colado
 - **1.1.2 Herramientas para mezclar** (Básico): Aprende los nombres de las herramientas para mezclar una bebida y para qué sirve cada una.
 - **1.1.3 Herramientas para colar** (Básico): Aprende los nombres de los coladores y cuándo usar cada uno.
 - **1.1.4 Herramientas para medir y servir** (Básico): Aprende los nombres de las herramientas para medir y servir una bebida.
-- **1.1.5 Herramientas para decorar** (Intermedio): Aprende los nombres de las herramientas para decorar y para qué sirve cada una.
+- **1.1.5 Herramientas de guarnición** (Intermedio): Aprende los nombres de las herramientas de guarnición y para qué sirve cada una.
 
 ### 1.2 Técnicas de mezcla
 
-Domina los métodos básicos de mezcla: agitar, remover/batir, machacar, construir, mezclar y en capas.
+Domina los métodos básicos de mezcla: agitar, remover, machacar, montar en el vaso, batir en batidora y servir en capas.
 
 - **1.2.1 Agitado** (Básico): Agita bien una bebida.
-- **1.2.2 Mezclado con cuchara** (Básico): Remueve bien una bebida.
-- **1.2.3 Macerado, montado directo en el vaso y licuado** (Básico): Macera, monta directamente en el vaso y licua una bebida.
+- **1.2.2 Removido** (Básico): Remueve bien una bebida.
+- **1.2.3 Machacado, montaje directo en el vaso y batidora** (Básico): Machaca, monta directamente en el vaso y bate en batidora una bebida.
 - **1.2.4 ¿Agitar o remover?** (Básico): Elige entre agitar y remover una bebida.
 - **1.2.5 Clara de huevo** (Intermedio): Usa la clara de huevo para dar textura con el agitado en seco y el agitado inverso.
 - **1.2.6 Técnicas avanzadas** (Avanzado): Usa las técnicas avanzadas de mezcla.
@@ -34,22 +34,22 @@ Aprende habilidades esenciales de servicio: colado, recubrimiento de vasos, enfr
 - **1.3.1 Colado** (Intermedio): Cuela una bebida y elige entre el colado simple y el doble colado.
 - **1.3.2 Preparación de la copa** (Intermedio): Prepara una copa: enfriada, escarchada o enjuagada.
 - **1.3.3 Hielo** (Intermedio): Elige el hielo adecuado para cada bebida.
-- **1.3.4 Decoración y presentación** (Intermedio): Decora y presenta una bebida.
+- **1.3.4 Guarnición y presentación** (Intermedio): Decora y presenta una bebida.
 
 ## 2. Ingredientes y recetas
 
 ### 2.1 Ingredientes
 
-Explora los destilados, licores, mezcladores, jarabes, amargos y guarniciones esenciales utilizados en la elaboración de cócteles.
+Explora los destilados, licores, mezcladores, jarabes, bitters y guarniciones esenciales utilizados en la elaboración de cócteles.
 
 - **2.1.1 Destilados base** (Básico): Describe los destilados base de los cócteles.
 - **2.1.2 Modificadores en resumen** (Básico): Nombra los modificadores comunes y los cócteles clásicos a los que pertenece cada uno.
 - **2.1.3 Licores y modificadores** (Intermedio): Describe los licores, vermuts y otros modificadores en los cócteles.
-- **2.1.4 Mezcladores, siropes y bitters** (Básico): Describe los mezcladores, siropes y bitters que necesita un bar.
-- **2.1.5 Guarniciones** (Intermedio): Describe las guarniciones frescas, saladas y especiales.
+- **2.1.4 Mezcladores, jarabes y bitters** (Básico): Describe los mezcladores, jarabes y bitters que necesita un bar.
+- **2.1.5 Guarniciones** (Intermedio): Describe las guarniciones frescas, sápidas y especiales.
 - **2.1.6 Licores herbales, florales y de aperitivo** (Intermedio): Describe los licores herbales, florales, frutales y de aperitivo.
-- **2.1.7 Siropes y endulzantes** (Intermedio): Prepara siropes y endulzantes más allá del almíbar simple.
-- **2.1.8 Bitters para cócteles** (Intermedio): Explica qué son los bitters para cócteles, su origen y cómo un toque de ellos cambia una bebida.
+- **2.1.7 Jarabes y endulzantes** (Intermedio): Prepara jarabes y endulzantes más allá del jarabe simple.
+- **2.1.8 Bitters para cócteles** (Intermedio): Explica qué son los bitters para cócteles, su origen y cómo un golpe de ellos cambia una bebida.
 - **2.1.9 Bitters artesanales y amari** (Avanzado): Describe los bitters artesanales y los amari.
 - **2.1.10 Qué hace el laboratorio del bar** (Intermedio): Describe qué hace el laboratorio del bar y qué elabora.
 - **2.1.11 Salmuera y glutamato monosódico** (Intermedio): Usa soluciones salinas y glutamato monosódico para sazonar una bebida.
@@ -85,7 +85,7 @@ Estudia los cócteles más importantes del mundo: sus recetas, historia, variaci
 Aplica tus conocimientos catando y comparando cócteles: explorando cómo los destilados base transforman la misma plantilla en bebidas completamente diferentes.
 
 - **2.3.1 Cómo degustar un cóctel** (Básico): Degusta un cóctel con sentido crítico.
-- **2.3.2 Sour y stirred** (Básico): Compara un sour con una bebida preparada en vaso mezclador (stirred).
+- **2.3.2 Sour y removido** (Básico): Compara un sour con una bebida removida.
 - **2.3.3 Una plantilla, tres destilados** (Básico): Compara una misma plantilla preparada con tres destilados.
 - **2.3.4 Una plantilla, tres personalidades** (Básico): Compara las tres personalidades de una misma plantilla.
 - **2.3.5 El marco del equilibrio** (Intermedio): Aplica el marco del equilibrio a un cóctel.
@@ -96,13 +96,13 @@ Aplica tus conocimientos catando y comparando cócteles: explorando cómo los de
 
 ### 3.1 Historia y cultura de cócteles
 
-Explora la rica historia de los cócteles: desde sus orígenes previos a la Prohibición hasta la cultura tiki y el moderno renacimiento artesanal.
+Explora la rica historia de los cócteles: desde sus orígenes previos a la Ley Seca hasta la cultura tiki y el moderno renacimiento artesanal.
 
 - **3.1.1 La edad de oro** (Intermedio): Rastrea los orígenes del cóctel en su edad de oro.
 - **3.1.2 El hielo y la revolución** (Intermedio): Explica cómo el comercio del hielo cambió las bebidas.
-- **3.1.3 Los clásicos previos a la Prohibición y el aperitivo** (Intermedio): Nombra los clásicos previos a la Prohibición y describe la tradición del aperitivo.
-- **3.1.4 La Prohibición** (Intermedio): Describe cómo la Prohibición cambió la forma de beber: speakeasies, ginebra de bañera y sours.
-- **3.1.5 El legado de la Prohibición** (Avanzado): Explica el legado de la Prohibición: la diáspora de bartenders y el gusto tras la derogación.
+- **3.1.3 Los clásicos previos a la Ley Seca y el aperitivo** (Intermedio): Nombra los clásicos previos a la Ley Seca y describe la tradición del aperitivo.
+- **3.1.4 La Ley Seca** (Intermedio): Describe cómo la Ley Seca cambió la forma de beber: speakeasies, ginebra de bañera y sours.
+- **3.1.5 El legado de la Ley Seca** (Avanzado): Explica el legado de la Ley Seca: la diáspora de bartenders y el gusto tras la derogación.
 - **3.1.6 Tiki: Donn Beach** (Intermedio): Describe cómo Donn Beach creó el tiki.
 - **3.1.7 Tiki: Trader Vic** (Intermedio): Describe a Trader Vic y el Mai Tai.
 - **3.1.8 Tiki: técnica y legado** (Intermedio): Describe las técnicas y el legado del tiki.
@@ -118,10 +118,10 @@ Técnicas avanzadas con ingredientes utilizadas en bares de alta gama: lavado co
 
 - **3.2.1 Lavado con grasa (fat washing)** (Avanzado): Prepara un destilado lavado con grasa.
 - **3.2.2 Cócteles envejecidos en barrica** (Avanzado): Prepara cócteles en lote envejecidos en barrica.
-- **3.2.3 Tinturas** (Avanzado): Prepara tinturas y úsalas en tus tragos.
-- **3.2.4 Superjugo** (Avanzado): Prepara superjugo.
+- **3.2.3 Tinturas** (Avanzado): Prepara tinturas y úsalas en tus cócteles.
+- **3.2.4 Superjuice** (Avanzado): Prepara superjuice.
 - **3.2.5 Cordiales y shrubs** (Avanzado): Prepara cordiales y shrubs.
-- **3.2.6 Clarificación** (Avanzado): Clarifica un trago mediante el lavado con leche o con gelatina.
+- **3.2.6 Clarificación** (Avanzado): Clarifica un cóctel mediante el lavado con leche o con gelatina.
 - **3.2.7 Carbonatación** (Avanzado): Carbonata un cóctel.
 - **3.2.8 Guarniciones deshidratadas y polvos** (Avanzado): Prepara guarniciones deshidratadas y polvos.
 - **3.2.9 Equilibrio con números** (Avanzado): Equilibra una bebida según su Brix y su acidez.

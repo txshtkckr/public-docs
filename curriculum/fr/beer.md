@@ -11,7 +11,7 @@ Chaque thème a un niveau. Basique couvre l’essentiel pour parler du sujet ave
 Du grain au verre : le processus de brassage
 
 - **1.1.1 Bienvenue** (Basique): Repérez-vous dans le cours sur la bière et ses trois niveaux.
-- **1.1.2 Ale et lager** (Basique): Distinguez l’ale du lager grâce à sa levure et à sa température de fermentation.
+- **1.1.2 Ale et lager** (Basique): Distinguez l’ale de la lager grâce à sa levure et à sa température de fermentation.
 - **1.1.3 Comment la bière est brassée** (Basique): Décrivez chaque étape du brassage, de l’empâtage à la fermentation et au conditionnement.
 
 ### 1.2 Les ingrédients de la bière
@@ -65,7 +65,7 @@ Tradition anglaise, craft américain et ales allemandes
 Trappistes, farmhouse, lambic et sours flamands
 
 - **2.3.1 Bières trappistes et d’abbaye** (Intermédiaire): Décrivez les bières trappistes et d’abbaye ainsi que les styles qu’elles brassent.
-- **2.3.2 Bières de ferme et witbier** (Intermédiaire): Décrivez la saison, la bière de garde et la witbier.
+- **2.3.2 Bières de ferme et Witbier** (Intermédiaire): Décrivez la saison, la bière de garde et la Witbier.
 - **2.3.3 Lambic** (Intermédiaire): Expliquez la fermentation spontanée et la famille des lambics.
 - **2.3.4 Les bières acides flamandes** (Intermédiaire): Décrivez les bières flamandes rouges et brunes (Flemish red et Flemish brown ales) et la manière dont elles sont acidifiées.
 - **2.3.5 Les styles belges et acides en un coup d’œil** (Intermédiaire): Citez les styles belges et acides et ce qui distingue chacun d’eux.
@@ -75,7 +75,7 @@ Trappistes, farmhouse, lambic et sours flamands
 Pilsner, Helles, Bock, Dunkel et Märzen
 
 - **2.4.1 La naissance de la Pilsner** (Basique): Expliquez comment la Pilsner est née et pourquoi elle a transformé le brassage.
-- **2.4.2 Comment fonctionne la fermentation basse et la garde à froid** (Intermédiaire): Expliquez comment la maturation à froid donne une lager nette et propre.
+- **2.4.2 Comment fonctionne la fermentation basse et la garde à froid** (Intermédiaire): Expliquez comment la maturation à froid donne une lager bien nette.
 - **2.4.3 Pilsner et Helles** (Basique): Décrivez la Pilsner allemande et la Helles.
 - **2.4.4 Les lagers brunes et de saison** (Intermédiaire): Décrivez la Dunkel, les lagers de saison de Munich, la Vienna lager et la Schwarzbier.
 - **2.4.5 La lager légère américaine** (Basique): Décrivez la lager légère américaine et la façon dont les adjuvants la façonnent.
@@ -99,12 +99,12 @@ Hefeweizen, ales sours, styles puissants et innovation moderne
 
 Pommes et poires fermentées, et le ginger beer plant
 
-- **2.6.1 Ce que sont le cidre, le poiré et la ginger beer** (Basique): Décrivez ce que sont le cidre, le poiré et la ginger beer, ainsi que la définition légale du cidre.
+- **2.6.1 Ce que sont le cidre, le poiré et le ginger beer** (Basique): Décrivez ce que sont le cidre, le poiré et le ginger beer, ainsi que la définition légale du cidre.
 - **2.6.2 Pommes à cidre et poires à poiré** (Intermédiaire): Classez les pommes à cidre selon leur acidité et leur tanin, et expliquez en quoi les poires à poiré diffèrent.
 - **2.6.3 Comment le cidre est fabriqué** (Intermédiaire): Décrivez comment le cidre est pressé et fermenté, avec des levures sauvages ou sélectionnées.
 - **2.6.4 Keeving, douceur et effervescence** (Intermédiaire): Expliquez le keeving et les autres méthodes par lesquelles un cidre conserve sa douceur et obtient son effervescence.
 - **2.6.5 Traditions cidricoles** (Intermédiaire): Nommez les cidres et poirés protégés de Grande-Bretagne, de France, d’Espagne et du Québec.
-- **2.6.6 La ginger beer** (Intermédiaire): Expliquez en quoi la ginger beer brassée diffère du ginger ale, et ce qu’est la « ginger beer plant ».
+- **2.6.6 Le ginger beer** (Intermédiaire): Expliquez en quoi le ginger beer brassé diffère du ginger ale, et ce qu’est la « ginger beer plant ».
 - **2.6.7 Déguster le cidre et le poiré** (Intermédiaire): Dégustez du cidre et du poiré en jugeant la douceur, l’acidité, le tanin et les défauts.
 - **2.6.8 Appellations françaises de cidre et de poiré** (Avancé): Énoncez les principales règles du Pays d’Auge, de Cornouaille, du Pommeau de Normandie et du Domfront.
 - **2.6.9 Sidra, sagardoa, cidre de glace et Herefordshire** (Avancé): Comparez les règles du cidre asturien et basque, du cidre de glace québécois, et du cidre et poiré du Herefordshire.
@@ -156,9 +156,9 @@ Température, verrerie, accords mets-bière et systèmes à la pression
 
 Identifier et prévenir les défauts courants
 
-- **4.2.1 Qu’est-ce qu’un faux goût ?** (Intermédiaire): Expliquez ce qu’est un faux goût et comment fonctionnent les seuils de détection.
+- **4.2.1 Qu’est-ce qu’un faux-goût ?** (Intermédiaire): Expliquez ce qu’est un faux-goût et comment fonctionnent les seuils de détection.
 - **4.2.2 Diacétyle et acétaldéhyde** (Intermédiaire): Reconnaissez le diacétyle et l’acétaldéhyde et identifiez-en les causes.
-- **4.2.3 Alcools de fusel** (Intermédiaire): Reconnaissez les alcools de fusel et citez-en les causes.
+- **4.2.3 Alcools supérieurs** (Intermédiaire): Reconnaissez les alcools supérieurs et citez-en les causes.
 - **4.2.4 Esters** (Intermédiaire): Reconnaissez les défauts liés aux esters et sachez quand les esters sont recherchés.
 - **4.2.5 DMS et phénols** (Intermédiaire): Reconnaissez les défauts liés au DMS et aux phénols et citez-en les causes.
 - **4.2.6 Oxydation et contamination** (Intermédiaire): Reconnaissez l’oxydation et la contamination et sachez comment les prévenir.

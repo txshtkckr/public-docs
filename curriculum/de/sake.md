@@ -15,7 +15,7 @@ Was ist Sake und warum ist er einzigartig?
 - **1.1.3 Was Sake ist** (Grundstufe): Erkläre, woraus Sake gemacht wird und wie er sich von Wein und Bier unterscheidet.
 - **1.1.4 Sake-Reis** (Grundstufe): Unterscheide Sake-Reis von Speisereis und nenne die wichtigsten Sake-Reissorten.
 - **1.1.5 Sake-Reis anbauen** (Mittelstufe): Beschreibe, wie Sake-Reis im Lauf des Jahres angebaut wird und warum seine Herkunft wichtig ist.
-- **1.1.6 Ein Sake-Etikett lesen** (Grundstufe): Lies Güteklasse, Poliergrad und weitere wichtige Angaben auf einem Sake-Etikett.
+- **1.1.6 Ein Sake-Etikett lesen** (Grundstufe): Lies Klasse, Poliergrad und weitere wichtige Angaben auf einem Sake-Etikett.
 
 ### 1.2 Wie Sake hergestellt wird
 
@@ -25,7 +25,7 @@ Der Herstellungsprozess von Reis bis zur Flasche
 - **1.2.2 Kōji** (Grundstufe): Erkläre, wie Kōji Reisstärke in Zucker umwandelt.
 - **1.2.3 Die Gärung im Überblick** (Grundstufe): Beschreibe, wie der Hefestarter und die Hauptmaische Reis in Sake verwandeln, und wie die Temperatur den Stil prägt.
 - **1.2.4 Der Hefestarter** (Mittelstufe): Vergleiche die Hefestarter Kimoto, Yamahai und Sokujō.
-- **1.2.5 Hauptgärung** (Mittelstufe): Beschreibe die dreistufige Hauptgärung und die mehrfache Parallelgärung.
+- **1.2.5 Hauptgärung** (Mittelstufe): Beschreibe die dreistufige Hauptgärung und die multiple parallele Gärung.
 - **1.2.6 Pressen** (Mittelstufe): Vergleiche die Methoden, mit denen Sake gepresst wird, und was jede davon mit dem Sake macht.
 - **1.2.7 Von der Presse zur Flasche** (Grundstufe): Beschreibe die Schritte von der Presse bis zur Flasche: Filtern, Pasteurisieren, Verdünnen und Reifen.
 - **1.2.8 Was der Brauer steuert** (Grundstufe): Erkläre die wichtigsten Entscheidungen eines Brauers und wie sie sich im Glas zeigen.
@@ -38,7 +38,7 @@ Kōji, Reis, Gärung und die Kennzahlen
 - **1.3.2 Reiswissenschaft** (Oberstufe): Erkläre, warum sich Sake-Reis in der Brauerei anders verhält als Tafelreis.
 - **1.3.3 Gärsteuerung** (Oberstufe): Erkläre, wie Brauer die Gärung über die Temperatur steuern und stoppen.
 - **1.3.4 Pressen und Geschmack** (Oberstufe): Erkläre, wie Druck, Zeitpunkt und Temperatur beim Pressen den Geschmack eines Sake verändern.
-- **1.3.5 Die Zahlen auf dem Etikett** (Oberstufe): Lerne, den Nihonshu-do-Wert (Sake-Meter-Wert), die Säure und die Aminosäurewerte auf einem Etikett zu deuten.
+- **1.3.5 Die Zahlen auf dem Etikett** (Oberstufe): Lerne, den Nihonshu-do-Wert (Sake-Meterwert), die Säure und die Aminosäurewerte auf einem Etikett zu deuten.
 - **1.3.6 Kyōkai-Hefestämme** (Oberstufe): Lerne die wichtigsten Kyōkai-Hefestämme kennen und erfahre, was jeder davon einem Sake verleiht.
 
 ## 2. Stile und Verkostung
@@ -53,7 +53,7 @@ Das Klassifizierungssystem verstehen
 - **2.1.4 Besondere Sake-Arten** (Grundstufe): Erkenne Nama, Nigori, Schaum-Sake und gereiften Sake.
 - **2.1.5 Ginjō-zukuri** (Mittelstufe): Erkläre, wie das Brauen im Ginjō-Stil fruchtige Aromen erzeugt.
 - **2.1.6 Sake und Reifung** (Mittelstufe): Erkläre, wie sich Sake bei der Lagerung verändert.
-- **2.1.7 Hiyaoroshi und Kōshū** (Mittelstufe): Beschreibe Hiyaoroshi und Kōshū und wie sie hergestellt werden.
+- **2.1.7 Hiyaoroshi und Koshu** (Mittelstufe): Beschreibe Hiyaoroshi und Koshu und wie sie hergestellt werden.
 
 ### 2.2 Verkostung & Bewertung
 
@@ -68,7 +68,7 @@ Geschmackstypen, Verkostungsvokabular und Verkostungsmethodik
 - **2.2.7 Einen Sake beurteilen** (Grundstufe): Beurteile die Qualität eines Sakes und begründe deine Einschätzung.
 - **2.2.8 Kikizake** (Oberstufe): Beschreibe die Kikizake-Verkostungsmethode und wie bei Wettbewerben Sake bewertet wird.
 - **2.2.9 Kimoto und moderner Sake im Vergleich** (Mittelstufe): Vergleiche einen Kimoto- oder Yamahai-Sake mit einem modernen Sake.
-- **2.2.10 Nama und Kōshū im Vergleich** (Grundstufe): Vergleiche einen Nama mit einem Kōshū.
+- **2.2.10 Nama und Koshu im Vergleich** (Grundstufe): Vergleiche einen Nama mit einem Koshu.
 - **2.2.11 Fehler** (Oberstufe): Erkenne Hine-ka, Nama-hine-ka und die anderen Sake-Fehler.
 
 ### 2.3 Mehr als Sake

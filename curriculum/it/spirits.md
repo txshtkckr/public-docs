@@ -62,7 +62,7 @@ La più grande categoria di distillati al mondo
 
 ### 2.2 Gin
 
-Botanici, carattere di ginepro e stili di gin
+Botaniche, carattere di ginepro e stili di gin
 
 - **2.2.1 Che cos’è il gin** (Intermedio): Descrivi che cos’è il gin e come la sua storia ne ha plasmato lo stile.
 - **2.2.2 Come si produce il gin** (Intermedio): Confronta i metodi con cui il gin viene prodotto a partire dal distillato neutro.
@@ -129,16 +129,16 @@ Distillati d’agave del Messico
 - **4.1.1 La pianta di agave** (Base): Descrivi la pianta di agave alla base di tequila e mezcal.
 - **4.1.2 Origini della distillazione dell’agave** (Intermedio): Ripercorri le origini della distillazione dell’agave.
 - **4.1.3 Agave blu Weber** (Base): Spiega perché la tequila si produce con l’agave blu Weber.
-- **4.1.4 Dall’agave al succo** (Base): Descrivi come l’agave diventa succo per la produzione del tequila.
-- **4.1.5 Fermentazione e distillazione** (Intermedio): Descrivi come il tequila viene fermentato e distillato.
-- **4.1.6 Invecchiamento e regolamentazione** (Intermedio): Spiega le categorie di invecchiamento del tequila e come è regolamentato.
-- **4.1.7 Highlands e Lowlands** (Intermedio): Confronta il tequila delle Highlands con quello delle Lowlands.
-- **4.1.8 Degustare il tequila in base all’età** (Base): Confronta tequila di età diverse.
+- **4.1.4 Dall’agave al succo** (Base): Descrivi come l’agave diventa succo per la produzione della tequila.
+- **4.1.5 Fermentazione e distillazione** (Intermedio): Descrivi come la tequila viene fermentata e distillata.
+- **4.1.6 Invecchiamento e regolamentazione** (Intermedio): Spiega le categorie di invecchiamento della tequila e come è regolamentata.
+- **4.1.7 Highlands e Lowlands** (Intermedio): Confronta la tequila delle Highlands con quella delle Lowlands.
+- **4.1.8 Degustare la tequila in base all’età** (Base): Confronta tequila di età diverse.
 - **4.1.9 Varietà di agave** (Avanzato): Indica le varietà di agave utilizzate per il mezcal.
 - **4.1.10 Le categorie del mezcal** (Intermedio): Distingui le categorie di produzione del mezcal.
 - **4.1.11 La DO del Mezcal** (Avanzato): Descrivi la Denominazione di Origine del Mezcal.
 - **4.1.12 Etichette e invecchiamento del mezcal** (Avanzato): Interpreta i termini presenti in etichetta e relativi all’invecchiamento del mezcal.
-- **4.1.13 Degustare tequila e mezcal** (Intermedio): Confronta un tequila con un mezcal.
+- **4.1.13 Degustare tequila e mezcal** (Intermedio): Confronta una tequila con un mezcal.
 
 ### 4.2 Liquori e vini aromatizzati
 

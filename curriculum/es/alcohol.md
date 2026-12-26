@@ -50,7 +50,7 @@ Por qué y cómo se hace indrínquible el etanol para uso industrial
 
 - **2.3.1 Alcohol desnaturalizado** (Intermedio): Explica por qué y cómo se desnaturaliza el etanol.
 - **2.3.2 Desnaturalizantes comunes** (Intermedio): Nombra los desnaturalizantes comunes y qué hace cada uno.
-- **2.3.3 Intoxicación durante la Prohibición** (Intermedio): Describe cómo el alcohol desnaturalizado intoxicó a los bebedores durante la Prohibición.
+- **2.3.3 Intoxicación durante la Ley Seca** (Intermedio): Describe cómo el alcohol desnaturalizado intoxicó a los bebedores durante la Ley Seca.
 - **2.3.4 Etanol industrial** (Intermedio): Describe los usos industriales del etanol.
 - **2.3.5 Etanol como biocombustible** (Intermedio): Explica cómo se produce el etanol y cómo se usa como combustible.
 

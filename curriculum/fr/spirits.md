@@ -1,4 +1,4 @@
-# Programme Alcools de BoozeTutor
+# Programme Spiritueux de BoozeTutor
 
 Le cours est organisé en volets. Chaque volet regroupe des leçons, et chaque leçon enseigne un ou plusieurs thèmes ; chaque thème indique ce que vous devriez savoir faire une fois terminé.
 
@@ -6,7 +6,7 @@ Chaque thème a un niveau. Basique couvre l’essentiel pour parler du sujet ave
 
 ## 1. Comment sont élaborées les spiritueux
 
-### 1.1 Comment on fabrique les alcools
+### 1.1 Comment on fabrique les spiritueux
 
 Des matières premières à la bouteille : le processus de production
 
@@ -37,9 +37,9 @@ Alambics, congénères, chêne et temps
 - **1.3.3 Chimie du vieillissement** (Avancé): Expliquez la chimie du vieillissement en fût de chêne.
 - **1.3.4 Le système des comptes** (Avancé): Expliquez comment le système des comptes détermine l’âge d’un brandy.
 
-### 1.4 Dégustation et évaluation de l’alcool
+### 1.4 Dégustation et évaluation des spiritueux
 
-Approches d’évaluation structurées pour la dégustation professionnelle d’alcools
+Approches d’évaluation structurées pour la dégustation professionnelle de spiritueux
 
 - **1.4.1 Pour commencer** (Basique): Comparez deux spiritueux avec une méthode structurée.
 - **1.4.2 Aspect** (Basique): Décrivez la limpidité et la couleur d’un spiritueux.
@@ -53,12 +53,12 @@ Approches d’évaluation structurées pour la dégustation professionnelle d’
 
 ### 2.1 Vodka
 
-La plus grande catégorie d’alcools au monde
+La plus grande catégorie de spiritueux au monde
 
 - **2.1.1 Qu’est-ce que la vodka** (Basique): Expliquez ce qu’est la vodka et comment elle est élaborée.
 - **2.1.2 Matières premières et caractère** (Basique): Expliquez comment la matière première de la vodka se révèle dans le verre.
 - **2.1.3 Traditions et cocktails** (Basique): Décrivez comment la vodka se boit à travers le monde et comment elle est utilisée dans les cocktails.
-- **2.1.4 Déguster la vodka** (Basique): Comparez une vodka de grain avec une vodka de pomme de terre.
+- **2.1.4 Déguster la vodka** (Basique): Comparez une vodka de céréales avec une vodka de pomme de terre.
 
 ### 2.2 Gin
 
@@ -124,7 +124,7 @@ Cognac, Armagnac, Grappa, Pisco et Calvados
 
 ### 4.1 Tequila et mezcal
 
-Les alcools d’agave du Mexique
+Les spiritueux d’agave du Mexique
 
 - **4.1.1 La plante d’agave** (Basique): Décrivez la plante d’agave à l’origine de la téquila et du mezcal.
 - **4.1.2 Origines de la distillation de l’agave** (Intermédiaire): Retracez les origines de la distillation de l’agave.
@@ -142,7 +142,7 @@ Les alcools d’agave du Mexique
 
 ### 4.2 Liqueurs et vins aromatisés
 
-Alcools aromatisés, liqueurs, vermouths et apéritifs fortifiés
+Spiritueux aromatisés, liqueurs, vermouths et apéritifs fortifiés
 
 - **4.2.1 Liqueurs et spiritueux aromatisés** (Intermédiaire): Expliquez ce qui définit une liqueur et en quoi les spiritueux aromatisés en diffèrent.
 - **4.2.2 Aromatisation et coloration** (Intermédiaire): Expliquez comment les liqueurs sont aromatisées et colorées.
@@ -151,11 +151,11 @@ Alcools aromatisés, liqueurs, vermouths et apéritifs fortifiés
 
 ## 5. Le service des spiritueux
 
-### 5.1 Service et dégustation
+### 5.1 Service et révision
 
 Verres, service responsable et préparation à l’examen
 
-- **5.1.1 Modes de service** (Basique): Servez un spiritueux sec, sur glace, avec de l’eau ou en mélange.
+- **5.1.1 Modes de service** (Basique): Servez un spiritueux pur, sur glace, avec de l’eau ou en mélange.
 - **5.1.2 Verrerie et conservation** (Basique): Choisissez un verre adapté à un spiritueux et conservez correctement les spiritueux.
 - **5.1.3 Accords mets et spiritueux** (Intermédiaire): Associez les spiritueux aux plats.
 - **5.1.4 Licences et limites d’alcoolémie au volant** (Basique): Énoncez les règles de licence et de limites d’alcoolémie au volant qu’un serveur doit connaître.
@@ -164,6 +164,6 @@ Verres, service responsable et préparation à l’examen
 
 ### 5.2 Révision finale
 
-Quiz de révision sur tous les sujets relatifs aux alcools
+Quiz de révision sur tous les sujets relatifs aux spiritueux
 
 - **5.2.1 Révision finale** (Basique): Combinez ce que chaque leçon vous a appris pour répondre à des questions portant sur l’ensemble du cours.

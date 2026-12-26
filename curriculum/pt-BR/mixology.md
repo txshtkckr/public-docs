@@ -8,17 +8,17 @@ Cada tema tem um nível. Básico cobre o essencial para falar sobre o assunto co
 
 ### 1.1 Equipamentos de bar
 
-Aprenda as ferramentas essenciais que todo bartender precisa — coqueteleiras, peneiras, medidores e equipamentos para enfeites.
+Aprenda as ferramentas essenciais que todo bartender precisa — coqueteleiras, peneiras, medidores e equipamentos para guarnições.
 
 - **1.1.1 Boas-vindas** (Básico): Oriente-se no curso de mixologia e em seus três níveis.
 - **1.1.2 Ferramentas de mistura** (Básico): Conheça as ferramentas para misturar um drinque e para que serve cada uma.
 - **1.1.3 Ferramentas para coar** (Básico): Conheça as peneiras e coadores e quando usar cada um.
 - **1.1.4 Ferramentas de medição e serviço** (Básico): Conheça as ferramentas para medir e servir um drinque.
-- **1.1.5 Ferramentas de decoração** (Intermediário): Conheça as ferramentas de decoração e para que serve cada uma.
+- **1.1.5 Ferramentas de guarnição** (Intermediário): Conheça as ferramentas de guarnição e para que serve cada uma.
 
 ### 1.2 Técnicas de mistura
 
-Domine os métodos principais de mistura: agitação, mexida, maceração, construção, homogeneização e sobreposição.
+Domine os métodos principais de mistura: agitar, mexer, macerar, montar, bater no liquidificador e fazer camadas.
 
 - **1.2.1 Agitar** (Básico): Agite bem um drinque.
 - **1.2.2 Mexer** (Básico): Mexa bem um drinque.
@@ -29,24 +29,24 @@ Domine os métodos principais de mistura: agitação, mexida, maceração, const
 
 ### 1.3 Técnicas de serviço
 
-Aprenda as competências essenciais de serviço: coagem, aplicação de borda em copos, resfriamento, colocação de enfeites e trabalho com gelo.
+Aprenda as competências essenciais de serviço: coagem, aplicação de borda em copos, resfriamento, colocação de guarnições e trabalho com gelo.
 
-- **1.3.1 Coar** (Intermediário): Coe um drinque e escolha entre coar uma vez ou usar a técnica de dupla coagem.
+- **1.3.1 Coar** (Intermediário): Coe um drinque e escolha entre coar uma vez ou usar a técnica de coagem dupla.
 - **1.3.2 Preparo do copo** (Intermediário): Prepare um copo: gelado, com borda ou ambientado.
 - **1.3.3 Gelo** (Intermediário): Escolha o gelo certo para cada drinque.
-- **1.3.4 Decoração e apresentação** (Intermediário): Decore e apresente um drinque.
+- **1.3.4 Guarnição e apresentação** (Intermediário): Decore e apresente um drinque.
 
 ## 2. Ingredientes e receitas
 
 ### 2.1 Ingredientes
 
-Explore os destilados, licores, bebidas não-alcoólicas, xaropes, amargos e enfeites essenciais na preparação de coquetéis.
+Explore os destilados, licores, bebidas não-alcoólicas, xaropes, bitters e guarnições essenciais na preparação de coquetéis.
 
 - **2.1.1 Destilados base** (Básico): Descreva os destilados base dos coquetéis.
 - **2.1.2 Modificadores em resumo** (Básico): Nomeie os modificadores comuns e os coquetéis clássicos aos quais cada um pertence.
 - **2.1.3 Licores e modificadores** (Intermediário): Descreva os licores, vermutes e outros modificadores usados em coquetéis.
 - **2.1.4 Mixers, xaropes e bitters** (Básico): Descreva os mixers, xaropes e bitters de que um bar precisa.
-- **2.1.5 Decorações (garnishes)** (Intermediário): Descreva as decorações frescas, salgadas e especiais.
+- **2.1.5 Guarnições (garnishes)** (Intermediário): Descreva as guarnições frescas, salgadas e especiais.
 - **2.1.6 Licores herbais, florais e de aperitivo** (Intermediário): Descreva os licores herbais, florais, frutados e de aperitivo.
 - **2.1.7 Xaropes e adoçantes** (Intermediário): Prepare xaropes e adoçantes além do xarope simples.
 - **2.1.8 Bitters de coquetelaria** (Intermediário): Explique o que são os bitters de coquetelaria, sua origem e como um dash muda uma bebida.
@@ -77,7 +77,7 @@ Estude os coquetéis mais importantes do mundo — suas receitas, história, var
 - **2.2.16 Gim em coquetéis** (Intermediário): Explique como os estilos de gim funcionam em coquetéis.
 - **2.2.17 Coquetéis clássicos com gim** (Intermediário): Prepare os coquetéis clássicos com gim.
 - **2.2.18 Slings e a família do Negroni** (Intermediário): Classifique os slings e a família do Negroni.
-- **2.2.19 O template do sour** (Intermediário): Aplique o template do sour para criar novos drinques.
+- **2.2.19 A fórmula do sour** (Intermediário): Aplique a fórmula do sour para criar novos drinques.
 - **2.2.20 As famílias Collins e Martini** (Intermediário): Classifique as variações de Collins e Martini.
 
 ### 2.3 Degustação e equilíbrio de coquetéis
@@ -85,24 +85,24 @@ Estude os coquetéis mais importantes do mundo — suas receitas, história, var
 Aplique seu conhecimento degustando e comparando coquetéis — explorando como destilados base transformam o mesmo modelo em bebidas completamente diferentes.
 
 - **2.3.1 Como degustar um coquetel** (Básico): Deguste um coquetel de forma crítica.
-- **2.3.2 Sour e stirred** (Básico): Compare um sour com um drinque mexido.
-- **2.3.3 Um template, três destilados** (Básico): Compare um mesmo template preparado com três destilados.
-- **2.3.4 Um template, três personalidades** (Básico): Compare as três personalidades de um mesmo template.
-- **2.3.5 A estrutura de equilíbrio** (Intermediário): Aplique a estrutura de equilíbrio a um coquetel.
-- **2.3.6 Equilíbrio em drinques com destaque para o destilado** (Intermediário): Equilibre um drinque em que o destilado é o protagonista.
+- **2.3.2 Sour e mexido** (Básico): Compare um sour com um drinque mexido.
+- **2.3.3 Uma fórmula, três destilados** (Básico): Compare uma mesma fórmula preparada com três destilados.
+- **2.3.4 Uma fórmula, três personalidades** (Básico): Compare as três personalidades de uma mesma fórmula.
+- **2.3.5 O modelo de equilíbrio** (Intermediário): Aplique o modelo de equilíbrio a um coquetel.
+- **2.3.6 Equilíbrio em drinques com destilado em destaque** (Intermediário): Equilibre um drinque com destilado em destaque.
 - **2.3.7 Diagnóstico e ajustes** (Intermediário): Diagnostique um coquetel desequilibrado e faça os ajustes necessários.
 
 ## 3. A história e o bar moderno
 
 ### 3.1 História e cultura dos coquetéis
 
-Explore a rica história dos coquetéis — desde as origens pré-Proibição passando pela cultura tiki até o renascimento do artesanato moderno.
+Explore a rica história dos coquetéis — desde as origens pré-Lei Seca passando pela cultura tiki até o renascimento do artesanato moderno.
 
 - **3.1.1 A era de ouro** (Intermediário): Trace as origens do coquetel em sua era de ouro.
 - **3.1.2 O gelo e a revolução** (Intermediário): Explique como o comércio de gelo mudou os drinques.
 - **3.1.3 Os clássicos pré-Lei Seca e o aperitivo** (Intermediário): Cite os clássicos pré-Lei Seca e descreva a tradição do aperitivo.
 - **3.1.4 A Lei Seca** (Intermediário): Descreva como a Lei Seca mudou o modo de beber: speakeasies, gim de banheira e sours.
-- **3.1.5 O legado da Lei Seca** (Avançado): Explique o legado da Lei Seca: a diáspora dos bartenders e o gosto do pós-proibição.
+- **3.1.5 O legado da Lei Seca** (Avançado): Explique o legado da Lei Seca: a diáspora dos bartenders e o gosto do pós-Lei Seca.
 - **3.1.6 Tiki: Donn Beach** (Intermediário): Descreva como Donn Beach criou o tiki.
 - **3.1.7 Tiki: Trader Vic** (Intermediário): Descreva Trader Vic e o Mai Tai.
 - **3.1.8 Tiki: técnica e legado** (Intermediário): Descreva as técnicas e o legado do tiki.
@@ -123,10 +123,10 @@ Técnicas avançadas de ingredientes usadas em bares sofisticados: infusão com 
 - **3.2.5 Cordials e shrubs** (Avançado): Prepare cordials e shrubs.
 - **3.2.6 Clarificação** (Avançado): Clarifique um drinque com milk washing (lavagem com leite) ou com gelatina.
 - **3.2.7 Carbonatação** (Avançado): Carbonate um coquetel.
-- **3.2.8 Decorações desidratadas e pós** (Avançado): Faça guarnições e pós desidratados.
-- **3.2.9 Equilíbrio pelos números** (Avançado): Equilibre um drink pelo Brix e pela acidez.
+- **3.2.8 Guarnições desidratadas e pós** (Avançado): Faça guarnições e pós desidratados.
+- **3.2.9 Equilíbrio pelos números** (Avançado): Equilibre um drinque pelo Brix e pela acidez.
 - **3.2.10 Produção em lote e pré-diluição** (Avançado): Prepare coquetéis em lote e faça a pré-diluição.
-- **3.2.11 Bases divididas e famílias de modificadores** (Avançado): Monte drinks com bases divididas e famílias de modificadores.
+- **3.2.11 Bases divididas e famílias de modificadores** (Avançado): Monte drinques com bases divididas e famílias de modificadores.
 
 ### 3.3 Revisão final
 

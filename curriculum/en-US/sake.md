@@ -53,7 +53,7 @@ Understanding the classification system
 - **2.1.4 Special types of sake** (Basic): Recognize nama, nigori, sparkling and aged sake.
 - **2.1.5 Ginjō-zukuri** (Intermediate): Explain how ginjō-style brewing creates fruity aromas.
 - **2.1.6 Sake and aging** (Intermediate): Explain how sake changes in storage.
-- **2.1.7 Hiyaoroshi and kōshū** (Intermediate): Describe hiyaoroshi and kōshū and how they are made.
+- **2.1.7 Hiyaoroshi and koshu** (Intermediate): Describe hiyaoroshi and koshu and how they are made.
 
 ### 2.2 Tasting and evaluation
 
@@ -68,7 +68,7 @@ Flavor types, sensory vocabulary, and tasting methodology
 - **2.2.7 Assessing a sake** (Basic): Assess a sake’s quality and give reasons.
 - **2.2.8 Kikizake** (Advanced): Describe the kikizake tasting method and how competitions judge sake.
 - **2.2.9 Tasting kimoto and modern sake** (Intermediate): Compare a kimoto or yamahai sake with a modern one.
-- **2.2.10 Tasting nama and kōshū** (Basic): Compare a nama with a kōshū.
+- **2.2.10 Tasting nama and koshu** (Basic): Compare a nama with a koshu.
 - **2.2.11 Faults** (Advanced): Recognize hine-ka, nama-hine-ka and the other sake faults.
 
 ### 2.3 Beyond sake

@@ -101,7 +101,7 @@ Fermentierte Äpfel und Birnen sowie die Ginger-Beer-Pflanze
 
 - **2.6.1 Was Cider, Perry und Ginger Beer sind** (Grundstufe): Beschreibe, was Cider, Perry und Ginger Beer sind und wie Cider gesetzlich definiert wird.
 - **2.6.2 Cider-Äpfel und Perry-Birnen** (Mittelstufe): Klassifiziere Cider-Äpfel nach Säure und Tannin und erkläre, wie sich Perry-Birnen unterscheiden.
-- **2.6.3 Wie Cider hergestellt wird** (Mittelstufe): Skizziere, wie Cider gepresst und mit wilder oder kultivierter Hefe vergoren wird.
+- **2.6.3 Wie Cider hergestellt wird** (Mittelstufe): Skizziere, wie Cider gepresst und mit Wildhefe oder Reinzuchthefe vergoren wird.
 - **2.6.4 Keeving, Süße und Spritzigkeit** (Mittelstufe): Erkläre Keeving und die anderen Methoden, mit denen ein Cider seine Süße behält und seine Spritzigkeit erhält.
 - **2.6.5 Cider-Traditionen** (Mittelstufe): Nenne die geschützten Cider- und Perry-Sorten aus Großbritannien, Frankreich, Spanien und Québec.
 - **2.6.6 Ginger Beer** (Mittelstufe): Erkläre, wie sich gebrautes Ginger Beer von Ginger Ale unterscheidet, und was die Ginger-Beer-Pflanze ist.
@@ -152,7 +152,7 @@ Temperatur, Gläserwahl, Speisenkombination & Fasssysteme
 - **4.1.7 Technik der Schankanlage** (Mittelstufe): Erkläre, wie eine Schankanlage hinsichtlich Gas, Druck und Temperatur abgestimmt wird.
 - **4.1.8 Verantwortungsvoller Ausschank** (Grundstufe): Schenke Bier verantwortungsvoll aus und verweigere bei Bedarf den Ausschank.
 
-### 4.2 Fehlgeschmäcker & Bierfehler
+### 4.2 Fehlaromen & Bierfehler
 
 Häufige Mängel erkennen und verhindern
 

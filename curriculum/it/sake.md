@@ -21,22 +21,22 @@ Cos’è il sake e perché è unico?
 
 Il processo di produzione dal riso alla bottiglia
 
-- **1.2.1 Lucidatura e preparazione del riso** (Base): Scopri perché il riso viene brillato, lavato, messo a bagno e cotto a vapore.
+- **1.2.1 Lucidatura e preparazione del riso** (Base): Scopri perché il riso viene lucidato, lavato, messo a bagno e cotto a vapore.
 - **1.2.2 Kōji** (Base): Scopri come il kōji trasforma l’amido del riso in zucchero.
-- **1.2.3 La fermentazione in breve** (Base): Descrivi come il lievito madre e il mosto principale trasformano il riso in sake, e come la temperatura ne definisce lo stile.
-- **1.2.4 Il lievito madre (shubo)** (Intermedio): Confronta i lieviti madre kimoto, yamahai e sokujō.
+- **1.2.3 La fermentazione in breve** (Base): Descrivi come lo starter e la massa principale trasformano il riso in sake, e come la temperatura ne definisce lo stile.
+- **1.2.4 Lo starter di lievito (shubo)** (Intermedio): Confronta i lieviti madre kimoto, yamahai e sokujō.
 - **1.2.5 La fermentazione principale** (Intermedio): Scopri la fermentazione principale in tre fasi e la fermentazione parallela multipla.
 - **1.2.6 La pressatura** (Intermedio): Confronta i metodi di pressatura del sake e gli effetti di ciascuno.
 - **1.2.7 Dalla pressa alla bottiglia** (Base): Scopri le fasi dalla pressatura all’imbottigliamento: filtrazione, pastorizzazione, diluizione e maturazione.
-- **1.2.8 Ciò che controlla il maestro birraio** (Base): Scopri le principali scelte del maestro birraio (tōji) e come si riflettono nel bicchiere.
+- **1.2.8 Ciò che controlla il mastro produttore** (Base): Scopri le principali scelte del mastro produttore (tōji) e come si riflettono nel bicchiere.
 
 ### 1.3 Scienza del sake
 
 Kōji, riso, fermentazione e i numeri
 
 - **1.3.1 Il kōji e i suoi enzimi** (Avanzato): Scopri come i produttori guidano gli enzimi del kōji per bilanciare zucchero e sapore.
-- **1.3.2 La scienza del riso** (Avanzato): Spiega perché il riso da sake si comporta in modo diverso dal riso da tavola in birrificio.
-- **1.3.3 Controllo della fermentazione** (Avanzato): Spiega come i maestri birrai guidano e arrestano la fermentazione tramite la temperatura.
+- **1.3.2 La scienza del riso** (Avanzato): Spiega perché il riso da sake si comporta in modo diverso dal riso da tavola in cantina.
+- **1.3.3 Controllo della fermentazione** (Avanzato): Spiega come i mastri produttori guidano e arrestano la fermentazione tramite la temperatura.
 - **1.3.4 Pressatura e sapore** (Avanzato): Spiega come pressione, tempistica e temperatura alla pressa modificano il sapore di un sake.
 - **1.3.5 I numeri in etichetta** (Avanzato): Interpreta i valori di nihonshu-do, acidità e amminoacidi riportati in etichetta.
 - **1.3.6 I ceppi di lievito Kyōkai** (Avanzato): Indica i principali ceppi di lievito Kyōkai e che cosa apporta ciascuno a un sake.
@@ -53,7 +53,7 @@ Comprendere il sistema di classificazione
 - **2.1.4 Tipologie speciali di sake** (Base): Riconosci il sake nama, nigori, spumante e invecchiato.
 - **2.1.5 Ginjō-zukuri** (Intermedio): Spiega come la produzione in stile ginjō crea aromi fruttati.
 - **2.1.6 Sake e invecchiamento** (Intermedio): Spiega come cambia il sake durante la conservazione.
-- **2.1.7 Hiyaoroshi e kōshū** (Intermedio): Descrivi l’hiyaoroshi e il kōshū e come vengono prodotti.
+- **2.1.7 Hiyaoroshi e Koshu** (Intermedio): Descrivi l’hiyaoroshi e il Koshu e come vengono prodotti.
 
 ### 2.2 Degustazione e valutazione
 
@@ -68,7 +68,7 @@ Tipi di sapori, vocabolario sensoriale e metodologia di degustazione
 - **2.2.7 Valutare un sake** (Base): Valuta la qualità di un sake e motiva il tuo giudizio.
 - **2.2.8 Kikizake** (Avanzato): Descrivi il metodo di degustazione kikizake e come le competizioni giudicano il sake.
 - **2.2.9 Degustare sake kimoto e sake moderni** (Intermedio): Confronta un sake kimoto o yamahai con uno moderno.
-- **2.2.10 Degustare nama e kōshū** (Base): Confronta un nama con un kōshū.
+- **2.2.10 Degustare nama e Koshu** (Base): Confronta un nama con un Koshu.
 - **2.2.11 Difetti** (Avanzato): Riconosci hine-ka, nama-hine-ka e gli altri difetti del sake.
 
 ### 2.3 Oltre il sake

@@ -8,7 +8,7 @@ Ogni argomento ha un livello. Base copre l’essenziale per parlare della materi
 
 ### 1.1 Attrezzatura da bar
 
-Impara gli strumenti essenziali che ogni bartender deve conoscere — shaker, colini, strumenti di misurazione e attrezzature per le decorazioni.
+Impara gli strumenti essenziali che ogni bartender deve conoscere — shaker, colini, strumenti di misurazione e attrezzature per le guarnizioni.
 
 - **1.1.1 Benvenuto** (Base): Orientati nel corso di mixology e nei suoi tre livelli.
 - **1.1.2 Strumenti per miscelare** (Base): Scopri i nomi degli strumenti per preparare un drink e a cosa serve ciascuno.
@@ -18,7 +18,7 @@ Impara gli strumenti essenziali che ogni bartender deve conoscere — shaker, co
 
 ### 1.2 Tecniche di miscelazione
 
-Padroneggia i metodi di miscelazione fondamentali: shaking, stirring, muddling, building, blending e layering.
+Padroneggia i metodi di miscelazione fondamentali: shakerare, mescolare, pestare, costruire, blending e layering.
 
 - **1.2.1 Shakerare** (Base): Shakera bene un drink.
 - **1.2.2 Mescolare** (Base): Mescola bene un drink.
@@ -29,7 +29,7 @@ Padroneggia i metodi di miscelazione fondamentali: shaking, stirring, muddling, 
 
 ### 1.3 Tecniche di servizio
 
-Impara le competenze essenziali di servizio: filtraggio, decorazione dei bordi dei bicchieri, raffreddamento, posizionamento delle decorazioni e lavoro con il ghiaccio.
+Impara le competenze essenziali di servizio: filtraggio, decorazione dei bordi dei bicchieri, raffreddamento, posizionamento delle guarnizioni e lavoro con il ghiaccio.
 
 - **1.3.1 Filtrare** (Intermedio): Filtra un drink e scegli tra filtraggio singolo e doppio filtraggio.
 - **1.3.2 Preparazione del bicchiere** (Intermedio): Prepara un bicchiere: raffreddato, con il bordo decorato o sciacquato.
@@ -40,16 +40,16 @@ Impara le competenze essenziali di servizio: filtraggio, decorazione dei bordi d
 
 ### 2.1 Ingredienti
 
-Esplora i distillati, i liquori, i mixer, gli sciroppi, gli amari e le decorazioni essenziali nella preparazione dei cocktail.
+Esplora i distillati, i liquori, i mixer, gli sciroppi, i bitter e le guarnizioni essenziali nella preparazione dei cocktail.
 
 - **2.1.1 Distillati base** (Base): Descrivi i distillati base alla base dei cocktail.
 - **2.1.2 I modificatori in breve** (Base): Indica i modificatori più comuni e i cocktail classici a cui appartiene ciascuno.
 - **2.1.3 Liquori e modificatori** (Intermedio): Descrivi i liquori, i vermouth e gli altri modificatori nei cocktail.
 - **2.1.4 Mixer, sciroppi e bitter** (Base): Descrivi i mixer, gli sciroppi e i bitter di cui un bar ha bisogno.
-- **2.1.5 Guarnizioni** (Intermedio): Descrivi le guarnizioni fresche, sapide e speciali.
+- **2.1.5 Guarnizioni** (Intermedio): Descrivi le guarnizioni fresche, salate e speciali.
 - **2.1.6 Liquori erbacei, floreali e da aperitivo** (Intermedio): Descrivi i liquori erbacei, floreali, fruttati e da aperitivo.
 - **2.1.7 Sciroppi e dolcificanti** (Intermedio): Prepara gli sciroppi e i dolcificanti diversi dallo sciroppo semplice.
-- **2.1.8 Bitter da cocktail** (Intermedio): Spiega cosa sono i bitter da cocktail, la loro origine e come una spruzzata può cambiare un drink.
+- **2.1.8 Bitter da cocktail** (Intermedio): Spiega cosa sono i bitter da cocktail, la loro origine e come un dash cambia un drink.
 - **2.1.9 Bitter artigianali e amari** (Avanzato): Descrivi i bitter artigianali e gli amari.
 - **2.1.10 Cosa fa il laboratorio del bar** (Intermedio): Descrivi cosa fa il laboratorio del bar e cosa produce.
 - **2.1.11 Soluzione salina e glutammato** (Intermedio): Usa le soluzioni saline e il glutammato per insaporire un drink.
@@ -77,7 +77,7 @@ Studia i cocktail più importanti del mondo — le loro ricette, storia, variant
 - **2.2.16 Il gin nei cocktail** (Intermedio): Spiega come funzionano gli stili di gin nei cocktail.
 - **2.2.17 I classici cocktail a base di gin** (Intermedio): Prepara i classici cocktail a base di gin.
 - **2.2.18 Sling e la famiglia del Negroni** (Intermedio): Classifica gli sling e la famiglia del Negroni.
-- **2.2.19 Il template sour** (Intermedio): Applica il template sour per creare nuovi drink.
+- **2.2.19 Lo schema sour** (Intermedio): Applica lo schema sour per creare nuovi drink.
 - **2.2.20 Le famiglie Collins e Martini** (Intermedio): Classifica le varianti di Collins e Martini.
 
 ### 2.3 Degustazione e equilibrio dei cocktail
@@ -85,11 +85,11 @@ Studia i cocktail più importanti del mondo — le loro ricette, storia, variant
 Applica le tue conoscenze degustando e confrontando cocktail — esplorando come i distillati base trasformano lo stesso schema in drink completamente diversi.
 
 - **2.3.1 Come degustare un cocktail** (Base): Degusta un cocktail con spirito critico.
-- **2.3.2 Sour e stirred** (Base): Confronta un sour con un drink stirred.
-- **2.3.3 Un template, tre distillati** (Base): Confronta uno stesso template preparato con tre distillati.
-- **2.3.4 Un template, tre personalità** (Base): Confronta le tre personalità di uno stesso template.
+- **2.3.2 Sour e cocktail mescolati** (Base): Confronta un sour con un drink mescolato.
+- **2.3.3 Uno schema, tre distillati** (Base): Confronta uno stesso schema preparato con tre distillati.
+- **2.3.4 Uno schema, tre personalità** (Base): Confronta le tre personalità di uno stesso schema.
 - **2.3.5 Il metodo dell’equilibrio** (Intermedio): Applica il metodo dell’equilibrio a un cocktail.
-- **2.3.6 Equilibrio nei drink spirit-forward** (Intermedio): Bilancia un drink spirit-forward.
+- **2.3.6 Equilibrio nei drink in cui domina il distillato** (Intermedio): Bilancia un drink in cui domina il distillato.
 - **2.3.7 Diagnosi e correzione** (Intermedio): Individua un cocktail squilibrato e correggilo.
 
 ## 3. La storia e il bar moderno
@@ -102,7 +102,7 @@ Esplora la ricca storia dei cocktail — dalle origini pre-Proibizionismo alla c
 - **3.1.2 Il ghiaccio e la rivoluzione** (Intermedio): Spiega come il commercio del ghiaccio ha cambiato i drink.
 - **3.1.3 I classici del pre-Proibizionismo e l’aperitivo** (Intermedio): Nomina i classici del pre-Proibizionismo e descrivi la tradizione dell’aperitivo.
 - **3.1.4 Il Proibizionismo** (Intermedio): Descrivi come il Proibizionismo ha cambiato il modo di bere: speakeasy, bathtub gin e sour.
-- **3.1.5 L’eredità del Proibizionismo** (Avanzato): Spiega l’eredità del Proibizionismo: la diaspora dei barman e il gusto dopo l’abrogazione.
+- **3.1.5 L’eredità del Proibizionismo** (Avanzato): Spiega l’eredità del Proibizionismo: la diaspora dei bartender e il gusto dopo l’abrogazione.
 - **3.1.6 Tiki: Donn Beach** (Intermedio): Descrivi come Donn Beach ha creato il tiki.
 - **3.1.7 Tiki: Trader Vic** (Intermedio): Descrivi Trader Vic e il Mai Tai.
 - **3.1.8 Tiki: tecnica ed eredità** (Intermedio): Descrivi le tecniche del tiki e la sua eredità.
@@ -114,7 +114,7 @@ Esplora la ricca storia dei cocktail — dalle origini pre-Proibizionismo alla c
 
 ### 3.2 Laboratorio di bar moderno
 
-Tecniche avanzate di ingredienti utilizzate nei bar di alta gamma: fat washing, invecchiamento in botte, tinture, chiarificazione, carbonatazione e altro.
+Tecniche avanzate di ingredienti utilizzate nei bar di alta gamma: fat washing, invecchiamento in botte, tinture, chiarificazione, carbonazione e altro.
 
 - **3.2.1 Fat washing** (Avanzato): Prepara un distillato sottoposto a fat washing.
 - **3.2.2 Cocktail invecchiati in botte** (Avanzato): Prepara cocktail batch invecchiati in botte.
@@ -122,7 +122,7 @@ Tecniche avanzate di ingredienti utilizzate nei bar di alta gamma: fat washing, 
 - **3.2.4 Superjuice** (Avanzato): Prepara il superjuice.
 - **3.2.5 Cordial e shrub** (Avanzato): Prepara cordial e shrub.
 - **3.2.6 Chiarificazione** (Avanzato): Chiarifica un drink con il milk washing o con la gelatina.
-- **3.2.7 Carbonatazione** (Avanzato): Carbonata un cocktail.
+- **3.2.7 Carbonazione** (Avanzato): Gassa un cocktail.
 - **3.2.8 Guarnizioni disidratate e polveri** (Avanzato): Prepara guarnizioni e polveri disidratate.
 - **3.2.9 Equilibrio in numeri** (Avanzato): Bilancia un drink in base al suo grado Brix e alla sua acidità.
 - **3.2.10 Batching e pre-diluizione** (Avanzato): Prepara i cocktail in batch e pre-diluiscili.

@@ -23,20 +23,20 @@ O processo de produção do arroz até a garrafa
 
 - **1.2.1 Polimento e preparo do arroz** (Básico): Explique por que o arroz é polido, lavado, deixado de molho e cozido no vapor.
 - **1.2.2 Kōji** (Básico): Explique como o kōji transforma o amido do arroz em açúcar.
-- **1.2.3 Fermentação em resumo** (Básico): Descreva como o fermento-mãe e o mosto principal transformam o arroz em saquê, e como a temperatura molda o seu estilo.
-- **1.2.4 O fermento-mãe (shubo)** (Intermediário): Compare os fermentos-mãe kimoto, yamahai e sokujō.
+- **1.2.3 Fermentação em resumo** (Básico): Descreva como o iniciador de levedura e o mosto principal transformam o arroz em saquê, e como a temperatura molda o seu estilo.
+- **1.2.4 O iniciador de levedura (shubo)** (Intermediário): Compare os iniciadores de levedura kimoto, yamahai e sokujō.
 - **1.2.5 Fermentação principal** (Intermediário): Descreva a fermentação principal em três etapas e a fermentação paralela múltipla.
 - **1.2.6 Prensagem** (Intermediário): Compare as formas de prensar o saquê e o que cada uma faz com ele.
 - **1.2.7 Da prensa à garrafa** (Básico): Descreva as etapas da prensa à garrafa: filtragem, pasteurização, diluição e maturação.
-- **1.2.8 O que o mestre cervejeiro controla** (Básico): Explique as principais escolhas do mestre produtor de saquê e como elas aparecem na taça.
+- **1.2.8 O que o mestre-produtor controla** (Básico): Explique as principais escolhas do mestre produtor de saquê e como elas aparecem na taça.
 
 ### 1.3 Ciência do saquê
 
 Kōji, arroz, fermentação e os números
 
 - **1.3.1 O kōji e suas enzimas** (Avançado): Explique como os produtores conduzem as enzimas do kōji para equilibrar açúcar e sabor.
-- **1.3.2 Ciência do arroz** (Avançado): Explique por que o arroz para saquê se comporta de maneira diferente do arroz de mesa na cervejaria.
-- **1.3.3 Controle da fermentação** (Avançado): Explique como os mestres cervejeiros conduzem e interrompem a fermentação por meio da temperatura.
+- **1.3.2 Ciência do arroz** (Avançado): Explique por que o arroz para saquê se comporta de maneira diferente do arroz de mesa na produtora.
+- **1.3.3 Controle da fermentação** (Avançado): Explique como os mestres-produtores conduzem e interrompem a fermentação por meio da temperatura.
 - **1.3.4 Prensagem e sabor** (Avançado): Explique como a pressão, o tempo e a temperatura na prensagem alteram o sabor de um saquê.
 - **1.3.5 Os números do rótulo** (Avançado): Interprete os valores de nihonshu-do, acidez e aminoácidos em um rótulo.
 - **1.3.6 Leveduras Kyōkai** (Avançado): Cite as principais cepas de leveduras Kyōkai e o que cada uma confere ao saquê.
@@ -53,7 +53,7 @@ Entendendo o sistema de classificação
 - **2.1.4 Tipos especiais de saquê** (Básico): Reconheça saquês nama, nigori, espumantes e envelhecidos.
 - **2.1.5 Ginjō-zukuri** (Intermediário): Explique como a produção no estilo ginjō cria aromas frutados.
 - **2.1.6 Saquê e envelhecimento** (Intermediário): Explique como o saquê muda durante o armazenamento.
-- **2.1.7 Hiyaoroshi e kōshū** (Intermediário): Descreva o hiyaoroshi e o kōshū e como são produzidos.
+- **2.1.7 Hiyaoroshi e Koshu** (Intermediário): Descreva o hiyaoroshi e o Koshu e como são produzidos.
 
 ### 2.2 Degustação e avaliação
 
@@ -68,7 +68,7 @@ Tipos de sabor, vocabulário sensorial e metodologia de degustação
 - **2.2.7 Avaliando um saquê** (Básico): Avalie a qualidade de um saquê e justifique sua avaliação.
 - **2.2.8 Kikizake** (Avançado): Descreva o método de degustação kikizake e como as competições julgam o saquê.
 - **2.2.9 Degustando saquês kimoto e modernos** (Intermediário): Compare um saquê kimoto ou yamahai com um moderno.
-- **2.2.10 Degustando nama e kōshū** (Básico): Compare um nama com um kōshū.
+- **2.2.10 Degustando nama e Koshu** (Básico): Compare um nama com um Koshu.
 - **2.2.11 Defeitos** (Avançado): Reconheça o hine-ka, o nama-hine-ka e os outros defeitos do saquê.
 
 ### 2.3 Além do saquê

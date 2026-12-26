@@ -14,8 +14,8 @@ De la materia prima a la botella: el proceso de producción
 - **1.1.2 Cómo se elaboran los destilados** (Básico): Describe cómo se elabora un destilado, desde la materia prima hasta la botella.
 - **1.1.3 Materias primas** (Básico): Nombra las materias primas de los principales destilados.
 - **1.1.4 Fermentación** (Intermedio): Explica la fermentación y los subproductos que aportan sabor a un destilado.
-- **1.1.5 Alambiques de olla y de columna** (Básico): Compara los alambiques de olla y de columna y los destilados que produce cada uno.
-- **1.1.6 Envejecimiento en madera** (Básico): Explica qué le aporta un tonel a un destilado y qué significa una edad en su etiqueta.
+- **1.1.5 Alambiques pot still y de columna** (Básico): Compara los alambiques pot still y de columna y los destilados que produce cada uno.
+- **1.1.6 Envejecimiento en madera** (Básico): Explica qué le aporta una barrica a un destilado y qué significa una edad en su etiqueta.
 - **1.1.7 Maduración y acabado** (Intermedio): Explica cómo la maduración y el acabado en madera transforman un destilado.
 - **1.1.8 Qué da forma al sabor de un destilado** (Básico): Explica qué da forma al sabor de un destilado, desde la materia prima hasta el alambique.
 
@@ -28,7 +28,7 @@ Ginebra, whisky, brandy, licores y vermut en resumen
 - **1.2.3 Brandy** (Básico): Explica de qué se hace el brandy y qué significan VS, VSOP y XO en una etiqueta de coñac.
 - **1.2.4 Licores y vermut** (Básico): Explica qué hace que un licor lo sea y en qué se diferencia el vermut.
 
-### 1.3 Ciencia de la destilación y la crianza
+### 1.3 Ciencia de la destilación y la maduración
 
 Alambiques, congéneres, roble y tiempo
 
@@ -42,11 +42,11 @@ Alambiques, congéneres, roble y tiempo
 Enfoques de evaluación estructurados para catas profesionales de destilados
 
 - **1.4.1 Primeros pasos** (Básico): Compara dos destilados con un método estructurado.
-- **1.4.2 Aspecto** (Básico): Describe la limpidez y el color de un destilado.
+- **1.4.2 Apariencia** (Básico): Describe la limpidez y el color de un destilado.
 - **1.4.3 Aroma** (Básico): Describe los aromas de un destilado y su intensidad.
 - **1.4.4 Sabor** (Básico): Describe el sabor, el alcohol y el cuerpo de un destilado.
 - **1.4.5 Final** (Básico): Describe el final de un destilado.
-- **1.4.6 Evaluar un destilado** (Básico): Evalúa la calidad de un destilado y justifica tu valoración.
+- **1.4.6 Evaluar un destilado** (Básico): Evalúa la calidad de un destilado y justifica tu evaluación.
 - **1.4.7 Nariz con dilución** (Avanzado): Usa marcos de dilución y de cata a ciegas al oler destilados.
 
 ## 2. Destilados incoloros
@@ -106,17 +106,17 @@ Blanco, añejo, oscuro, agricole y cachaça
 
 - **3.3.1 Estilos de ron** (Básico): Describe los principales estilos de ron.
 - **3.3.2 Regiones del ron** (Básico): Describe las regiones del ron y sus estilos.
-- **3.3.3 Producción de ron** (Básico): Describe cómo se elabora el ron a partir de jugo de caña o melaza.
+- **3.3.3 Producción de ron** (Básico): Describe cómo se elabora el ron a partir de zumo de caña o melaza.
 - **3.3.4 Maduración y etiquetas** (Intermedio): Interpreta los términos de maduración y etiquetado del ron.
 - **3.3.5 Cata de ron** (Básico): Compara rones en la copa.
 
 ### 3.4 Brandy y destilados de frutas
 
-Cognac, Armagnac, Grappa, Pisco y Calvados
+Coñac, Armagnac, Grappa, Pisco y Calvados
 
 - **3.4.1 Estilos de brandy** (Intermedio): Describe los principales estilos de brandy.
-- **3.4.2 Cognac** (Intermedio): Describe cómo se elabora y se clasifica el Cognac.
-- **3.4.3 Armagnac** (Intermedio): Compara el Armagnac con el Cognac.
+- **3.4.2 Coñac** (Intermedio): Describe cómo se elabora y se clasifica el coñac.
+- **3.4.3 Armagnac** (Intermedio): Compara el Armagnac con el coñac.
 - **3.4.4 Otros brandies** (Intermedio): Describe la grappa, el pisco, el Calvados y los demás brandies.
 - **3.4.5 Cata de brandy** (Intermedio): Compara brandies en la copa.
 
@@ -129,7 +129,7 @@ Destilados de agave de México
 - **4.1.1 La planta de agave** (Básico): Describe la planta de agave que está detrás del tequila y el mezcal.
 - **4.1.2 Orígenes de la destilación del agave** (Intermedio): Rastrea los orígenes de la destilación del agave.
 - **4.1.3 Agave azul Weber** (Básico): Explica por qué el tequila se elabora con agave azul Weber.
-- **4.1.4 Del agave al jugo** (Básico): Describe cómo el agave se convierte en jugo para elaborar tequila.
+- **4.1.4 Del agave al zumo** (Básico): Describe cómo el agave se convierte en zumo para elaborar tequila.
 - **4.1.5 Fermentación y destilación** (Intermedio): Describe cómo se fermenta y se destila el tequila.
 - **4.1.6 Añejamiento y regulación** (Intermedio): Explica las categorías de añejamiento del tequila y cómo se regula.
 - **4.1.7 Altos y Bajos** (Intermedio): Compara el tequila de los Altos con el de los Bajos.
@@ -142,7 +142,7 @@ Destilados de agave de México
 
 ### 4.2 Licores y vinos aromatizados
 
-Destilados saborizados, licores, vermut y aperitivos fortificados
+Destilados aromatizados, licores, vermut y aperitivos fortificados
 
 - **4.2.1 Licores y destilados aromatizados** (Intermedio): Explica qué hace que una bebida sea un licor y en qué se diferencian los destilados aromatizados.
 - **4.2.2 Aromatización y coloración** (Intermedio): Explica cómo se aromatizan y se colorean los licores.

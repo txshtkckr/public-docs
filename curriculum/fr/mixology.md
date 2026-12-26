@@ -18,12 +18,12 @@ Apprenez les outils essentiels dont chaque barman a besoin — shakers, passoire
 
 ### 1.2 Techniques de mélange
 
-Maîtrisez les méthodes de mélange fondamentales : shaking, stirring, muddling, building, blending et layering.
+Maîtrisez les méthodes de mélange fondamentales : shaker, verre à mélange, pilage, préparation directement dans le verre, mixage et superposition.
 
-- **1.2.1 Le shaker** (Basique): Shakez correctement un cocktail.
+- **1.2.1 Le shaker** (Basique): Secouez correctement un cocktail.
 - **1.2.2 Le mélange à la cuillère** (Basique): Mélangez correctement un cocktail à la cuillère.
-- **1.2.3 Piler, construire et mixer** (Basique): Pilez, construisez et mixez un cocktail.
-- **1.2.4 Shaker ou mélanger à la cuillère** (Basique): Choisissez entre shaker et mélanger un cocktail à la cuillère.
+- **1.2.3 Piler, monter au verre et mixer** (Basique): Pilez, construisez et mixez un cocktail.
+- **1.2.4 Shaker ou verre à mélange** (Basique): Choisissez entre le shaker et le verre à mélange.
 - **1.2.5 Le blanc d’œuf** (Intermédiaire): Utilisez le blanc d’œuf pour la texture avec le dry shake et le reverse dry shake.
 - **1.2.6 Techniques avancées** (Avancé): Maîtrisez les techniques avancées de mélange.
 
@@ -40,7 +40,7 @@ Apprenez les compétences essentielles de service : straining, rimming des verre
 
 ### 2.1 Ingrédients
 
-Explorez les spiritueux, liqueurs, mixers, sirops, amers et garnitures essentiels utilisés dans la confection de cocktails.
+Explorez les spiritueux, liqueurs, mixers, sirops, bitters et garnitures essentiels utilisés dans la confection de cocktails.
 
 - **2.1.1 Spiritueux de base** (Basique): Décrivez les spiritueux de base des cocktails.
 - **2.1.2 Les modificateurs en bref** (Basique): Nommez les modificateurs courants et les cocktails classiques auxquels chacun appartient.
@@ -48,7 +48,7 @@ Explorez les spiritueux, liqueurs, mixers, sirops, amers et garnitures essentiel
 - **2.1.4 Mixers, sirops et bitters** (Basique): Décrivez les mixers, les sirops et les bitters dont un bar a besoin.
 - **2.1.5 Garnitures** (Intermédiaire): Décrivez les garnitures fraîches, salées et spéciales.
 - **2.1.6 Liqueurs herbacées, florales et d’apéritif** (Intermédiaire): Décrivez les liqueurs herbacées, florales, fruitées et d’apéritif.
-- **2.1.7 Sirops et édulcorants** (Intermédiaire): Préparez les sirops et les édulcorants autres que le sirop simple.
+- **2.1.7 Sirops et édulcorants** (Intermédiaire): Préparez les sirops et les édulcorants autres que le sirop de sucre.
 - **2.1.8 Bitters pour cocktails** (Intermédiaire): Expliquez ce que sont les bitters pour cocktails, leur origine et comment un trait change une boisson.
 - **2.1.9 Bitters artisanaux et amari** (Avancé): Décrivez les bitters artisanaux et les amari.
 - **2.1.10 Le rôle du laboratoire du bar** (Intermédiaire): Décrivez le rôle du laboratoire du bar et ce qu’il produit.
@@ -85,7 +85,7 @@ Explorez les spiritueux, liqueurs, mixers, sirops, amers et garnitures essentiel
 Appliquez vos connaissances en dégustant et comparant des cocktails — explorez comment les spiritueux de base transforment le même modèle en boissons entièrement différentes.
 
 - **2.3.1 Comment déguster un cocktail** (Basique): Dégustez un cocktail avec un regard critique.
-- **2.3.2 Sour et cocktail mélangé à la cuillère** (Basique): Comparez un sour avec un cocktail mélangé à la cuillère.
+- **2.3.2 Sour et cocktail au verre à mélange** (Basique): Comparez un sour avec un cocktail au verre à mélange.
 - **2.3.3 Un même modèle, trois spiritueux** (Basique): Comparez un même modèle réalisé avec trois spiritueux.
 - **2.3.4 Un même modèle, trois personnalités** (Basique): Comparez les trois personnalités d’un même modèle.
 - **2.3.5 Le cadre de l’équilibre** (Intermédiaire): Appliquez le cadre de l’équilibre à un cocktail.

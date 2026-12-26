@@ -14,10 +14,10 @@ Von Rohstoffen bis zur Flasche: Der Herstellungsprozess
 - **1.1.2 Wie Spirituosen hergestellt werden** (Grundstufe): Beschreibe, wie eine Spirituose hergestellt wird – vom Rohstoff bis zur Flasche.
 - **1.1.3 Rohstoffe** (Grundstufe): Nenne die Rohstoffe der wichtigsten Spirituosen.
 - **1.1.4 Gärung** (Mittelstufe): Erkläre die Gärung und die Nebenprodukte, die einer Spirituose Aroma verleihen.
-- **1.1.5 Brennblasen und Kolonnenbrennanlagen** (Grundstufe): Vergleiche Brennblasen (Pot Stills) und Kolonnenbrennanlagen (Column Stills) und die Spirituosen, die jeweils daraus entstehen.
+- **1.1.5 Brennblasen und Kolonnenbrennblasen** (Grundstufe): Vergleiche Brennblasen (Pot Stills) und Kolonnenbrennblasen (Column Stills) und die Spirituosen, die jeweils daraus entstehen.
 - **1.1.6 Reifung im Holz** (Grundstufe): Erkläre, was ein Fass einer Spirituose verleiht und was eine Altersangabe auf ihrem Etikett bedeutet.
 - **1.1.7 Reifung und Finish** (Mittelstufe): Erkläre, wie Reifung und Finish im Holz eine Spirituose verändern.
-- **1.1.8 Was das Aroma einer Spirituose prägt** (Grundstufe): Erkläre, was das Aroma einer Spirituose prägt – vom Rohstoff bis zur Brennanlage.
+- **1.1.8 Was das Aroma einer Spirituose prägt** (Grundstufe): Erkläre, was das Aroma einer Spirituose prägt – vom Rohstoff bis zur Brennblase.
 
 ### 1.2 Was jede Spirituose ist
 
@@ -33,7 +33,7 @@ Gin, Whisky, Brandy, Likör und Wermut im Überblick
 Brennblasen, Begleitstoffe, Eiche und Zeit
 
 - **1.3.1 Rückfluss, Böden und Schnitte** (Oberstufe): Erkläre Rückfluss, Böden und wie Brenner ihre Schnitte setzen.
-- **1.3.2 Congeners und Ester** (Oberstufe): Erkläre, woher Congeners und Ester stammen und wie eine Spirituose danach eingestuft wird.
+- **1.3.2 Begleitstoffe und Ester** (Oberstufe): Erkläre, woher Begleitstoffe und Ester stammen und wie eine Spirituose danach eingestuft wird.
 - **1.3.3 Chemie der Reifung** (Oberstufe): Erkläre die Chemie der Reifung in Eiche.
 - **1.3.4 Das Compte-System** (Oberstufe): Erkläre, wie das Compte-System das Alter eines Brandys zählt.
 
@@ -62,7 +62,7 @@ Die größte Spirituosenkategorie der Welt
 
 ### 2.2 Gin
 
-Botanikalien, Wacholdercharakter und Gin-Stile
+Botanicals, Wacholdercharakter und Gin-Stile
 
 - **2.2.1 Was Gin ist** (Mittelstufe): Beschreibe, was Gin ist und wie seine Geschichte ihn geprägt hat.
 - **2.2.2 Wie Gin hergestellt wird** (Mittelstufe): Vergleiche die Methoden, mit denen Gin aus Neutralalkohol hergestellt wird.
@@ -155,7 +155,7 @@ Aromatisierte Spirituosen, Liköre, Wermut und gespritete Aperitifs
 
 Gläserkunde, verantwortungsvolles Servieren & Prüfungsvorbereitung
 
-- **5.1.1 Serviermethoden** (Grundstufe): Serviere einen Spirituosen pur, auf Eis, mit Wasser oder gemixt.
+- **5.1.1 Serviermethoden** (Grundstufe): Serviere eine Spirituose pur, auf Eis, mit Wasser oder gemixt.
 - **5.1.2 Gläser und Lagerung** (Grundstufe): Wähle ein passendes Glas für eine Spirituose aus und lagere Spirituosen richtig.
 - **5.1.3 Speisenbegleitung** (Mittelstufe): Kombiniere Spirituosen mit Speisen.
 - **5.1.4 Schankrecht und Promillegrenzen** (Grundstufe): Nenne die Vorschriften zu Schankerlaubnis und Promillegrenzen im Straßenverkehr, die man im Service kennen muss.

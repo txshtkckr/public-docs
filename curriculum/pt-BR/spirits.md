@@ -6,7 +6,7 @@ Cada tema tem um nível. Básico cobre o essencial para falar sobre o assunto co
 
 ## 1. Como os destilados são feitos
 
-### 1.1 Como as bebidas destiladas são produzidas
+### 1.1 Como os destilados são produzidos
 
 De matérias-primas até a garrafa: o processo de produção
 
@@ -14,17 +14,17 @@ De matérias-primas até a garrafa: o processo de produção
 - **1.1.2 Como os destilados são feitos** (Básico): Descreva como um destilado é produzido, da matéria-prima à garrafa.
 - **1.1.3 Matérias-primas** (Básico): Identifique as matérias-primas dos principais destilados.
 - **1.1.4 Fermentação** (Intermediário): Explique a fermentação e os subprodutos que dão sabor a um destilado.
-- **1.1.5 Alambiques de cobre e colunas de destilação** (Básico): Compare os alambiques de cobre (pot still) e as colunas de destilação e os destilados que cada um produz.
+- **1.1.5 Pot stills e colunas de destilação** (Básico): Compare os alambiques (pot still) e as colunas de destilação e os destilados que cada um produz.
 - **1.1.6 Envelhecimento em madeira** (Básico): Explique o que um barril confere a um destilado e o que a idade indicada no rótulo significa.
 - **1.1.7 Maturação e acabamento** (Intermediário): Explique como a maturação e o acabamento em madeira transformam um destilado.
 - **1.1.8 O que molda o sabor de um destilado** (Básico): Explique o que molda o sabor de um destilado, da matéria-prima ao alambique.
 
 ### 1.2 O que é cada destilado
 
-Gim, uísque, brandy, licores e vermute em resumo
+Gim, whisky, brandy, licores e vermute em resumo
 
 - **1.2.1 Gim** (Básico): Explique o que é o gim e o que significa London Dry.
-- **1.2.2 Uísque** (Básico): Descreva de que é feito o uísque e distinga o escocês, o irlandês e o americano.
+- **1.2.2 Whisky** (Básico): Descreva de que é feito o whisky e distinga o escocês, o irlandês e o americano.
 - **1.2.3 Brandy** (Básico): Explique de que é feito o brandy e o que significam VS, VSOP e XO no rótulo de um Cognac.
 - **1.2.4 Licores e vermute** (Básico): Explique o que faz um licor e como o vermute se diferencia dele.
 
@@ -47,11 +47,11 @@ Abordagens estruturadas para degustação profissional de bebidas destiladas
 - **1.4.4 Sabor** (Básico): Descreva o sabor, o teor alcoólico e o corpo de um destilado.
 - **1.4.5 Final de boca** (Básico): Descreva o final de boca de um destilado.
 - **1.4.6 Avaliação de um destilado** (Básico): Avalie a qualidade de um destilado e justifique sua avaliação.
-- **1.4.7 Análise olfativa com diluição** (Avançado): Use estruturas de diluição e de degustação às cegas ao avaliar o aroma de destilados.
+- **1.4.7 Análise olfativa com diluição** (Avançado): Use métodos de diluição e de degustação às cegas ao avaliar o aroma de destilados.
 
 ## 2. Destilados incolores
 
-### 2.1 Vodka
+### 2.1 Vodca
 
 A maior categoria de bebidas destiladas do mundo
 
@@ -62,7 +62,7 @@ A maior categoria de bebidas destiladas do mundo
 
 ### 2.2 Gim
 
-Botanicais, caráter de zimbro e estilos de gim
+Botânicos, caráter de zimbro e estilos de gim
 
 - **2.2.1 O que é o gim** (Intermediário): Descreva o que é o gim e como sua história o moldou.
 - **2.2.2 Como o gim é produzido** (Intermediário): Compare as formas de produzir gim a partir de destilado neutro.
@@ -70,13 +70,13 @@ Botanicais, caráter de zimbro e estilos de gim
 - **2.2.4 Botânicos** (Intermediário): Descreva os principais botânicos do gim e o que cada um traz.
 - **2.2.5 Degustação de gim** (Intermediário): Compare estilos de gim na taça.
 
-## 3. Uísque, rum e brandy
+## 3. Whisky, rum e brandy
 
-### 3.1 Uísque
+### 3.1 Whisky
 
 Scotch, irlandês, americano, japonês e canadense
 
-- **3.1.1 O mundo do uísque** (Intermediário): Cite os principais países produtores de uísque e seus estilos.
+- **3.1.1 O mundo do whisky** (Intermediário): Cite os principais países produtores de whisky e seus estilos.
 - **3.1.2 Do cereal à fermentação** (Intermediário): Descreva a produção do whisky, do grão à fermentação.
 - **3.1.3 Destilação** (Intermediário): Explique como o whisky é destilado.
 - **3.1.4 Maturação e acabamento** (Intermediário): Explique como o whisky é maturado e recebe o acabamento (finishing).
@@ -85,7 +85,7 @@ Scotch, irlandês, americano, japonês e canadense
 - **3.1.7 A legislação do whisky canadense e do japonês** (Avançado): Indique o que a legislação exige do whisky canadense e do japonês.
 - **3.1.8 Degustação de whisky** (Intermediário): Compare whiskies na taça.
 
-### 3.2 Mapa de sabores do uísque
+### 3.2 Mapa de sabores do whisky
 
 Caráter regional, terminologia de sabor e influência do carvalho
 
@@ -97,8 +97,8 @@ Caráter regional, terminologia de sabor e influência do carvalho
 - **3.2.6 Bourbon, Tennessee e rye** (Intermediário): Descreva o bourbon, o Tennessee whiskey e o rye.
 - **3.2.7 Bottled-in-bond** (Avançado): Explique o bottled-in-bond e os detalhes mais sutis da legislação do whiskey dos EUA.
 - **3.2.8 Whiskey irlandês** (Intermediário): Descreva o whiskey irlandês e seus estilos.
-- **3.2.9 Whisky japonês** (Intermediário): Descreva o uísque japonês e seus estilos.
-- **3.2.10 Uísque canadense** (Avançado): Descreva o uísque canadense e como ele é blendado.
+- **3.2.9 Whisky japonês** (Intermediário): Descreva o whisky japonês e seus estilos.
+- **3.2.10 Whisky canadense** (Avançado): Descreva o whisky canadense e como ele é blendado.
 
 ### 3.3 Rum
 
@@ -108,7 +108,7 @@ Branco, envelhecido, escuro, agrícola e cachaça
 - **3.3.2 Regiões do rum** (Básico): Descreva as regiões produtoras de rum e seus estilos.
 - **3.3.3 Produção de rum** (Básico): Descreva como o rum é feito a partir do caldo de cana ou do melaço.
 - **3.3.4 Maturação e rótulos** (Intermediário): Interprete os termos de maturação e de rotulagem do rum.
-- **3.3.5 Degustação de rum** (Básico): Compare rums na taça.
+- **3.3.5 Degustação de rum** (Básico): Compare runs na taça.
 
 ### 3.4 Brandy e bebidas de frutas
 

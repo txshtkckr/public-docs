@@ -48,8 +48,8 @@ Entdecke die wesentlichen Spirituosen, Liköre, Mischgetränke (Mixer), Sirupe, 
 - **2.1.4 Mixer, Sirupe und Bitters** (Grundstufe): Beschreibe die Mixer, Sirupe und Bitters, die eine Bar braucht.
 - **2.1.5 Garnituren** (Mittelstufe): Beschreibe die frischen, herzhaften und besonderen Garnituren.
 - **2.1.6 Kräuter-, Blüten- und Aperitivo-Liköre** (Mittelstufe): Beschreibe die Kräuter-, Blüten-, Frucht- und Aperitivo-Liköre.
-- **2.1.7 Sirupe und Süßungsmittel** (Mittelstufe): Stelle Sirupe und Süßungsmittel jenseits von einfachem Zuckersirup her.
-- **2.1.8 Cocktail-Bitters** (Mittelstufe): Erkläre, was Cocktail-Bitters sind, woher sie stammen und wie ein Spritzer einen Drink verändert.
+- **2.1.7 Sirupe und Süßungsmittel** (Mittelstufe): Stelle Sirupe und Süßungsmittel jenseits von Zuckersirup her.
+- **2.1.8 Cocktail-Bitters** (Mittelstufe): Erkläre, was Cocktail-Bitters sind, woher sie stammen und wie ein Dash einen Drink verändert.
 - **2.1.9 Craft-Bitters und Amari** (Oberstufe): Beschreibe Craft-Bitters und Amari.
 - **2.1.10 Was das Barlabor macht** (Mittelstufe): Beschreibe, was das Barlabor macht und was es herstellt.
 - **2.1.11 Salzlösung und Glutamat** (Mittelstufe): Würze einen Drink mit Salzlösungen und Glutamat.
@@ -80,7 +80,7 @@ Studiere die wichtigsten Cocktails der Welt – ihre Rezepte, Geschichte, Variat
 - **2.2.19 Das Sour-Grundrezept** (Mittelstufe): Wende das Sour-Grundrezept an, um neue Drinks zu kreieren.
 - **2.2.20 Die Collins- und Martini-Familien** (Mittelstufe): Ordne die Collins- und Martini-Variationen ein.
 
-### 2.3 Cocktail-Verkostung & Ausgewogenheit
+### 2.3 Cocktail-Verkostung & Balance
 
 Wende dein Wissen an, indem du Cocktails verkostest und vergleichst – erkunde, wie Basisspirituosen dasselbe Muster in völlig unterschiedliche Getränke verwandeln.
 
@@ -107,9 +107,9 @@ Entdecke die reiche Geschichte der Cocktails – von den Ursprüngen vor der Pro
 - **3.1.7 Tiki: Trader Vic** (Mittelstufe): Beschreibe Trader Vic und den Mai Tai.
 - **3.1.8 Tiki: Technik und Vermächtnis** (Mittelstufe): Beschreibe die Techniken und das Vermächtnis von Tiki.
 - **3.1.9 Tiki: Niedergang und Wiederentdeckung** (Mittelstufe): Zeichne den Niedergang und die Wiederentdeckung von Tiki nach.
-- **3.1.10 Die Craft-Revival-Bewegung: DeGroff** (Mittelstufe): Beschreibe Dale DeGroffs Rolle in der Craft-Cocktail-Renaissance.
-- **3.1.11 Die Craft-Revival-Bewegung: Petraske** (Mittelstufe): Beschreibe Sasha Petraskes Rolle in der Craft-Cocktail-Renaissance.
-- **3.1.12 Die Craft-Revival-Bewegung: Eis und Spirituosen** (Mittelstufe): Beschreibe, wie Eis und vergessene Spirituosen in der Craft-Cocktail-Renaissance zurückkehrten.
+- **3.1.10 Die Craft-Renaissance: DeGroff** (Mittelstufe): Beschreibe Dale DeGroffs Rolle in der Craft-Cocktail-Renaissance.
+- **3.1.11 Die Craft-Renaissance: Petraske** (Mittelstufe): Beschreibe Sasha Petraskes Rolle in der Craft-Cocktail-Renaissance.
+- **3.1.12 Die Craft-Renaissance: Eis und Spirituosen** (Mittelstufe): Beschreibe, wie Eis und vergessene Spirituosen in der Craft-Cocktail-Renaissance zurückkehrten.
 - **3.1.13 Der Craft-Cocktail heute** (Oberstufe): Beschreibe die heutige Craft-Cocktail-Landschaft.
 
 ### 3.2 Modernes Bar-Labor

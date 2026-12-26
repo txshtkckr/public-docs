@@ -44,7 +44,7 @@ Comparaison entre l’éthanol, le méthanol, l’isopropanol et le butanol
 - **2.2.3 Têtes, cœur et queues** (Intermédiaire): Expliquez ce que sont les têtes, le cœur et les queues, et pourquoi les distillateurs font des coupes.
 - **2.2.4 Éthylène glycol et glycérol** (Intermédiaire): Distinguez l’éthylène glycol du glycérol et expliquez pourquoi l’un est toxique.
 
-### 2.3 Dénaturalisation
+### 2.3 Dénaturation
 
 Pourquoi et comment l’éthanol est rendu imbuvable pour un usage industriel
 
