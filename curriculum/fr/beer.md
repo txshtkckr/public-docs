@@ -51,7 +51,7 @@ Houblon, levure, eau et malt en détail
 
 ### 2.2 Les styles d’ale
 
-Tradition anglaise, craft américain et ales allemandes
+Tradition anglaise, artisanat brassicole américain et ales allemandes
 
 - **2.2.1 La tradition anglaise des ales** (Basique): Décrivez la tradition anglaise des ales et ses principaux styles.
 - **2.2.2 Les ales artisanales américaines** (Basique): Décrivez comment les brasseurs artisanaux américains ont réinventé la pale ale et l’IPA.
@@ -62,7 +62,7 @@ Tradition anglaise, craft américain et ales allemandes
 
 ### 2.3 Les ales belges et continentales
 
-Trappistes, farmhouse, lambic et sours flamands
+Trappistes, bières de ferme, lambic et ales acides flamandes
 
 - **2.3.1 Bières trappistes et d’abbaye** (Intermédiaire): Décrivez les bières trappistes et d’abbaye ainsi que les styles qu’elles brassent.
 - **2.3.2 Bières de ferme et Witbier** (Intermédiaire): Décrivez la saison, la bière de garde et la Witbier.
@@ -77,19 +77,19 @@ Pilsner, Helles, Bock, Dunkel et Märzen
 - **2.4.1 La naissance de la Pilsner** (Basique): Expliquez comment la Pilsner est née et pourquoi elle a transformé le brassage.
 - **2.4.2 Comment fonctionne la fermentation basse et la garde à froid** (Intermédiaire): Expliquez comment la maturation à froid donne une lager bien nette.
 - **2.4.3 Pilsner et Helles** (Basique): Décrivez la Pilsner allemande et la Helles.
-- **2.4.4 Les lagers brunes et de saison** (Intermédiaire): Décrivez la Dunkel, les lagers de saison de Munich, la Vienna lager et la Schwarzbier.
+- **2.4.4 Les lagers brunes et de saison** (Intermédiaire): Décrivez la Dunkel, les lagers de saison de Munich, la lager viennoise et la Schwarzbier.
 - **2.4.5 La lager légère américaine** (Basique): Décrivez la lager légère américaine et la façon dont les adjuvants la façonnent.
 - **2.4.6 Les styles de lager en un coup d’œil** (Basique): Citez les principaux styles de lager et ce qui distingue chacun d’eux.
 - **2.4.7 Déguster les lagers** (Basique): Comparez les lagers dans le verre.
 
-### 2.5 Les bières de blé, sours et craft
+### 2.5 Les bières de blé, acides et artisanales
 
-Hefeweizen, ales sours, styles puissants et innovation moderne
+Hefeweizen, ales acides, styles puissants et innovation moderne
 
 - **2.5.1 Les bières de blé allemandes** (Intermédiaire): Décrivez la Hefeweizen et les autres bières de blé allemandes.
 - **2.5.2 Berliner Weisse et Gose** (Intermédiaire): Décrivez la Berliner Weisse et la Gose, et la manière dont elles sont acidifiées.
 - **2.5.3 Les bières fortes et les bières fumées** (Intermédiaire): Décrivez les bières fortes et les bières fumées.
-- **2.5.4 Les styles craft modernes** (Intermédiaire): Décrivez les styles craft modernes et leurs origines.
+- **2.5.4 Les styles modernes de bière artisanale** (Intermédiaire): Décrivez les styles modernes de bière artisanale et leurs origines.
 - **2.5.5 Déguster les bières de blé et les bières acides** (Intermédiaire): Comparez les bières de blé et les bières acides dans le verre.
 - **2.5.6 Les styles de bières de blé et de bières acides en un coup d’œil** (Intermédiaire): Nommez les styles de bières de blé et de bières acides et ce qui distingue chacun d’eux.
 - **2.5.7 Juger selon les lignes directrices** (Avancé): Jugez une bière selon les lignes directrices de son style.
@@ -139,7 +139,7 @@ Ce que doit indiquer une étiquette et comment la décoder
 
 ## 4. Service et défauts
 
-### 4.1 Service, accords et fûts à la pression
+### 4.1 Service, accords et pression
 
 Température, verrerie, accords mets-bière et systèmes à la pression
 
@@ -152,7 +152,7 @@ Température, verrerie, accords mets-bière et systèmes à la pression
 - **4.1.7 Ingénierie des systèmes de bière pression** (Intermédiaire): Expliquez comment un système de bière pression est équilibré en termes de gaz, de pression et de température.
 - **4.1.8 Service responsable** (Basique): Servez la bière de façon responsable et refusez de servir lorsque c’est nécessaire.
 
-### 4.2 Les défauts de saveur et les défauts de la bière
+### 4.2 Faux-goûts et défauts de la bière
 
 Identifier et prévenir les défauts courants
 

@@ -4,20 +4,20 @@ Il corso è organizzato in percorsi. Ogni percorso raggruppa delle lezioni, e og
 
 Ogni argomento ha un livello. Base copre l’essenziale per parlare della materia con sicurezza. Intermedio aggiunge le basi di un appassionato o di chi inizia a lavorare nel settore. Avanzato va più a fondo: la scienza, i dettagli della produzione e le regioni nel dettaglio. Scegli un livello per ogni corso, e la sua lista di Lezioni mostra gli argomenti fino a quel livello.
 
-## 1. Come si producono i distillati
+## 1. Come vengono prodotti i distillati
 
 ### 1.1 Come vengono prodotti i distillati
 
 Dalle materie prime alla bottiglia: il processo di produzione
 
 - **1.1.1 Benvenuto** (Base): Orientati nel corso sui distillati e nei suoi tre livelli.
-- **1.1.2 Come si producono i distillati** (Base): Descrivi come si produce un distillato, dalla materia prima alla bottiglia.
-- **1.1.3 Le materie prime** (Base): Indica le materie prime dei principali distillati.
+- **1.1.2 Come vengono prodotti i distillati** (Base): Descrivi come si produce un distillato, dalla materia prima alla bottiglia.
+- **1.1.3 Materie prime** (Base): Indica le materie prime dei principali distillati.
 - **1.1.4 La fermentazione** (Intermedio): Spiega la fermentazione e i sottoprodotti che aromatizzano un distillato.
 - **1.1.5 Alambicchi discontinui e a colonna** (Base): Confronta gli alambicchi discontinui (pot still) e a colonna e i distillati che ciascuno produce.
-- **1.1.6 Invecchiamento in legno** (Base): Spiega cosa conferisce una botte a un distillato e cosa significa un’età riportata in etichetta.
-- **1.1.7 Maturazione e affinamento** (Intermedio): Spiega come la maturazione e l’affinamento in legno cambiano un distillato.
-- **1.1.8 Cosa determina il sapore di un distillato** (Base): Spiega cosa determina il sapore di un distillato, dalla materia prima all’alambicco.
+- **1.1.6 L’invecchiamento in legno** (Base): Spiega cosa conferisce una botte a un distillato e cosa significa un’età riportata in etichetta.
+- **1.1.7 Invecchiamento e affinamento** (Intermedio): Spiega come la maturazione e l’affinamento in legno cambiano un distillato.
+- **1.1.8 Che cosa plasma il sapore di un distillato** (Base): Spiega cosa determina il sapore di un distillato, dalla materia prima all’alambicco.
 
 ### 1.2 Che cos’è ogni distillato
 
@@ -34,8 +34,8 @@ Alambicchi, congeneri, rovere e tempo
 
 - **1.3.1 Riflusso, piatti e tagli** (Avanzato): Spiega il riflusso, i piatti e come i distillatori effettuano i tagli.
 - **1.3.2 Congeneri ed esteri** (Avanzato): Spiega da dove provengono congeneri ed esteri e come un distillato viene classificato in base a essi.
-- **1.3.3 La chimica della maturazione** (Avanzato): Spiega la chimica della maturazione nel rovere.
-- **1.3.4 Il sistema dei compte** (Avanzato): Spiega come il sistema dei compte indica l’età di un brandy.
+- **1.3.3 La chimica dell’invecchiamento** (Avanzato): Spiega la chimica della maturazione nel rovere.
+- **1.3.4 Il sistema dei comptes** (Avanzato): Spiega come il sistema dei comptes indica l’età di un brandy.
 
 ### 1.4 Degustazione e valutazione dei distillati
 
@@ -66,7 +66,7 @@ Botaniche, carattere di ginepro e stili di gin
 
 - **2.2.1 Che cos’è il gin** (Intermedio): Descrivi che cos’è il gin e come la sua storia ne ha plasmato lo stile.
 - **2.2.2 Come si produce il gin** (Intermedio): Confronta i metodi con cui il gin viene prodotto a partire dal distillato neutro.
-- **2.2.3 Le famiglie di stile del gin** (Intermedio): Distingui le famiglie di stile del gin.
+- **2.2.3 Famiglie di stili di gin** (Intermedio): Distingui le famiglie di stile del gin.
 - **2.2.4 Le botaniche** (Intermedio): Descrivi le principali botaniche del gin e che cosa apporta ciascuna.
 - **2.2.5 Degustare il gin** (Intermedio): Confronta gli stili di gin nel bicchiere.
 
@@ -79,7 +79,7 @@ Scotch, Irish, americano, giapponese e canadese
 - **3.1.1 Il mondo del whisky** (Intermedio): Indica i principali paesi produttori di whisky e i loro stili.
 - **3.1.2 Dal cereale alla fermentazione** (Intermedio): Descrivi la produzione del whisky, dal cereale alla fermentazione.
 - **3.1.3 Distillazione** (Intermedio): Spiega come viene distillato il whisky.
-- **3.1.4 Maturazione e affinamento** (Intermedio): Spiega come il whisky viene maturato e affinato.
+- **3.1.4 Invecchiamento e affinamento** (Intermedio): Spiega come il whisky viene maturato e affinato.
 - **3.1.5 La normativa sullo Scotch e sull’Irish whiskey** (Intermedio): Indica che cosa richiede la legge per lo Scotch e per l’Irish whiskey.
 - **3.1.6 La normativa sul whiskey statunitense** (Intermedio): Indica che cosa richiede la legge statunitense per il bourbon e per gli altri whiskey americani.
 - **3.1.7 La normativa sul whisky canadese e giapponese** (Avanzato): Indica che cosa richiede la legge per il whisky canadese e per quello giapponese.
@@ -87,7 +87,7 @@ Scotch, Irish, americano, giapponese e canadese
 
 ### 3.2 Mappa dei sapori del whisky
 
-Carattere regionale, terminologia dei sapori e influenza del fusto
+Carattere regionale, terminologia dei sapori e influenza della botte
 
 - **3.2.1 Speyside** (Intermedio): Descrivi il carattere del whisky dello Speyside.
 - **3.2.2 Islay** (Intermedio): Descrivi il whisky di Islay e il ruolo che la torba svolge in esso.
@@ -96,7 +96,7 @@ Carattere regionale, terminologia dei sapori e influenza del fusto
 - **3.2.5 Lo Scotch: la scheda tecnica** (Avanzato): Indica le regole tecniche dello Scotch Whisky Regulations.
 - **3.2.6 Bourbon, Tennessee e rye** (Intermedio): Descrivi il bourbon, il Tennessee whiskey e il rye.
 - **3.2.7 Bottled-in-bond** (Avanzato): Spiega il bottled-in-bond e le sfumature della normativa sul whiskey statunitense.
-- **3.2.8 Irish whiskey** (Intermedio): Descrivi l’Irish whiskey e i suoi stili.
+- **3.2.8 Whiskey irlandese** (Intermedio): Descrivi l’Irish whiskey e i suoi stili.
 - **3.2.9 Whisky giapponese** (Intermedio): Descrivi il whisky giapponese e i suoi stili.
 - **3.2.10 Whisky canadese** (Avanzato): Descrivi il whisky canadese e come viene assemblato.
 
@@ -105,7 +105,7 @@ Carattere regionale, terminologia dei sapori e influenza del fusto
 Bianco, invecchiato, scuro, agricolo e cachaça
 
 - **3.3.1 Stili di rum** (Base): Descrivi i principali stili di rum.
-- **3.3.2 Regioni del rum** (Base): Descrivi le regioni del rum e i loro stili.
+- **3.3.2 Regioni produttrici di rum** (Base): Descrivi le regioni del rum e i loro stili.
 - **3.3.3 Produzione del rum** (Base): Descrivi come si produce il rum dal succo di canna o dalla melassa.
 - **3.3.4 Maturazione ed etichette** (Intermedio): Interpreta i termini relativi alla maturazione e all’etichettatura del rum.
 - **3.3.5 Degustare il rum** (Base): Confronta i rum nel bicchiere.
@@ -151,16 +151,16 @@ Distillati aromatizzati, liquori, vermouth e aperitivi fortificati
 
 ## 5. Servire i distillati
 
-### 5.1 Servizio e degustazione
+### 5.1 Servizio e ripasso
 
 Bicchieri, servizio responsabile e preparazione all’esame
 
 - **5.1.1 Metodi di servizio** (Base): Servi un distillato liscio, con ghiaccio, con acqua o in miscela.
 - **5.1.2 Bicchieri e conservazione** (Base): Scegli il bicchiere giusto per un distillato e conserva bene i distillati.
 - **5.1.3 Abbinamento con il cibo** (Intermedio): Abbina i distillati al cibo.
-- **5.1.4 Licenze e limiti di alcolemia alla guida** (Base): Indica le norme su licenze e limiti di alcolemia alla guida che chi serve alcolici deve conoscere.
+- **5.1.4 Licenze e limiti alcolemici alla guida** (Base): Indica le norme su licenze e limiti di alcolemia alla guida che chi serve alcolici deve conoscere.
 - **5.1.5 Servizio responsabile** (Base): Servi i distillati in modo responsabile.
-- **5.1.6 Rifiutare il servizio** (Base): Rifiuta il servizio in modo cortese e conforme alla legge.
+- **5.1.6 Rifiuto del servizio** (Base): Rifiuta il servizio in modo cortese e conforme alla legge.
 
 ### 5.2 Ripasso finale
 

@@ -23,7 +23,7 @@ El proceso de producción de arroz a botella
 
 - **1.2.1 Pulido y preparación del arroz** (Básico): Explica por qué el arroz se pule, se lava, se remoja y se cuece al vapor.
 - **1.2.2 Kōji** (Básico): Explica cómo el kōji convierte el almidón del arroz en azúcar.
-- **1.2.3 Fermentación en resumen** (Básico): Describe cómo el pie de cuba y el mosto principal convierten el arroz en sake, y cómo la temperatura determina su estilo.
+- **1.2.3 Fermentación en resumen** (Básico): Describe cómo el pie de cuba y la masa principal convierten el arroz en sake, y cómo la temperatura determina su estilo.
 - **1.2.4 El pie de cuba** (Intermedio): Compara los pies de cuba kimoto, yamahai y sokujō.
 - **1.2.5 Fermentación principal** (Intermedio): Describe la fermentación principal en tres etapas y la fermentación paralela múltiple.
 - **1.2.6 Prensado** (Intermedio): Compara las formas de prensar el sake y el efecto de cada una sobre él.

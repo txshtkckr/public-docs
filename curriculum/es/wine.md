@@ -42,7 +42,7 @@ Vinos tranquilos, espumosos, dulces y generosos
 
 ### 3.2 Vinificación de vinos tintos
 
-De la cosecha a la barrica
+De la vendimia a la barrica
 
 - **3.2.1 El proceso de vinificación en tinto** (Básico): Describe cómo se elabora el vino tinto: estrujado, fermentación, maceración y prensado.
 - **3.2.2 Maceración carbónica** (Intermedio): Explica la maceración carbónica y el estilo afrutado que produce.
@@ -81,7 +81,7 @@ Chardonnay, Sauvignon Blanc, Pinot Grigio y Riesling
 - **3.5.3 Pinot Gris/Grigio** (Básico): Reconoce el Pinot Grigio y el Pinot Gris.
 - **3.5.4 Pinot Gris: Alsacia e Italia** (Intermedio): Compara el Pinot Gris de Alsacia con el Pinot Grigio italiano.
 - **3.5.5 Riesling** (Básico): Reconoce el Riesling, de seco a dulce, y dónde se cultiva.
-- **3.5.6 Comparación de las uvas blancas** (Básico): Ubica las cuatro uvas blancas en el espectro de ligero a pleno y aprende a distinguirlas.
+- **3.5.6 Comparación de las uvas blancas** (Básico): Sitúa las cuatro uvas blancas en el espectro de ligero a pleno y aprende a distinguirlas.
 
 ### 3.6 Vinos espumosos
 
@@ -90,11 +90,11 @@ Métodos tradicional y de depósito, Champagne y Prosecco
 - **3.6.1 El método tradicional** (Intermedio): Explica cómo se elabora el vino espumoso por método tradicional y cómo sabe.
 - **3.6.2 Método en depósito, Asti y las regiones** (Intermedio): Explica el método en depósito y nombra las principales regiones de vino espumoso.
 - **3.6.3 Términos de etiqueta de Champagne y espumosos** (Intermedio): Lee una etiqueta de vino espumoso: niveles de dulzor, añada y términos del productor.
-- **3.6.4 Vinos reserva, dosage y crianza sobre lías** (Avanzado): Explica cómo los vinos reserva, el dosage y la crianza sobre lías moldean el Champagne.
+- **3.6.4 Vinos reserva, dosaje y crianza sobre lías** (Avanzado): Explica cómo los vinos reserva, el dosaje y la crianza sobre lías moldean el Champagne.
 - **3.6.5 Prosecco y Franciacorta** (Avanzado): Distingue el Prosecco DOCG del DOC, y explica el Franciacorta.
 - **3.6.6 Otras formas de elaborar vino espumoso** (Avanzado): Describe los pasos de los métodos ancestral, de transferencia, en depósito y de Asti, y de la carbonatación, y explica por qué cada uno se adapta a sus uvas y a su nivel de precio.
 - **3.6.7 Vinos espumosos de Europa más allá de Champagne** (Avanzado): Explica cómo las uvas, la crianza mínima sobre lías, el método de elaboración y la escala determinan el estilo y el precio del Crémant, los espumosos de Saumur y Vouvray, los niveles Guarda y Guarda Superior del Cava, el Sekt alemán y austriaco, y el espumoso inglés.
-- **3.6.8 Espumosos de método tradicional del Nuevo Mundo** (Avanzado): Explica cómo la latitud, la altitud y la niebla permiten a Tasmania, el Yarra Valley, las Adelaide Hills, Marlborough, Anderson Valley, Carneros y los productores de Cap Classique obtener un vino base de acidez alta para espumosos de método tradicional, y cómo el tiempo sobre lías y la vendimia a mano determinan su precio.
+- **3.6.8 Espumosos de método tradicional del Nuevo Mundo** (Avanzado): Explica cómo la latitud, la altitud y la niebla permiten a Tasmania, el Yarra Valley, las Adelaide Hills, Marlborough, el Valle de Anderson, Carneros y los productores de Cap Classique obtener un vino base de acidez alta para espumosos de método tradicional, y cómo el tiempo sobre lías y la vendimia a mano determinan su precio.
 - **3.6.9 Cata de espumosos sin añada y de añada** (Avanzado): Cata y compara un vino de método tradicional sin añada con uno de añada o del Nuevo Mundo.
 
 ### 3.7 Vinos dulces y fortificados
@@ -201,10 +201,10 @@ Regiones, etiquetado alemán y Furmint
 - **4.6.4 Austria** (Avanzado): Describe las principales regiones y uvas de Austria.
 - **4.6.5 Weinviertel y Burgenland** (Avanzado): Compara el Grüner Veltliner del Weinviertel con los tintos y los vinos dulces de Burgenland, y explica cada estilo a partir del clima, el suelo y las normas de las DAC.
 - **4.6.6 Grüner Veltliner** (Avanzado): Reconoce el Grüner Veltliner, el blanco característico de Austria.
-- **4.6.7 Hungría y Tokaj** (Intermedio): Describe cómo se elabora el Tokaji Aszú con Furmint botrytizado, cómo indica su etiqueta el dulzor y cómo sabe.
+- **4.6.7 Hungría y Tokaj** (Intermedio): Describe cómo se elabora el Tokaji Aszú con Furmint botritizado, cómo indica su etiqueta el dulzor y cómo sabe.
 - **4.6.8 Tokaj más allá del Aszú** (Avanzado): Explica cómo se delimitó Tokaj y cómo se elaboran su Szamorodni, su Eszencia y su Furmint seco.
 - **4.6.9 Furmint** (Intermedio): Reconoce el Furmint y compáralo con las demás uvas blancas de la lección.
-- **4.6.10 Europa central y oriental en breve** (Avanzado): Explicar cómo el clima, las uvas autóctonas, la historia de los mercados y la guerra moldean los vinos de Eslovenia, Croacia, Polonia, Rumanía, Moldavia, Ucrania, Bulgaria y Georgia, incluido el vino ámbar de qvevri.
+- **4.6.10 Europa central y oriental en resumen** (Avanzado): Explicar cómo el clima, las uvas autóctonas, la historia de los mercados y la guerra moldean los vinos de Eslovenia, Croacia, Polonia, Rumanía, Moldavia, Ucrania, Bulgaria y Georgia, incluido el vino ámbar de qvevri.
 
 ### 4.7 Grecia y el Levante
 
@@ -217,7 +217,7 @@ Grecia, Líbano e Israel
 - **4.7.5 Xinomavro** (Avanzado): Reconoce el Xinomavro y compáralo con el Nebbiolo.
 - **4.7.6 El Peloponeso** (Avanzado): Describe Nemea, Mantinia y Mavrodaphne de Patras, y explica qué es el Retsina.
 - **4.7.7 Agiorgitiko** (Avanzado): Reconoce el Agiorgitiko, la uva tinta más plantada de Grecia.
-- **4.7.8 Líbano e Israel** (Avanzado): Explica cómo la altitud, el clima y la historia moldean los vinos del valle de Bekaa en Líbano y las regiones de colinas de Israel, incluida la producción kosher.
+- **4.7.8 Líbano e Israel** (Avanzado): Explica cómo la altitud, el clima y la historia moldean los vinos del valle de la Bekaa en Líbano y las regiones de colinas de Israel, incluida la producción kosher.
 - **4.7.9 Cata de Assyrtiko y Xinomavro** (Avanzado): Cata y describe un blanco de Santorini y un tinto de Naoussa uno junto al otro.
 
 ### 4.8 China y Japón

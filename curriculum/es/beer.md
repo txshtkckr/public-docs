@@ -41,7 +41,7 @@ Lúpulo, levadura, agua y malta en profundidad
 
 Evaluación sensorial y metodología de cata
 
-- **2.1.1 Primeros pasos** (Básico): Compara tres cervezas lado a lado con un método estructurado.
+- **2.1.1 Primeros pasos** (Básico): Compara tres cervezas una junto a otra con un método estructurado.
 - **2.1.2 Apariencia** (Básico): Describe el color, la limpidez y la espuma de una cerveza.
 - **2.1.3 Aroma** (Básico): Describe los aromas de una cerveza y su intensidad.
 - **2.1.4 Sabor y sensación en boca** (Básico): Describe el sabor y la sensación en boca de una cerveza.
@@ -101,7 +101,7 @@ Manzanas y peras fermentadas, y la planta de la cerveza de jengibre
 
 - **2.6.1 Qué son la sidra, la perada y la cerveza de jengibre** (Básico): Describe qué son la sidra, la perada y la cerveza de jengibre, y cómo define la ley a la sidra.
 - **2.6.2 Manzanas de sidra y peras de perada** (Intermedio): Clasifica las manzanas de sidra según su acidez y taninos, y explica en qué se diferencian las peras de perada.
-- **2.6.3 Cómo se elabora la sidra** (Intermedio): Esboza cómo se prensa y fermenta la sidra, con levadura silvestre o cultivada.
+- **2.6.3 Cómo se elabora la sidra** (Intermedio): Esboza cómo se prensa y fermenta la sidra, con levadura salvaje o cultivada.
 - **2.6.4 Keeving, dulzor y efervescencia** (Intermedio): Explica el keeving y las otras formas en que una sidra conserva su dulzor y obtiene su efervescencia.
 - **2.6.5 Tradiciones sidreras** (Intermedio): Nombra las sidras y peradas protegidas de Gran Bretaña, Francia, España y Quebec.
 - **2.6.6 Cerveza de jengibre** (Intermedio): Explica en qué se diferencia la cerveza de jengibre elaborada por fermentación de la ginger ale, y qué es la planta de cerveza de jengibre.
@@ -148,23 +148,23 @@ Temperatura, cristalería, maridaje con alimentos y sistemas de barril
 - **4.1.3 El servido y el maridaje con comida** (Básico): Sirve bien una cerveza y combínala con comida.
 - **4.1.4 Almacenamiento** (Intermedio): Almacena la cerveza para mantenerla fresca y explica la filtración y la pasteurización.
 - **4.1.5 Estabilidad del envasado** (Avanzado): Explica cómo la pasteurización, la filtración y el llenado estéril mantienen estable una cerveza.
-- **4.1.6 Barril y cask** (Intermedio): Explica cómo funcionan los sistemas de barril, cask y cerveza de grifo, y cómo se conserva la cerveza cask.
+- **4.1.6 Keg y cask** (Intermedio): Explica cómo funcionan los sistemas de keg, cask y cerveza de grifo, y cómo se conserva la cerveza cask.
 - **4.1.7 Ingeniería del sistema de cerveza de barril** (Intermedio): Explica cómo se equilibra un sistema de cerveza de barril en cuanto a gas, presión y temperatura.
 - **4.1.8 Servicio responsable** (Básico): Sirve cerveza de manera responsable y niega el servicio cuando sea necesario.
 
-### 4.2 Sabores extraños y defectos cerveceros
+### 4.2 Sabores indeseados y defectos cerveceros
 
 Identificación y prevención de defectos comunes
 
-- **4.2.1 Qué es un sabor desagradable** (Intermedio): Explica qué es un sabor desagradable y cómo funcionan los umbrales de detección.
+- **4.2.1 Qué es un sabor indeseado** (Intermedio): Explica qué es un sabor indeseado y cómo funcionan los umbrales de detección.
 - **4.2.2 Diacetilo y acetaldehído** (Intermedio): Reconoce el diacetilo y el acetaldehído y nombra sus causas.
 - **4.2.3 Alcoholes de fusel** (Intermedio): Reconoce los alcoholes de fusel e identifica sus causas.
 - **4.2.4 Ésteres** (Intermedio): Reconoce los defectos causados por ésteres y cuándo se buscan.
 - **4.2.5 DMS y fenoles** (Intermedio): Reconoce los defectos de DMS y de fenoles e identifica sus causas.
 - **4.2.6 Oxidación y contaminación** (Intermedio): Reconoce la oxidación y la contaminación, y cómo prevenirlas.
-- **4.2.7 Golpe de luz y tabla de referencia** (Intermedio): Reconoce el golpe de luz y usa la tabla de referencia de sabores defectuosos.
+- **4.2.7 Golpe de luz y tabla de referencia** (Intermedio): Reconoce el golpe de luz y usa la tabla de referencia de sabores indeseados.
 - **4.2.8 Entrenamiento de umbrales** (Avanzado): Explica cómo se entrenan los paneles con cervezas dopadas y cómo se miden los umbrales.
-- **4.2.9 Cata de defectos** (Intermedio): Detecta sabores defectuosos en una cata.
+- **4.2.9 Cata de defectos** (Intermedio): Detecta sabores indeseados en una cata.
 
 ### 4.3 Repaso final
 

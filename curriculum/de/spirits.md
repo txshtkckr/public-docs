@@ -21,14 +21,14 @@ Von Rohstoffen bis zur Flasche: Der Herstellungsprozess
 
 ### 1.2 Was jede Spirituose ist
 
-Gin, Whisky, Brandy, Likör und Wermut im Überblick
+Gin, Whisky, Brandy, Liköre und Wermut kurz erklärt
 
 - **1.2.1 Gin** (Grundstufe): Erkläre, was Gin ist und was London Dry bedeutet.
 - **1.2.2 Whisky** (Grundstufe): Beschreibe, woraus Whisky gemacht wird, und unterscheide Scotch, irischen und amerikanischen Whiskey.
 - **1.2.3 Brandy** (Grundstufe): Erkläre, woraus Brandy gemacht wird und was VS, VSOP und XO auf einem Cognac-Etikett bedeuten.
 - **1.2.4 Likör und Wermut** (Grundstufe): Erkläre, was einen Likör ausmacht und worin sich Wermut davon unterscheidet.
 
-### 1.3 Destillation und Reifung: die Wissenschaft
+### 1.3 Wissenschaft der Destillation und Reifung
 
 Brennblasen, Begleitstoffe, Eiche und Zeit
 
@@ -85,7 +85,7 @@ Scotch, Irisch, Amerikanisch, Japanisch & Kanadisch
 - **3.1.7 Kanadisches und japanisches Whisky-Recht** (Oberstufe): Gib an, was das Gesetz von kanadischem und japanischem Whisky verlangt.
 - **3.1.8 Whisky verkosten** (Mittelstufe): Vergleiche Whiskys im Glas.
 
-### 3.2 Whisky-Geschmacks-Karte
+### 3.2 Whisky-Aromakarte
 
 Regionaler Charakter, Geschmacksterminologie und Fasscharakter
 
@@ -93,7 +93,7 @@ Regionaler Charakter, Geschmacksterminologie und Fasscharakter
 - **3.2.2 Islay** (Mittelstufe): Beschreibe Islay-Whisky und die Rolle, die Torf dabei spielt.
 - **3.2.3 Highland und Lowland** (Mittelstufe): Beschreibe Highland- und Lowland-Whisky.
 - **3.2.4 Campbeltown, die Inseln und Torfgrade** (Oberstufe): Beschreibe Campbeltown- und Inselwhiskys und wie der Torfgehalt gemessen wird.
-- **3.2.5 Scotch: das technische Dossier** (Oberstufe): Gib die technischen Vorgaben der Scotch Whisky Regulations an.
+- **3.2.5 Scotch: die technische Unterlage** (Oberstufe): Gib die technischen Vorgaben der Scotch Whisky Regulations an.
 - **3.2.6 Bourbon, Tennessee und Rye** (Mittelstufe): Beschreibe Bourbon, Tennessee Whiskey und Rye.
 - **3.2.7 Bottled-in-Bond** (Oberstufe): Erkläre Bottled-in-Bond und die Feinheiten des US-Whiskey-Rechts.
 - **3.2.8 Irish Whiskey** (Mittelstufe): Beschreibe Irish Whiskey und seine Stilrichtungen.

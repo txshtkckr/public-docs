@@ -16,14 +16,14 @@ Vom Getreide ins Glas: Der Brauprozess
 
 ### 1.2 Bier-Zutaten
 
-Malz, Hopfen, Hefe, Wasser & Zusatzstoffe
+Malz, Hopfen, Hefe, Wasser & Rohfrucht
 
 - **1.2.1 Malz** (Grundstufe): Erkläre, was Malz einem Bier gibt: Zucker, Farbe und Geschmack.
 - **1.2.2 Hopfen** (Grundstufe): Erkläre, was Hopfen einem Bier gibt und in welchen Formen Brauer ihn einkaufen.
 - **1.2.3 Hefe** (Grundstufe): Erkläre, was Hefe im Bier bewirkt und wie sich Ale- und Lagerhefen unterscheiden.
 - **1.2.4 Weizen-, Wild- und stark flockende Hefen** (Mittelstufe): Unterscheide Weizen-, Wild- und stark flockende Hefen danach, was sie mit einem Bier machen.
 - **1.2.5 Brauwasser** (Mittelstufe): Erkläre, wie die Mineralstoffe des Brauwassers den Stil eines Biers prägen.
-- **1.2.6 Rohfrucht und Zusatzstoffe** (Mittelstufe): Erkläre, warum Brauer Zusatzstoffe verwenden und was sie im Bier verändern.
+- **1.2.6 Rohfrucht und andere Zusätze** (Mittelstufe): Erkläre, warum Brauer Rohfrucht und andere Zusätze verwenden und was sie im Bier verändern.
 - **1.2.7 Die vier Zutaten im Zusammenspiel** (Grundstufe): Fasse zusammen, was Malz, Hopfen, Hefe und Wasser jeweils zu einem Bier beitragen.
 
 ### 1.3 Brauwissenschaft
@@ -75,7 +75,7 @@ Trappisten-, Bauern-, Lambic- und flämische Sauerbiere
 Pilsner, Helles, Bock, Dunkel & Märzen
 
 - **2.4.1 Die Geburt des Pilsner** (Grundstufe): Erkläre, wie das Pilsner entstand und warum es das Brauen verändert hat.
-- **2.4.2 Wie die Lagerung funktioniert** (Mittelstufe): Erkläre, wie die Kaltreifung ein Lagerbier sauber macht.
+- **2.4.2 Wie Lagern funktioniert** (Mittelstufe): Erkläre, wie die Kaltreifung ein Lagerbier sauber macht.
 - **2.4.3 Pilsner und Helles** (Grundstufe): Beschreibe das deutsche Pilsner und das Helle.
 - **2.4.4 Dunkle und saisonale Lagerbiere** (Mittelstufe): Beschreibe Dunkel, die Münchner Saisonbiere, das Wiener Lager und das Schwarzbier.
 - **2.4.5 Amerikanisches Light Lager** (Grundstufe): Beschreibe das amerikanische Light Lager und wie Rohfrucht es prägt.

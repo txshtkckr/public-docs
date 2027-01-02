@@ -4,7 +4,7 @@ Il corso è organizzato in percorsi. Ogni percorso raggruppa delle lezioni, e og
 
 Ogni argomento ha un livello. Base copre l’essenziale per parlare della materia con sicurezza. Intermedio aggiunge le basi di un appassionato o di chi inizia a lavorare nel settore. Avanzato va più a fondo: la scienza, i dettagli della produzione e le regioni nel dettaglio. Scegli un livello per ogni corso, e la sua lista di Lezioni mostra gli argomenti fino a quel livello.
 
-## 1. Come si fa la birra
+## 1. Come si produce la birra
 
 ### 1.1 Come si produce la birra
 
@@ -12,27 +12,27 @@ Dal cereale al bicchiere: il processo di fermentazione
 
 - **1.1.1 Benvenuto** (Base): Orientati nel corso sulla birra e nei suoi tre livelli.
 - **1.1.2 Ale e lager** (Base): Distingui le ale dalle lager in base al lievito e alla temperatura di fermentazione.
-- **1.1.3 Come si produce la birra** (Base): Descrivi ogni fase della produzione, dall’ammostamento alla fermentazione e al confezionamento.
+- **1.1.3 Come viene prodotta la birra** (Base): Descrivi ogni fase della produzione, dall’ammostamento alla fermentazione e al confezionamento.
 
 ### 1.2 Ingredienti della birra
 
-Malto, luppolo, lievito, acqua e additivi
+Malto, luppolo, lievito, acqua e succedanei
 
-- **1.2.1 Il malto** (Base): Spiega che cosa dona il malto a una birra: zuccheri, colore e sapore.
-- **1.2.2 Il luppolo** (Base): Spiega che cosa dona il luppolo a una birra e in quali forme i birrai lo acquistano.
-- **1.2.3 Il lievito** (Base): Spiega che cosa fa il lievito in una birra e in che cosa differiscono i lieviti ale e lager.
+- **1.2.1 Malto** (Base): Spiega che cosa dona il malto a una birra: zuccheri, colore e sapore.
+- **1.2.2 Luppolo** (Base): Spiega che cosa dona il luppolo a una birra e in quali forme i birrai lo acquistano.
+- **1.2.3 Lievito** (Base): Spiega che cosa fa il lievito in una birra e in che cosa differiscono i lieviti ale e lager.
 - **1.2.4 Lieviti da birra di frumento, selvatici e altamente flocculanti** (Intermedio): Distingui i lieviti da birra di frumento, selvatici e altamente flocculanti in base a ciò che fanno alla birra.
-- **1.2.5 L’acqua di produzione** (Intermedio): Spiega come i minerali dell’acqua di produzione influenzano lo stile di una birra.
-- **1.2.6 I succedanei** (Intermedio): Spiega perché i birrai aggiungono i succedanei e che cosa cambiano in una birra.
+- **1.2.5 Acqua per la birra** (Intermedio): Spiega come i minerali dell’acqua di produzione influenzano lo stile di una birra.
+- **1.2.6 Succedanei** (Intermedio): Spiega perché i birrai aggiungono i succedanei e che cosa cambiano in una birra.
 - **1.2.7 I quattro ingredienti insieme** (Base): Riassumi che cosa apportano alla birra malto, luppolo, lievito e acqua.
 
 ### 1.3 Scienza della birrificazione
 
 Luppolo, lievito, acqua e malto nel dettaglio
 
-- **1.3.1 La chimica del luppolo** (Avanzato): Spiega la chimica alla base dell’amaro e dell’aroma del luppolo.
-- **1.3.2 La biologia del lievito** (Avanzato): Spiega come il metabolismo del lievito produce alcol, esteri e altri aromi.
-- **1.3.3 La chimica dell’acqua nella pratica** (Avanzato): Spiega come i birrai correggono l’acqua in base allo stile.
+- **1.3.1 Chimica del luppolo** (Avanzato): Spiega la chimica alla base dell’amaro e dell’aroma del luppolo.
+- **1.3.2 Biologia del lievito** (Avanzato): Spiega come il metabolismo del lievito produce alcol, esteri e altri aromi.
+- **1.3.3 La chimica dell’acqua in pratica** (Avanzato): Spiega come i birrai correggono l’acqua in base allo stile.
 - **1.3.4 Maltazione e ammostamento** (Intermedio): Spiega che cosa succede all’amido e agli enzimi durante la maltazione e l’ammostamento.
 
 ## 2. Degustazione e stili
@@ -51,24 +51,24 @@ Valutazione sensoriale e metodologia di degustazione
 
 ### 2.2 Stili di ale
 
-Tradizione inglese, craft americano e ale tedesche
+Tradizione inglese, birra artigianale americana e ale tedesche
 
-- **2.2.1 La tradizione delle ale inglesi** (Base): Descrivi la tradizione delle ale inglesi e i suoi stili principali.
+- **2.2.1 La tradizione inglese delle ale** (Base): Descrivi la tradizione delle ale inglesi e i suoi stili principali.
 - **2.2.2 Le ale artigianali americane** (Base): Descrivi come i birrai artigianali americani hanno reinventato la pale ale e l’IPA.
 - **2.2.3 Le ale tedesche** (Intermedio): Descrivi gli stili di ale tedesche e come vengono prodotti.
 - **2.2.4 Lievito e stile di ale** (Intermedio): Spiega come il ceppo di lievito definisce uno stile di ale.
 - **2.2.5 Degustare le ale** (Base): Confronta nel bicchiere ale di tradizioni diverse.
-- **2.2.6 Gli stili di ale in sintesi** (Base): Indica i principali stili di ale e ciò che distingue ciascuno.
+- **2.2.6 Stili di ale in breve** (Base): Indica i principali stili di ale e ciò che distingue ciascuno.
 
 ### 2.3 Ale belghe e continentali
 
-Trappiste, fattoriane, lambic e acide fiamminghe
+Trappiste, farmhouse, lambic e acide fiamminghe
 
 - **2.3.1 Ale trappiste e d’abbazia** (Intermedio): Descrivi le ale trappiste e d’abbazia e gli stili che producono.
 - **2.3.2 Birre di fattoria e witbier** (Intermedio): Descrivi saison, bière de garde e witbier.
 - **2.3.3 Lambic** (Intermedio): Spiega la fermentazione spontanea e la famiglia dei lambic.
-- **2.3.4 Flemish sour ale** (Intermedio): Descrivi le Flemish red e brown ale e come vengono acidificate.
-- **2.3.5 Gli stili belgi e acidi in sintesi** (Intermedio): Scopri quali sono gli stili belgi e acidi e che cosa distingue ciascuno.
+- **2.3.4 Birre acide fiamminghe** (Intermedio): Descrivi le Flemish red e brown ale e come vengono acidificate.
+- **2.3.5 Stili belgi e acidi in breve** (Intermedio): Scopri quali sono gli stili belgi e acidi e che cosa distingue ciascuno.
 
 ### 2.4 Stili di lager
 
@@ -78,20 +78,20 @@ Pilsner, Helles, Bock, Dunkel e Märzen
 - **2.4.2 Come funziona la lagerizzazione** (Intermedio): Spiega come la lagerizzazione rende pulita una lager.
 - **2.4.3 Pilsner e Helles** (Base): Descrivi la Pilsner tedesca e la Helles.
 - **2.4.4 Lager scure e stagionali** (Intermedio): Descrivi la Dunkel, le lager stagionali di Monaco, la Vienna lager e la Schwarzbier.
-- **2.4.5 American light lager** (Base): Descrivi la American light lager e come i succedanei ne definiscono il carattere.
-- **2.4.6 Gli stili lager in sintesi** (Base): Scopri quali sono i principali stili lager e che cosa distingue ciascuno.
+- **2.4.5 American Light Lager** (Base): Descrivi la American light lager e come i succedanei ne definiscono il carattere.
+- **2.4.6 Stili di lager in breve** (Base): Scopri quali sono i principali stili lager e che cosa distingue ciascuno.
 - **2.4.7 Degustare le lager** (Base): Confronta le lager nel bicchiere.
 
-### 2.5 Birre di frumento, acide e craft
+### 2.5 Birre di frumento, acide e artigianali
 
 Hefeweizen, ale acide, stili forti e innovazione moderna
 
-- **2.5.1 Le birre di frumento tedesche** (Intermedio): Descrivi la Hefeweizen e le altre birre di frumento tedesche.
+- **2.5.1 Birre di frumento tedesche** (Intermedio): Descrivi la Hefeweizen e le altre birre di frumento tedesche.
 - **2.5.2 Berliner Weisse e Gose** (Intermedio): Descrivi la Berliner Weisse e la Gose e come vengono acidificate.
-- **2.5.3 Birre forti e birre affumicate** (Intermedio): Descrivi le birre forti e le birre affumicate.
-- **2.5.4 Gli stili craft moderni** (Intermedio): Descrivi gli stili craft moderni e da dove provengono.
+- **2.5.3 Ale forti e birre affumicate** (Intermedio): Descrivi le birre forti e le birre affumicate.
+- **2.5.4 Stili moderni di birra artigianale** (Intermedio): Descrivi gli stili moderni di birra artigianale e da dove provengono.
 - **2.5.5 Degustare birre di frumento e birre acide** (Intermedio): Confronta le birre di frumento e le birre acide nel bicchiere.
-- **2.5.6 Gli stili di frumento e acidi in sintesi** (Intermedio): Riconosci gli stili di frumento e quelli acidi e che cosa distingue ciascuno.
+- **2.5.6 Birre di frumento e acide in breve** (Intermedio): Riconosci gli stili di frumento e quelli acidi e che cosa distingue ciascuno.
 - **2.5.7 Giudicare una birra in base alle linee guida** (Avanzato): Valuta una birra secondo le linee guida del suo stile.
 - **2.5.8 Degustare secondo lo stile** (Intermedio): Valuta una birra rispetto al suo stile durante una degustazione.
 
@@ -106,7 +106,7 @@ Mele e pere fermentate, e la pianta della ginger beer
 - **2.6.5 Tradizioni del sidro** (Intermedio): Indica i sidri e i perry protetti di Gran Bretagna, Francia, Spagna e Quebec.
 - **2.6.6 Ginger beer** (Intermedio): Spiega come la ginger beer fermentata differisce dal ginger ale, e cos’è la ginger beer plant.
 - **2.6.7 Degustare sidro e perry** (Intermedio): Degusta sidro e perry, valutando dolcezza, acidità, tannino e difetti.
-- **2.6.8 Le denominazioni francesi del sidro e del perry** (Avanzato): Esponi le regole principali di Pays d’Auge, Cornouaille, Pommeau de Normandie e Domfront.
+- **2.6.8 Denominazioni francesi del sidro e del perry** (Avanzato): Esponi le regole principali di Pays d’Auge, Cornouaille, Pommeau de Normandie e Domfront.
 - **2.6.9 Sidra, sagardoa, sidro di ghiaccio e Herefordshire** (Avanzato): Confronta le regole per il sidro asturiano e basco, il sidro di ghiaccio del Quebec e il sidro e perry dell’Herefordshire.
 
 ## 3. La birra nel mondo
@@ -135,7 +135,7 @@ Cosa deve riportare un’etichetta e come decifrarla
 - **3.2.5 I nomi degli stili in etichetta** (Intermedio): Interpreta i nomi degli stili sull’etichetta di una birra.
 - **3.2.6 ABV e indicazioni in etichetta** (Intermedio): Interpreta la gradazione alcolica e le indicazioni sull’etichetta di una birra.
 - **3.2.7 La provenienza in etichetta** (Intermedio): Interpreta la provenienza e la regione indicate sull’etichetta di una birra.
-- **3.2.8 La posizione del birrificio come contesto** (Intermedio): Usa la posizione di un birrificio come contesto per capire la sua birra.
+- **3.2.8 L’ubicazione del birrificio come contesto** (Intermedio): Usa la posizione di un birrificio come contesto per capire la sua birra.
 
 ## 4. Servizio e difetti
 
@@ -145,22 +145,22 @@ Temperatura, bicchieri, abbinamenti con il cibo e sistemi di spillatura
 
 - **4.1.1 Temperatura di servizio** (Base): Servi ogni stile di birra alla temperatura giusta.
 - **4.1.2 Bicchieri** (Base): Scegli il bicchiere giusto per uno stile di birra.
-- **4.1.3 La mescita e l’abbinamento con il cibo** (Base): Spilla bene una birra e abbinala al cibo.
+- **4.1.3 La mescita e gli abbinamenti con il cibo** (Base): Spilla bene una birra e abbinala al cibo.
 - **4.1.4 Conservazione** (Intermedio): Conserva la birra per mantenerla fresca e spiega filtrazione e pastorizzazione.
 - **4.1.5 Stabilità del confezionamento** (Avanzato): Spiega come pastorizzazione, filtrazione e riempimento sterile mantengono stabile una birra.
 - **4.1.6 Fusto e cask** (Intermedio): Spiega come funzionano i sistemi con fusto, cask e birra alla spina e come si conserva la cask beer.
-- **4.1.7 Ingegneria dell’impianto di spillatura** (Intermedio): Spiega come si bilancia un impianto di spillatura per gas, pressione e temperatura.
+- **4.1.7 Ingegneria degli impianti alla spina** (Intermedio): Spiega come si bilancia un impianto di spillatura per gas, pressione e temperatura.
 - **4.1.8 Servizio responsabile** (Base): Servi la birra in modo responsabile e rifiuta il servizio quando necessario.
 
 ### 4.2 Difetti e alterazioni della birra
 
 Identificazione e prevenzione dei difetti comuni
 
-- **4.2.1 Che cos’è un off-flavour** (Intermedio): Spiega che cos’è un off-flavour e come funzionano le soglie di percezione.
+- **4.2.1 Cos’è un difetto** (Intermedio): Spiega che cos’è un off-flavour e come funzionano le soglie di percezione.
 - **4.2.2 Diacetile e acetaldeide** (Intermedio): Riconosci diacetile e acetaldeide e indicane le cause.
 - **4.2.3 Alcoli superiori** (Intermedio): Riconosci gli alcoli superiori e individua le loro cause.
 - **4.2.4 Esteri** (Intermedio): Riconosci i difetti legati agli esteri e quando gli esteri sono desiderati.
-- **4.2.5 DMS e fenoli** (Intermedio): Riconosci i difetti da DMS e da fenoli e individua le loro cause.
+- **4.2.5 DMS e fenolici** (Intermedio): Riconosci i difetti da DMS e da fenoli e individua le loro cause.
 - **4.2.6 Ossidazione e contaminazione** (Intermedio): Riconosci l’ossidazione e la contaminazione e come prevenirle.
 - **4.2.7 Colpo di luce e tabella di riferimento** (Intermedio): Riconosci il colpo di luce e usa la tabella di riferimento dei difetti aromatici.
 - **4.2.8 Allenamento alle soglie** (Avanzato): Spiega come i panel si allenano con birre addizionate e misurano le soglie.

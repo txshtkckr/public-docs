@@ -77,7 +77,7 @@ Botánicos, carácter de enebro y estilos de ginebra
 Escocés, irlandés, americano, japonés y canadiense
 
 - **3.1.1 El mundo del whisky** (Intermedio): Nombra los principales países productores de whisky y sus estilos.
-- **3.1.2 Del grano a la fermentación** (Intermedio): Describe la producción del whisky, desde el grano hasta la fermentación.
+- **3.1.2 Del cereal a la fermentación** (Intermedio): Describe la producción del whisky, desde el cereal hasta la fermentación.
 - **3.1.3 Destilación** (Intermedio): Explica cómo se destila el whisky.
 - **3.1.4 Maduración y acabado** (Intermedio): Explica cómo se madura y se termina (acabado) el whisky.
 - **3.1.5 La legislación del whisky escocés e irlandés** (Intermedio): Indica qué exige la ley al whisky escocés (Scotch) y al whiskey irlandés.
@@ -131,13 +131,13 @@ Destilados de agave de México
 - **4.1.3 Agave azul Weber** (Básico): Explica por qué el tequila se elabora con agave azul Weber.
 - **4.1.4 Del agave al zumo** (Básico): Describe cómo el agave se convierte en zumo para elaborar tequila.
 - **4.1.5 Fermentación y destilación** (Intermedio): Describe cómo se fermenta y se destila el tequila.
-- **4.1.6 Añejamiento y regulación** (Intermedio): Explica las categorías de añejamiento del tequila y cómo se regula.
+- **4.1.6 Envejecimiento y regulación** (Intermedio): Explica las categorías de envejecimiento del tequila y cómo se regula.
 - **4.1.7 Altos y Bajos** (Intermedio): Compara el tequila de los Altos con el de los Bajos.
 - **4.1.8 Cata de tequila según su edad** (Básico): Compara tequilas de diferentes edades.
 - **4.1.9 Variedades de agave** (Avanzado): Nombra las variedades de agave que se utilizan para el mezcal.
 - **4.1.10 Las categorías del mezcal** (Intermedio): Distingue las categorías de producción del mezcal.
 - **4.1.11 La DO Mezcal** (Avanzado): Describe la Denominación de Origen Mezcal.
-- **4.1.12 Etiquetas y añejamiento del mezcal** (Avanzado): Interpreta el etiquetado del mezcal y los términos de añejamiento.
+- **4.1.12 Etiquetas y envejecimiento del mezcal** (Avanzado): Interpreta el etiquetado del mezcal y los términos de envejecimiento.
 - **4.1.13 Cata de tequila y mezcal** (Intermedio): Compara un tequila con un mezcal.
 
 ### 4.2 Licores y vinos aromatizados

@@ -27,7 +27,7 @@ Der Herstellungsprozess von Reis bis zur Flasche
 - **1.2.4 Der Hefestarter** (Mittelstufe): Vergleiche die Hefestarter Kimoto, Yamahai und Sokujō.
 - **1.2.5 Hauptgärung** (Mittelstufe): Beschreibe die dreistufige Hauptgärung und die multiple parallele Gärung.
 - **1.2.6 Pressen** (Mittelstufe): Vergleiche die Methoden, mit denen Sake gepresst wird, und was jede davon mit dem Sake macht.
-- **1.2.7 Von der Presse zur Flasche** (Grundstufe): Beschreibe die Schritte von der Presse bis zur Flasche: Filtern, Pasteurisieren, Verdünnen und Reifen.
+- **1.2.7 Von der Presse in die Flasche** (Grundstufe): Beschreibe die Schritte von der Presse bis zur Flasche: Filtern, Pasteurisieren, Verdünnen und Reifen.
 - **1.2.8 Was der Brauer steuert** (Grundstufe): Erkläre die wichtigsten Entscheidungen eines Brauers und wie sie sich im Glas zeigen.
 
 ### 1.3 Sake-Wissenschaft
@@ -35,7 +35,7 @@ Der Herstellungsprozess von Reis bis zur Flasche
 Kōji, Reis, Gärung und die Kennzahlen
 
 - **1.3.1 Kōji und seine Enzyme** (Oberstufe): Erkläre, wie Brauer die Enzyme des Kōji steuern, um Zucker und Geschmack auszubalancieren.
-- **1.3.2 Reiswissenschaft** (Oberstufe): Erkläre, warum sich Sake-Reis in der Brauerei anders verhält als Tafelreis.
+- **1.3.2 Reiswissenschaft** (Oberstufe): Erkläre, warum sich Sake-Reis in der Brauerei anders verhält als Speisereis.
 - **1.3.3 Gärsteuerung** (Oberstufe): Erkläre, wie Brauer die Gärung über die Temperatur steuern und stoppen.
 - **1.3.4 Pressen und Geschmack** (Oberstufe): Erkläre, wie Druck, Zeitpunkt und Temperatur beim Pressen den Geschmack eines Sake verändern.
 - **1.3.5 Die Zahlen auf dem Etikett** (Oberstufe): Lerne, den Nihonshu-do-Wert (Sake-Meterwert), die Säure und die Aminosäurewerte auf einem Etikett zu deuten.
@@ -84,9 +84,9 @@ Japanische Liköre und moderne Stile
 
 ### 3.1 Sake-Geschichte & Menschen
 
-Antike Ursprünge, Kuramoto und Tōji sowie die Hefestämme hinter modernem Sake
+Frühe Ursprünge, Kuramoto und Tōji sowie die Hefestämme hinter modernem Sake
 
-- **3.1.1 Ursprünge in der Antike** (Mittelstufe): Verfolge den Sake bis zu seinen Ursprüngen in der Antike zurück.
+- **3.1.1 Frühe Ursprünge** (Mittelstufe): Verfolge den Sake bis zu seinen frühen Ursprüngen zurück.
 - **3.1.2 Kudarizake und Nada** (Mittelstufe): Erkläre, was Kudarizake ist und wie Nada zur führenden Sake-Brauregion aufstieg.
 - **3.1.3 Die Moderne** (Mittelstufe): Beschreibe, wie sich die Sake-Brauerei in der Neuzeit verändert hat.
 - **3.1.4 Kuramoto und Tōji** (Mittelstufe): Beschreibe die Rollen des Kuramoto und des Tōji.

@@ -8,7 +8,7 @@ Cada tema tem um nível. Básico cobre o essencial para falar sobre o assunto co
 
 ### 1.1 Introdução ao saquê
 
-O que é saquê e por que é único?
+O que é o saquê e o que o torna único?
 
 - **1.1.1 Boas-vindas** (Básico): Oriente-se no curso de saquê e em seus três níveis.
 - **1.1.2 Oshaku: servir os outros** (Básico): Sirva saquê aos outros e aceite uma dose como manda o costume japonês.
@@ -45,7 +45,7 @@ Kōji, arroz, fermentação e os números
 
 ### 2.1 Classificações e estilos de saquê
 
-Entendendo o sistema de classificação
+Como funciona o sistema de classificação
 
 - **2.1.1 As categorias** (Básico): Cite as categorias de saquê e a taxa de polimento exigida por cada uma.
 - **2.1.2 Álcool adicionado** (Básico): Explique por que alguns saquês recebem adição de álcool e o que isso muda.
@@ -57,7 +57,7 @@ Entendendo o sistema de classificação
 
 ### 2.2 Degustação e avaliação
 
-Tipos de sabor, vocabulário sensorial e metodologia de degustação
+Perfis de sabor, vocabulário sensorial e metodologia de degustação
 
 - **2.2.1 Perfis de sabor do saquê** (Intermediário): Descreva os principais perfis de sabor do saquê.
 - **2.2.2 Ginjō e junmai: primeiros passos** (Básico): Compare um ginjō e um junmai lado a lado.
@@ -65,10 +65,10 @@ Tipos de sabor, vocabulário sensorial e metodologia de degustação
 - **2.2.4 Aroma** (Básico): Descreva os aromas de um saquê e de onde eles vêm.
 - **2.2.5 Sabor** (Básico): Descreva a doçura, a acidez, o umami e o corpo de um saquê.
 - **2.2.6 Final de boca** (Básico): Descreva o final de boca de um saquê.
-- **2.2.7 Avaliando um saquê** (Básico): Avalie a qualidade de um saquê e justifique sua avaliação.
+- **2.2.7 Avaliação de um saquê** (Básico): Avalie a qualidade de um saquê e justifique sua avaliação.
 - **2.2.8 Kikizake** (Avançado): Descreva o método de degustação kikizake e como as competições julgam o saquê.
-- **2.2.9 Degustando saquês kimoto e modernos** (Intermediário): Compare um saquê kimoto ou yamahai com um moderno.
-- **2.2.10 Degustando nama e Koshu** (Básico): Compare um nama com um Koshu.
+- **2.2.9 Degustação de saquês kimoto e modernos** (Intermediário): Compare um saquê kimoto ou yamahai com um moderno.
+- **2.2.10 Degustação de nama e Koshu** (Básico): Compare um nama com um Koshu.
 - **2.2.11 Defeitos** (Avançado): Reconheça o hine-ka, o nama-hine-ka e os outros defeitos do saquê.
 
 ### 2.3 Além do saquê
@@ -111,13 +111,13 @@ Como servir, armazenar e harmonizar saquê
 - **4.1.1 Temperatura de serviço** (Básico): Sirva o saquê gelado, em temperatura ambiente ou aquecido, e aqueça-o com cuidado.
 - **4.1.2 As nove temperaturas de serviço** (Avançado): Cite as nove temperaturas de serviço tradicionais.
 - **4.1.3 Temperatura por categoria** (Básico): Escolha uma temperatura de serviço para cada categoria.
-- **4.1.4 Taças e armazenamento** (Básico): Escolha um recipiente para o saquê e armazene o saquê para mantê-lo fresco.
+- **4.1.4 Copos e armazenagem** (Básico): Escolha um recipiente para o saquê e armazene o saquê para mantê-lo fresco.
 - **4.1.5 Harmonização com comida** (Básico): Harmonize saquê com comida.
 - **4.1.6 Serviço responsável** (Básico): Sirva saquê de forma responsável.
 - **4.1.7 O experimento de temperatura** (Básico): Compare um mesmo saquê servido em três temperaturas.
 
 ### 4.2 Revisão final
 
-Quiz de revisão sobre todos os tópicos de saquê
+Questionário de revisão sobre todos os tópicos de saquê
 
 - **4.2.1 Revisão final** (Básico): Combine o que cada lição ensinou para responder a perguntas de todo o curso.

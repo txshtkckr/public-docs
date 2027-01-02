@@ -16,7 +16,7 @@ De matérias-primas até a garrafa: o processo de produção
 - **1.1.4 Fermentação** (Intermediário): Explique a fermentação e os subprodutos que dão sabor a um destilado.
 - **1.1.5 Pot stills e colunas de destilação** (Básico): Compare os alambiques (pot still) e as colunas de destilação e os destilados que cada um produz.
 - **1.1.6 Envelhecimento em madeira** (Básico): Explique o que um barril confere a um destilado e o que a idade indicada no rótulo significa.
-- **1.1.7 Maturação e acabamento** (Intermediário): Explique como a maturação e o acabamento em madeira transformam um destilado.
+- **1.1.7 Maturação e finalização** (Intermediário): Explique como a maturação e a finalização em madeira transformam um destilado.
 - **1.1.8 O que molda o sabor de um destilado** (Básico): Explique o que molda o sabor de um destilado, da matéria-prima ao alambique.
 
 ### 1.2 O que é cada destilado
@@ -37,9 +37,9 @@ Alambiques, congêneres, carvalho e tempo
 - **1.3.3 Química da maturação** (Avançado): Explique a química da maturação em carvalho.
 - **1.3.4 O sistema compte** (Avançado): Explique como o sistema compte conta a idade de um brandy.
 
-### 1.4 Degustação e avaliação de bebidas destiladas
+### 1.4 Degustação e avaliação de destilados
 
-Abordagens estruturadas para degustação profissional de bebidas destiladas
+Abordagens estruturadas para a degustação profissional de destilados
 
 - **1.4.1 Primeiros passos** (Básico): Compare dois destilados com um método estruturado.
 - **1.4.2 Aparência** (Básico): Descreva a limpidez e a cor de um destilado.
@@ -53,7 +53,7 @@ Abordagens estruturadas para degustação profissional de bebidas destiladas
 
 ### 2.1 Vodca
 
-A maior categoria de bebidas destiladas do mundo
+A maior categoria de destilados do mundo
 
 - **2.1.1 O que é a vodca** (Básico): Explique o que é a vodca e como ela é produzida.
 - **2.1.2 Matérias-primas e caráter** (Básico): Explique como a matéria-prima da vodca se revela na taça.
@@ -79,7 +79,7 @@ Scotch, irlandês, americano, japonês e canadense
 - **3.1.1 O mundo do whisky** (Intermediário): Cite os principais países produtores de whisky e seus estilos.
 - **3.1.2 Do cereal à fermentação** (Intermediário): Descreva a produção do whisky, do grão à fermentação.
 - **3.1.3 Destilação** (Intermediário): Explique como o whisky é destilado.
-- **3.1.4 Maturação e acabamento** (Intermediário): Explique como o whisky é maturado e recebe o acabamento (finishing).
+- **3.1.4 Maturação e finalização** (Intermediário): Explique como o whisky é maturado e finalizado.
 - **3.1.5 A legislação do Scotch e do whiskey irlandês** (Intermediário): Indique o que a legislação exige do Scotch e do whiskey irlandês.
 - **3.1.6 A legislação do whiskey dos EUA** (Intermediário): Indique o que a legislação dos EUA exige do bourbon e dos demais whiskeys americanos.
 - **3.1.7 A legislação do whisky canadense e do japonês** (Avançado): Indique o que a legislação exige do whisky canadense e do japonês.
@@ -87,7 +87,7 @@ Scotch, irlandês, americano, japonês e canadense
 
 ### 3.2 Mapa de sabores do whisky
 
-Caráter regional, terminologia de sabor e influência do carvalho
+Caráter regional, terminologia de sabor e influência do barril
 
 - **3.2.1 Speyside** (Intermediário): Descreva o caráter do whisky de Speyside.
 - **3.2.2 Islay** (Intermediário): Descreva o whisky de Islay e o papel da turfa nele.
@@ -102,7 +102,7 @@ Caráter regional, terminologia de sabor e influência do carvalho
 
 ### 3.3 Rum
 
-Branco, envelhecido, escuro, agrícola e cachaça
+Branco, envelhecido, escuro, agricole e cachaça
 
 - **3.3.1 Estilos de rum** (Básico): Descreva os principais estilos de rum.
 - **3.3.2 Regiões do rum** (Básico): Descreva as regiões produtoras de rum e seus estilos.
@@ -110,7 +110,7 @@ Branco, envelhecido, escuro, agrícola e cachaça
 - **3.3.4 Maturação e rótulos** (Intermediário): Interprete os termos de maturação e de rotulagem do rum.
 - **3.3.5 Degustação de rum** (Básico): Compare runs na taça.
 
-### 3.4 Brandy e bebidas de frutas
+### 3.4 Brandy e destilados de frutas
 
 Cognac, Armagnac, Grappa, Pisco e Calvados
 
@@ -124,7 +124,7 @@ Cognac, Armagnac, Grappa, Pisco e Calvados
 
 ### 4.1 Tequila e mezcal
 
-Bebidas de agave do México
+Destilados de agave do México
 
 - **4.1.1 A planta do agave** (Básico): Descreva a planta do agave, base da tequila e do mezcal.
 - **4.1.2 Origens da destilação do agave** (Intermediário): Reconstitua as origens da destilação do agave.
@@ -133,37 +133,37 @@ Bebidas de agave do México
 - **4.1.5 Fermentação e destilação** (Intermediário): Descreva como a tequila é fermentada e destilada.
 - **4.1.6 Envelhecimento e regulamentação** (Intermediário): Explique as categorias de envelhecimento da tequila e como ela é regulamentada.
 - **4.1.7 Highlands e Lowlands** (Intermediário): Compare a tequila das Highlands com a das Lowlands.
-- **4.1.8 Degustando tequila por idade** (Básico): Compare tequilas de diferentes idades.
+- **4.1.8 Degustação de tequila por idade** (Básico): Compare tequilas de diferentes idades.
 - **4.1.9 Variedades de agave** (Avançado): Cite as variedades de agave usadas no mezcal.
 - **4.1.10 Categorias de mezcal** (Intermediário): Diferencie as categorias de produção do mezcal.
 - **4.1.11 A DO do Mezcal** (Avançado): Descreva a Denominação de Origem do Mezcal.
 - **4.1.12 Rótulos e envelhecimento do mezcal** (Avançado): Interprete os termos de rotulagem e envelhecimento do mezcal.
-- **4.1.13 Degustando tequila e mezcal** (Intermediário): Compare uma tequila com um mezcal.
+- **4.1.13 Degustação de tequila e mezcal** (Intermediário): Compare uma tequila com um mezcal.
 
 ### 4.2 Licores e vinhos aromatizados
 
-Bebidas aromatizadas, licores, vermute e aperitivos fortificados
+Destilados aromatizados, licores, vermute e aperitivos fortificados
 
 - **4.2.1 Licores e destilados aromatizados** (Intermediário): Explique o que caracteriza um licor e como os destilados aromatizados se diferenciam.
 - **4.2.2 Aromatização e coloração** (Intermediário): Explique como os licores são aromatizados e coloridos.
 - **4.2.3 Vinhos aromatizados e vermute** (Intermediário): Descreva o vermute e os outros vinhos aromatizados.
 - **4.2.4 Legislação de licores e vinhos aromatizados** (Avançado): Indique as definições legais de licores e vinhos aromatizados.
 
-## 5. Servindo destilados
+## 5. Serviço de destilados
 
-### 5.1 Serviço e avaliação
+### 5.1 Serviço e revisão
 
-Copos, serviço responsável e preparação para exames
+Copos, serviço responsável e preparação para provas
 
 - **5.1.1 Métodos de serviço** (Básico): Sirva um destilado puro, com gelo, com água ou em drinques.
-- **5.1.2 Taças e armazenamento** (Básico): Escolha uma taça para o destilado e armazene bem os destilados.
+- **5.1.2 Copos e armazenagem** (Básico): Escolha uma taça para o destilado e armazene bem os destilados.
 - **5.1.3 Harmonização com comida** (Intermediário): Harmonize destilados com comida.
-- **5.1.4 Licenciamento e limites para quem dirige após beber** (Básico): Conheça as regras de licenciamento e os limites de álcool para motoristas que todo atendente deve saber.
+- **5.1.4 Licenças e limites de álcool ao volante** (Básico): Conheça as regras de licenciamento e os limites de álcool para motoristas que todo atendente deve saber.
 - **5.1.5 Serviço responsável** (Básico): Sirva destilados com responsabilidade.
-- **5.1.6 Recusa de serviço** (Básico): Recuse o serviço de forma educada e dentro da lei.
+- **5.1.6 Recusa de atendimento** (Básico): Recuse o serviço de forma educada e dentro da lei.
 
 ### 5.2 Revisão final
 
-Quiz de revisão sobre todos os tópicos de bebidas destiladas
+Questionário de revisão sobre todos os tópicos de destilados
 
 - **5.2.1 Revisão final** (Básico): Combine o que cada lição ensinou para responder a perguntas de todo o curso.

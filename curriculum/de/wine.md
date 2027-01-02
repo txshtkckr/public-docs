@@ -24,7 +24,7 @@ Die Rebe, der Weinberg und warum der Ort zählt
 
 ### 2.1 Richtig verkosten
 
-Systematisches Bewertungsframework und geführte Rotweinverkostung
+Das Verkostungssystem und eine geführte Rotweinverkostung
 
 - **2.1.1 Erste Schritte** (Grundstufe): Verkoste zwei Weine nebeneinander und beschreibe, worin sie sich unterscheiden.
 - **2.1.2 Aussehen** (Grundstufe): Beschreibe die Klarheit, Intensität und Farbe eines Weins.
@@ -49,7 +49,7 @@ Von der Lese bis ins Fass
 - **3.2.3 Malolaktische Gärung und Reifung** (Mittelstufe): Erkläre, was malolaktische Gärung und Reifung mit einem Rotwein machen.
 - **3.2.4 Holz** (Grundstufe): Erkläre, was Holz einem Wein verleiht und wann Winzer es vermeiden.
 
-### 3.3 International wichtige Rebsorten für Rotwein
+### 3.3 International wichtige rote Rebsorten
 
 Cabernet Sauvignon, Merlot, Syrah/Shiraz & Pinot Noir
 
@@ -69,10 +69,10 @@ Weiße Stile, Ausbau sur lie und Verkostung
 - **3.4.2 Einen Weißwein formen** (Mittelstufe): Erkläre, wie Gärung, malolaktische Gärung und Hefekontakt den Stil eines Weißweins prägen.
 - **3.4.3 Schönung und Stabilisierung** (Oberstufe): Erkläre, wie ein Weißwein vor der Abfüllung geschönt, stabilisiert und filtriert wird.
 - **3.4.4 Mostkorrekturen und Stabilisierung** (Oberstufe): Erkläre, warum und wie Winzer Most anreichern, säuern oder entsäuern, wie die EU dies nach Weinbauzonen begrenzt und wie Tiefen-, Membran- und Querstromfiltration, Schwefeldioxid und Hitze einen Wein mikrobiologisch stabil halten, und was jedes Verfahren den Stil kostet.
-- **3.4.5 Roséweinherstellung** (Grundstufe): Beschreibe die verschiedenen Arten, Rosé herzustellen.
+- **3.4.5 Roséweinbereitung** (Grundstufe): Beschreibe die verschiedenen Arten, Rosé herzustellen.
 - **3.4.6 Orange-/Amber-Wein** (Oberstufe): Erkläre, wie Orange Wine hergestellt wird und wie er schmeckt.
 
-### 3.5 International wichtige Weißweinsorten
+### 3.5 International wichtige weiße Rebsorten
 
 Chardonnay, Sauvignon Blanc, Pinot Grigio & Riesling
 
@@ -95,9 +95,9 @@ Traditionelle Methode und Tankgärung, Champagner und Prosecco
 - **3.6.6 Weitere Wege zur Schaumweinherstellung** (Oberstufe): Beschreibe die Schritte der ancestralen Methode, der Transfermethode, des Tankgärverfahrens und der Asti-Methode sowie der Karbonisierung, und erkläre, warum jede davon zu ihren Rebsorten und ihrer Preisklasse passt.
 - **3.6.7 Schaumweine Europas jenseits der Champagne** (Oberstufe): Erkläre, wie Rebsorten, Mindestdauer der Hefelagerung, Herstellungsmethode und Größenordnung Stil und Preis von Crémant, Schaumwein aus Saumur und Vouvray, den Cava-Stufen Guarda und Guarda Superior, deutschem und österreichischem Sekt und englischem Schaumwein prägen.
 - **3.6.8 Schaumwein der Neuen Welt nach der traditionellen Methode** (Oberstufe): Erkläre, wie Breitengrad, Höhenlage und Nebel es Tasmanien, dem Yarra Valley, den Adelaide Hills, Marlborough, dem Anderson Valley, Carneros und den Cap-Classique-Erzeugern ermöglichen, säurereichen Grundwein für Schaumwein nach der traditionellen Methode zu erzeugen, und wie Hefelagerzeit und Handlese seinen Preis prägen.
-- **3.6.9 Non-Vintage- und Jahrgangsschaumwein verkosten** (Oberstufe): Verkoste einen Non-Vintage-Wein nach der traditionellen Methode und vergleiche ihn mit einem Jahrgangswein oder einem Wein aus der Neuen Welt.
+- **3.6.9 Schaumwein mit und ohne Jahrgang verkosten** (Oberstufe): Verkoste einen Wein ohne Jahrgang nach der traditionellen Methode und vergleiche ihn mit einem Jahrgangswein oder einem Wein aus der Neuen Welt.
 
-### 3.7 Süßweine und aufgespritete Weine
+### 3.7 Süß- und Likörweine
 
 Süßweine, Portwein, Sherry und Madeira
 
@@ -108,7 +108,7 @@ Süßweine, Portwein, Sherry und Madeira
 - **3.7.5 Solera und Flor** (Oberstufe): Erkläre, wie Solera und Flor den Sherry prägen.
 - **3.7.6 Fino, Oloroso und Cream verkosten** (Oberstufe): Verkoste einen biologisch gereiften, einen oxidativ gereiften und einen gesüßten Sherry und vergleiche sie.
 - **3.7.7 Madeira und Vin Doux Naturel** (Oberstufe): Erkläre, wie Madeira und Vin Doux Naturel hergestellt werden.
-- **3.7.8 Madeira: Estufagem und Canteiro** (Oberstufe): Vergleiche die Reifeverfahren estufagem und canteiro bei Madeira.
+- **3.7.8 Madeira: Estufagem vs. Canteiro** (Oberstufe): Vergleiche die Reifeverfahren estufagem und canteiro bei Madeira.
 - **3.7.9 Port im Detail** (Oberstufe): Erkläre, wie die drei Subregionen des Douro, seine Schieferterrassen, der Benefício, die schnelle Extraktion und Aufspritung sowie die oxidative oder reduktive Reifung Stil, Kategorien und Preis von Port prägen, einschließlich Reserve Tawny, deklariertem Vintage, Single Quinta Vintage und Crusted.
 - **3.7.10 LBV und gereiften Tawny verkosten** (Oberstufe): Verkoste einen Late Bottled Vintage Port und vergleiche ihn mit einem gereiften Tawny.
 - **3.7.11 Aufgespritete Muscats** (Oberstufe): Vergleiche Rutherglen Muscat und Muscat de Beaumes-de-Venise und erkläre, wie Klima, Rebsorte, Aufspritung, oxidative oder geschützte Reifung und die Altersklassen von Rutherglen ihre Farbe, ihren Geschmack, ihre Süße und ihren Preis prägen.
@@ -153,7 +153,7 @@ Regionen und Rebsorten von Bordeaux bis zur Rhône
 - **4.3.4 Gamay und Grenache** (Mittelstufe): Erkenne Gamay und Grenache und wisse, wo sie angebaut werden.
 - **4.3.5 Cabernet Franc** (Oberstufe): Erkenne Cabernet Franc und wisse, wo er angebaut wird.
 - **4.3.6 Chenin Blanc, Viognier, Gewürztraminer und Semillon** (Mittelstufe): Erkenne Chenin Blanc, Viognier, Gewürztraminer und Semillon und wisse, wo sie angebaut werden.
-- **4.3.7 Marsanne / Roussanne und Melon de Bourgogne** (Oberstufe): Erkenne das weiße Paar der Nördlichen Rhône und Melon de Bourgogne, die Traube von Muscadet.
+- **4.3.7 Marsanne / Roussanne und Melon de Bourgogne** (Oberstufe): Erkenne das weiße Paar der Nördlichen Rhône und Melon de Bourgogne, die Rebsorte des Muscadet.
 - **4.3.8 Petit Verdot, Cinsault und Trousseau / Poulsard** (Oberstufe): Erkenne drei weitere französische Rotweine: Petit Verdot aus Bordeaux, Cinsault aus dem Süden und Trousseau und Poulsard aus dem Jura.
 - **4.3.9 Burgund jenseits der Côte d’Or** (Oberstufe): Erkläre, wie Höhenlage, Lage, Boden, Erträge und Ruf die Weine der Hautes Côtes, der Côte Chalonnaise, des Mâconnais und des Beaujolais in Stil und Preis von denen der Côte d’Or unterscheiden.
 - **4.3.10 Jura und die Schweiz** (Oberstufe): Erkläre, wie kühles Bergklima, heimische Rebsorten, der Hefeschleier und steile, kostspielige Weinberge Stil, Preis und Knappheit der Weine aus dem Jura und der Schweiz prägen.
@@ -197,7 +197,7 @@ Regionen, deutsche Etikettierung und Furmint
 
 - **4.6.1 Deutschland und seine Etiketten** (Mittelstufe): Beschreibe Deutschlands Weinregionen und lies ein deutsches Weinetikett.
 - **4.6.2 Nahe, Rheinhessen, Pfalz, Baden und Franken** (Oberstufe): Erkläre, wie Klima, Böden, Rebsorten und Struktur von Nahe, Rheinhessen, Pfalz, Baden und Franken Stil, Qualität und Preis ihrer Weine prägen.
-- **4.6.3 Pinot Blanc, Müller-Thurgau und Silvaner** (Oberstufe): Erkenne Deutschlands andere weiße Trauben und wo jede am besten gedeiht.
+- **4.6.3 Pinot Blanc, Müller-Thurgau und Silvaner** (Oberstufe): Erkenne Deutschlands andere weiße Rebsorten und wo jede am besten gedeiht.
 - **4.6.4 Österreich** (Oberstufe): Beschreibe Österreichs wichtigste Regionen und Rebsorten.
 - **4.6.5 Weinviertel und Burgenland** (Oberstufe): Vergleiche den Grünen Veltliner des Weinviertels mit den Rot- und Süßweinen des Burgenlands und erkläre jeden Stil aus Klima, Boden und DAC-Regeln.
 - **4.6.6 Grüner Veltliner** (Oberstufe): Erkenne Grüner Veltliner, Österreichs charakteristische Weiße.
@@ -241,11 +241,11 @@ Burgund, Bordeaux, Champagne, Barolo, Rioja und die Mosel
 
 - **4.10.1 Burgund: die Côte d’Or** (Oberstufe): Lerne die Gemeinden und Lagenklassifikationen der Côte d’Or kennen.
 - **4.10.2 Bordeaux Gemeinde für Gemeinde** (Oberstufe): Lerne die Gemeinden und Klassifikationen von Bordeaux kennen.
-- **4.10.3 Champagne: Dörfer und Crus** (Oberstufe): Lerne die Dörfer der Champagne und ihre Cru-Klassifikation kennen.
+- **4.10.3 Champagne: Gemeinden und Crus** (Oberstufe): Lerne die Dörfer der Champagne und ihre Cru-Klassifikation kennen.
 - **4.10.4 Barolo und Barbaresco** (Oberstufe): Lerne die Dörfer und Lagennamen von Barolo und Barbaresco kennen.
-- **4.10.5 Rioja: Zonen, Dörfer und Reifegrad** (Oberstufe): Lerne die Zonen, Dorfweine und Reifekategorien der Rioja kennen.
+- **4.10.5 Rioja: Zonen, Dörfer und Ausbaustufen** (Oberstufe): Lerne die Zonen, Dorfweine und Reifekategorien der Rioja kennen.
 - **4.10.6 Mosel, Rheingau und VDP** (Oberstufe): Lerne die Benennung von Einzellagen und die VDP-Klassifikation kennen.
-- **4.10.7 Der Preis einer Flasche** (Oberstufe): Erkläre, wie Land, Ertrag, Eiche, Verpackung, Abgaben und Steuern, Handelsmargen, Ruf, Knappheit, Jahrgang und Kritikerbewertungen den Preis eines Weins ausmachen, warum zwei Weine aus derselben Region unterschiedlich viel kosten und warum Champagner mehr kostet als Schaumwein nach der Tankmethode.
+- **4.10.7 Der Preis einer Flasche** (Oberstufe): Erkläre, wie Land, Ertrag, Eiche, Verpackung, Abgaben und Steuern, Handelsmargen, Ruf, Knappheit, Jahrgang und Kritikerbewertungen den Preis eines Weins ausmachen, warum zwei Weine aus derselben Region unterschiedlich viel kosten und warum Champagner mehr kostet als Schaumwein aus dem Tankgärverfahren.
 
 ### 4.11 Amerika
 
@@ -282,7 +282,7 @@ Regionen, Etikettierung und Pinotage
 
 ## 5. Wein servieren und beurteilen
 
-### 5.1 Service und Gastfreundschaft
+### 5.1 Service und Gastronomie
 
 Gläserkunde, Dekantieren, Kellerführung, Weinfehler und Speisenkombination
 

@@ -28,7 +28,7 @@ Comprender la molécula en el corazón de todas las bebidas alcohólicas
 - **2.1.3 Grupos funcionales** (Básico): Reconoce los principales grupos funcionales en las moléculas de una bebida.
 - **2.1.4 Ésteres y más allá** (Avanzado): Reconoce los ésteres y los grupos funcionales que van más allá de los básicos.
 - **2.1.5 La molécula de etanol** (Básico): Describe la molécula de etanol.
-- **2.1.6 Polaridad y puentes de hidrógeno** (Avanzado): Explica la polaridad y la red de puentes de hidrógeno en el etanol y el agua.
+- **2.1.6 Polaridad y enlaces de hidrógeno** (Avanzado): Explica la polaridad y la red de enlaces de hidrógeno en el etanol y el agua.
 - **2.1.7 El etanol en el agua** (Avanzado): Explica cómo se comporta el etanol al mezclarse con agua.
 - **2.1.8 Fermentación** (Básico): Explica cómo las levaduras convierten el azúcar en etanol y dióxido de carbono.
 - **2.1.9 Reacciones secundarias** (Avanzado): Explica las reacciones secundarias que producen ésteres y otros subproductos.

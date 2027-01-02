@@ -8,7 +8,7 @@ Cada tema tem um nível. Básico cobre o essencial para falar sobre o assunto co
 
 ### 1.1 Como a cerveja é feita
 
-Do grão ao copo: o processo de fabricação
+Do grão ao copo: o processo de produção
 
 - **1.1.1 Boas-vindas** (Básico): Oriente-se no curso de cerveja e em seus três níveis.
 - **1.1.2 Ale e lager** (Básico): Distinga a ale da lager pela levedura e pela temperatura de fermentação.
@@ -47,28 +47,28 @@ Avaliação sensorial e metodologia de degustação
 - **2.1.4 Sabor e sensação na boca** (Básico): Descreva o sabor e a sensação na boca de uma cerveja.
 - **2.1.5 De onde vêm os sabores** (Intermediário): Rastreie os sabores de uma cerveja até o malte, a torra, o lúpulo e a levedura.
 - **2.1.6 Final de boca** (Básico): Descreva o final de boca de uma cerveja e quanto tempo ele dura.
-- **2.1.7 Avaliando uma cerveja** (Básico): Avalie a qualidade de uma cerveja e justifique sua opinião.
+- **2.1.7 Avaliação de uma cerveja** (Básico): Avalie a qualidade de uma cerveja e justifique sua opinião.
 
 ### 2.2 Estilos ale
 
-Tradição inglesa, craft americano e ales alemãs
+Tradição inglesa, cerveja artesanal americana e ales alemãs
 
 - **2.2.1 A tradição inglesa das ales** (Básico): Descreva a tradição inglesa das ales e seus principais estilos.
 - **2.2.2 Ales artesanais americanas** (Básico): Descreva como os cervejeiros artesanais americanos reinventaram a pale ale e a IPA.
 - **2.2.3 Ales alemãs** (Intermediário): Descreva os estilos de ale alemães e como são produzidos.
 - **2.2.4 Levedura e estilo de ale** (Intermediário): Explique como a cepa de levedura define um estilo de ale.
-- **2.2.5 Degustando ales** (Básico): Compare no copo ales de diferentes tradições.
+- **2.2.5 Degustação de ales** (Básico): Compare no copo ales de diferentes tradições.
 - **2.2.6 Estilos de ale em resumo** (Básico): Cite os principais estilos de ale e o que diferencia cada um.
 
 ### 2.3 Ales belgas e continentais
 
-Trapistas, farmhouse, lambic e sours flamengos
+Trapistas, farmhouse, lambic e sour ales flamengas
 
 - **2.3.1 Ales trapistas e de abadia** (Intermediário): Descreva as ales trapistas e de abadia e os estilos que elas produzem.
-- **2.3.2 Ales de fazenda e witbier** (Intermediário): Descreva a saison, a bière de garde e a witbier.
+- **2.3.2 Farmhouse ales e witbier** (Intermediário): Descreva a saison, a bière de garde e a witbier.
 - **2.3.3 Lambic** (Intermediário): Explique a fermentação espontânea e a família das lambics.
-- **2.3.4 Flemish sour ales** (Intermediário): Descreva as Flemish red e brown ales e como elas são azedadas.
-- **2.3.5 Estilos belgas e ácidos em resumo** (Intermediário): Conheça os estilos belgas e ácidos e o que diferencia cada um.
+- **2.3.4 Sour ales flamengas** (Intermediário): Descreva as Flemish red ales e brown ales e como elas ganham acidez.
+- **2.3.5 Estilos belgas e sours em resumo** (Intermediário): Conheça os estilos belgas e ácidos e o que diferencia cada um.
 
 ### 2.4 Estilos lager
 
@@ -84,14 +84,14 @@ Pilsner, Helles, Bock, Dunkel e Märzen
 
 ### 2.5 Cervejas de trigo, sour e craft
 
-Hefeweizen, ales sour, estilos fortes e inovação moderna
+Hefeweizen, sours, estilos fortes e inovação moderna
 
 - **2.5.1 Cervejas de trigo alemãs** (Intermediário): Descreva a Hefeweizen e as outras cervejas de trigo alemãs.
-- **2.5.2 Berliner Weisse e Gose** (Intermediário): Descreva a Berliner Weisse e a Gose e como elas são azedadas.
+- **2.5.2 Berliner Weisse e Gose** (Intermediário): Descreva a Berliner Weisse e a Gose e como elas ganham acidez.
 - **2.5.3 Strong ales e cervejas defumadas** (Intermediário): Descreva as strong ales e as cervejas defumadas.
-- **2.5.4 Estilos craft modernos** (Intermediário): Descreva os estilos craft modernos e de onde eles vieram.
-- **2.5.5 Degustação de cervejas de trigo e ácidas** (Intermediário): Compare cervejas de trigo e ácidas na taça.
-- **2.5.6 Estilos de trigo e ácidos em resumo** (Intermediário): Identifique os estilos de trigo e ácidos e o que distingue cada um.
+- **2.5.4 Estilos modernos de cerveja artesanal** (Intermediário): Descreva os estilos modernos de cerveja artesanal e de onde vieram.
+- **2.5.5 Degustação de cervejas de trigo e sours** (Intermediário): Compare cervejas de trigo e sours no copo.
+- **2.5.6 Cervejas de trigo e sours em resumo** (Intermediário): Identifique os estilos de trigo e ácidos e o que distingue cada um.
 - **2.5.7 Avaliação segundo as diretrizes** (Avançado): Avalie uma cerveja de acordo com as diretrizes do seu estilo.
 - **2.5.8 Degustação conforme o estilo** (Intermediário): Avalie uma cerveja em relação ao seu estilo durante uma degustação.
 
@@ -99,21 +99,21 @@ Hefeweizen, ales sour, estilos fortes e inovação moderna
 
 Maçãs e peras fermentadas, e a planta da ginger beer
 
-- **2.6.1 O que são sidra, perada e cerveja de gengibre** (Básico): Descreva o que são sidra, perada e cerveja de gengibre, e como a lei define a sidra.
+- **2.6.1 O que são sidra, perada e ginger beer** (Básico): Descreva o que são sidra, perada e ginger beer, e como a lei define a sidra.
 - **2.6.2 Maçãs para sidra e peras para perada** (Intermediário): Classifique as maçãs para sidra por ácido e tanino, e explique como as peras para perada diferem.
 - **2.6.3 Como a sidra é feita** (Intermediário): Descreva como a sidra é prensada e fermentada, com leveduras selvagens ou cultivadas.
 - **2.6.4 Keeving, doçura e efervescência** (Intermediário): Explique o keeving e as outras formas pelas quais uma sidra mantém sua doçura e ganha efervescência.
 - **2.6.5 Tradições da sidra** (Intermediário): Cite as sidras e peradas protegidas da Grã-Bretanha, França, Espanha e Quebec.
-- **2.6.6 Cerveja de gengibre** (Intermediário): Explique como a cerveja de gengibre fermentada difere do ginger ale, e o que é a planta da cerveja de gengibre.
+- **2.6.6 Ginger beer** (Intermediário): Explique como a ginger beer fermentada difere do ginger ale, e o que é a planta da ginger beer.
 - **2.6.7 Degustação de sidra e perada** (Intermediário): Degustar sidra e perada, avaliando doçura, acidez, tanino e defeitos.
 - **2.6.8 Denominações francesas de sidra e perada** (Avançado): Apresente as principais regras de Pays d’Auge, Cornouaille, Pommeau de Normandie e Domfront.
 - **2.6.9 Sidra, sagardoa, sidra de gelo e Herefordshire** (Avançado): Compare as regras da sidra asturiana e basca, da sidra de gelo de Quebec e da sidra e perada de Herefordshire.
 
 ## 3. Cerveja pelo mundo
 
-### 3.1 Regiões e tradições de cerveja
+### 3.1 Regiões e tradições cervejeiras
 
-Bélgica, Alemanha, República Tcheca, Reino Unido, EUA e além
+Bélgica, Alemanha, República Tcheca, Reino Unido, EUA e outros
 
 - **3.1.1 Bélgica** (Básico): Descreva as tradições cervejeiras da Bélgica.
 - **3.1.2 Alemanha** (Básico): Descreva as regiões e as tradições cervejeiras da Alemanha.
@@ -144,19 +144,19 @@ O que um rótulo deve informar e como decifrá-lo
 Temperatura, copos e taças, harmonização com comida e sistemas de chope
 
 - **4.1.1 Temperatura de serviço** (Básico): Sirva cada estilo de cerveja na temperatura certa.
-- **4.1.2 Taças e copos** (Básico): Escolha o copo ideal para cada estilo de cerveja.
+- **4.1.2 Copos de cerveja** (Básico): Escolha o copo ideal para cada estilo de cerveja.
 - **4.1.3 O serviço e a harmonização com comida** (Básico): Sirva bem uma cerveja e harmonize-a com comida.
-- **4.1.4 Armazenamento** (Intermediário): Armazene a cerveja para mantê-la fresca e explique a filtração e a pasteurização.
+- **4.1.4 Armazenagem** (Intermediário): Armazene a cerveja para mantê-la fresca e explique a filtração e a pasteurização.
 - **4.1.5 Estabilidade da embalagem** (Avançado): Explique como a pasteurização, a filtração e o envase estéril mantêm a cerveja estável.
 - **4.1.6 Barril e cask** (Intermediário): Explique como funcionam os sistemas de barril, cask e chope e como a cerveja cask é conservada.
 - **4.1.7 Engenharia do sistema de chope** (Intermediário): Explique como um sistema de chope é balanceado em relação a gás, pressão e temperatura.
 - **4.1.8 Serviço responsável** (Básico): Sirva cerveja de forma responsável e recuse o serviço quando necessário.
 
-### 4.2 Sabores desagradáveis e defeitos em cerveja
+### 4.2 Defeitos de sabor da cerveja
 
 Identificação e prevenção de defeitos comuns
 
-- **4.2.1 O que é um off-flavour (sabor off)** (Intermediário): Explique o que é um off-flavour (sabor off) e como funcionam os limiares de detecção.
+- **4.2.1 O que é um defeito de sabor** (Intermediário): Explique o que é um defeito de sabor e como funcionam os limiares de detecção.
 - **4.2.2 Diacetil e acetaldeído** (Intermediário): Reconheça o diacetil e o acetaldeído e identifique suas causas.
 - **4.2.3 Álcoois superiores (fúsel)** (Intermediário): Reconheça os álcoois superiores e identifique suas causas.
 - **4.2.4 Ésteres** (Intermediário): Reconheça os defeitos causados por ésteres e saiba quando eles são desejáveis.
@@ -168,6 +168,6 @@ Identificação e prevenção de defeitos comuns
 
 ### 4.3 Revisão final
 
-Quiz de revisão sobre todos os tópicos de cerveja
+Questionário de revisão sobre todos os tópicos de cerveja
 
 - **4.3.1 Revisão final** (Básico): Combine o que cada lição ensinou para responder a perguntas de todo o curso.

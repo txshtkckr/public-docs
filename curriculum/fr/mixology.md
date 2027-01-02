@@ -6,13 +6,13 @@ Chaque thème a un niveau. Basique couvre l’essentiel pour parler du sujet ave
 
 ## 1. Travailler au bar
 
-### 1.1 Équipement de bar
+### 1.1 Matériel de bar
 
 Apprenez les outils essentiels dont chaque barman a besoin — shakers, passoires, outils de dosage et équipement de garniture.
 
 - **1.1.1 Bienvenue** (Basique): Repérez-vous dans le cours de mixologie et ses trois niveaux.
 - **1.1.2 Les outils de mélange** (Basique): Nommez les outils pour mélanger un cocktail et à quoi sert chacun.
-- **1.1.3 Les outils de filtrage** (Basique): Nommez les passoires et sachez quand utiliser chacune.
+- **1.1.3 Les outils de filtration** (Basique): Nommez les passoires et sachez quand utiliser chacune.
 - **1.1.4 Les outils de mesure et de service** (Basique): Nommez les outils pour mesurer et servir un cocktail.
 - **1.1.5 Les outils de décoration** (Intermédiaire): Nommez les outils de décoration et à quoi sert chacun.
 
@@ -21,7 +21,7 @@ Apprenez les outils essentiels dont chaque barman a besoin — shakers, passoire
 Maîtrisez les méthodes de mélange fondamentales : shaker, verre à mélange, pilage, préparation directement dans le verre, mixage et superposition.
 
 - **1.2.1 Le shaker** (Basique): Secouez correctement un cocktail.
-- **1.2.2 Le mélange à la cuillère** (Basique): Mélangez correctement un cocktail à la cuillère.
+- **1.2.2 Remuer** (Basique): Mélangez correctement un cocktail à la cuillère.
 - **1.2.3 Piler, monter au verre et mixer** (Basique): Pilez, construisez et mixez un cocktail.
 - **1.2.4 Shaker ou verre à mélange** (Basique): Choisissez entre le shaker et le verre à mélange.
 - **1.2.5 Le blanc d’œuf** (Intermédiaire): Utilisez le blanc d’œuf pour la texture avec le dry shake et le reverse dry shake.
@@ -29,9 +29,9 @@ Maîtrisez les méthodes de mélange fondamentales : shaker, verre à mélange, 
 
 ### 1.3 Techniques de service
 
-Apprenez les compétences essentielles de service : straining, rimming des verres, refroidissement, placement des garnitures et travail avec la glace.
+Apprenez les compétences essentielles de service : filtration, givrage des verres, refroidissement, placement des garnitures et travail avec la glace.
 
-- **1.3.1 Le filtrage** (Intermédiaire): Filtrez un cocktail et choisissez entre simple et double filtrage.
+- **1.3.1 La filtration** (Intermédiaire): Filtrez un cocktail et choisissez entre simple et double filtration.
 - **1.3.2 La préparation du verre** (Intermédiaire): Préparez un verre : rafraîchi, givré ou rincé.
 - **1.3.3 La glace** (Intermédiaire): Choisissez la glace adaptée à un cocktail.
 - **1.3.4 Garniture et présentation** (Intermédiaire): Garnissez et présentez une boisson.
@@ -48,7 +48,7 @@ Explorez les spiritueux, liqueurs, mixers, sirops, bitters et garnitures essenti
 - **2.1.4 Mixers, sirops et bitters** (Basique): Décrivez les mixers, les sirops et les bitters dont un bar a besoin.
 - **2.1.5 Garnitures** (Intermédiaire): Décrivez les garnitures fraîches, salées et spéciales.
 - **2.1.6 Liqueurs herbacées, florales et d’apéritif** (Intermédiaire): Décrivez les liqueurs herbacées, florales, fruitées et d’apéritif.
-- **2.1.7 Sirops et édulcorants** (Intermédiaire): Préparez les sirops et les édulcorants autres que le sirop de sucre.
+- **2.1.7 Sirops et sucrants** (Intermédiaire): Préparez les sirops et les sucrants autres que le sirop de sucre.
 - **2.1.8 Bitters pour cocktails** (Intermédiaire): Expliquez ce que sont les bitters pour cocktails, leur origine et comment un trait change une boisson.
 - **2.1.9 Bitters artisanaux et amari** (Avancé): Décrivez les bitters artisanaux et les amari.
 - **2.1.10 Le rôle du laboratoire du bar** (Intermédiaire): Décrivez le rôle du laboratoire du bar et ce qu’il produit.
@@ -96,13 +96,13 @@ Appliquez vos connaissances en dégustant et comparant des cocktails — explore
 
 ### 3.1 Histoire et culture des cocktails
 
-Explorez la riche histoire des cocktails — de leurs origines pré-Prohibition jusqu’à la culture tiki et la renaissance de l’artisanat moderne.
+Explorez la riche histoire des cocktails — de leurs origines pré-Prohibition jusqu’à la culture tiki et la renaissance artisanale moderne.
 
 - **3.1.1 L’âge d’or** (Intermédiaire): Retracez les origines du cocktail à son âge d’or.
 - **3.1.2 La glace et la révolution** (Intermédiaire): Expliquez comment le commerce de la glace a transformé les boissons.
 - **3.1.3 Les classiques d’avant la Prohibition et l’aperitivo** (Intermédiaire): Nommez les classiques d’avant la Prohibition et décrivez la tradition de l’aperitivo.
 - **3.1.4 La Prohibition** (Intermédiaire): Décrivez comment la Prohibition a changé la façon de boire : speakeasies, gin de baignoire et sours.
-- **3.1.5 L’héritage de la Prohibition** (Avancé): Expliquez l’héritage de la Prohibition : la diaspora des barmans et le goût de l’abrogation.
+- **3.1.5 L’héritage de la Prohibition** (Avancé): Expliquez l’héritage de la Prohibition : la diaspora des barmen et le goût de l’abrogation.
 - **3.1.6 Tiki : Donn Beach** (Intermédiaire): Décrivez comment Donn Beach a créé le tiki.
 - **3.1.7 Le tiki : Trader Vic** (Intermédiaire): Décrivez Trader Vic et le Mai Tai.
 - **3.1.8 Le tiki : technique et héritage** (Intermédiaire): Décrivez les techniques et l’héritage du tiki.
@@ -114,9 +114,9 @@ Explorez la riche histoire des cocktails — de leurs origines pré-Prohibition 
 
 ### 3.2 Laboratoire de bar moderne
 
-Techniques avancées d’ingrédients utilisées dans les bars haut de gamme : fat washing, barrel aging, teintures, clarification, carbonatation et bien plus.
+Techniques avancées d’ingrédients utilisées dans les bars haut de gamme : fat-washing, vieillissement en fût, teintures, clarification, carbonatation et bien plus.
 
-- **3.2.1 Le fat washing (infusion par les matières grasses)** (Avancé): Préparez un spiritueux infusé par fat washing.
+- **3.2.1 Le fat-washing (infusion par les matières grasses)** (Avancé): Préparez un spiritueux infusé par fat-washing.
 - **3.2.2 Les cocktails vieillis en fût** (Avancé): Préparez des cocktails vieillis en fût, en grande quantité.
 - **3.2.3 Les teintures** (Avancé): Préparez des teintures et utilisez-les dans vos boissons.
 - **3.2.4 Le superjus** (Avancé): Préparez du superjus.
@@ -125,8 +125,8 @@ Techniques avancées d’ingrédients utilisées dans les bars haut de gamme : f
 - **3.2.7 La carbonatation** (Avancé): Carbonatez un cocktail.
 - **3.2.8 Garnitures déshydratées et poudres** (Avancé): Réalisez des garnitures déshydratées et des poudres.
 - **3.2.9 Équilibrer par les chiffres** (Avancé): Équilibrez une boisson grâce à son Brix et à son acidité.
-- **3.2.10 Préparation en lot et pré-dilution** (Avancé): Préparez des cocktails en lot et pré-diluez-les.
-- **3.2.11 Bases partagées et familles de modificateurs** (Avancé): Construisez des boissons à partir de bases partagées et de familles de modificateurs.
+- **3.2.10 Préparation en batch et prédilution** (Avancé): Préparez des cocktails en batch et prédiluez-les.
+- **3.2.11 Bases scindées et familles de modificateurs** (Avancé): Construisez des boissons à partir de bases partagées et de familles de modificateurs.
 
 ### 3.3 Révision finale
 

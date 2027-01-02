@@ -18,12 +18,12 @@ Lerne die wesentlichen Werkzeuge, die jeder Barkeeper braucht – Shaker, Siebe,
 
 ### 1.2 Mischtechniken
 
-Meistere die grundlegenden Mischmethoden: Shaken, Rühren, Zerdrücken (Muddling), Aufbauen (Building), Vermischen (Blending) und Schichten (Layering).
+Meistere die grundlegenden Mischmethoden: Schütteln, Rühren, Zerdrücken (Muddling), Aufbauen (Building), Vermischen (Blending) und Schichten (Layering).
 
-- **1.2.1 Shaken** (Grundstufe): Schüttle einen Drink richtig.
+- **1.2.1 Schütteln** (Grundstufe): Schüttle einen Drink richtig.
 - **1.2.2 Rühren** (Grundstufe): Rühre einen Drink richtig.
 - **1.2.3 Muddeln, Bauen und Blenden** (Grundstufe): Zerstoße (muddle), baue und mixe einen Drink im Mixer.
-- **1.2.4 Shaken oder rühren** (Grundstufe): Entscheide, ob du einen Drink shakest oder rührst.
+- **1.2.4 Schütteln oder rühren** (Grundstufe): Entscheide, ob du einen Drink shakest oder rührst.
 - **1.2.5 Eiweiß** (Mittelstufe): Verwende Eiweiß für Textur beim Dry Shake und beim Reverse Shake.
 - **1.2.6 Fortgeschrittene Techniken** (Oberstufe): Wende die fortgeschrittenen Mixtechniken an.
 
@@ -51,7 +51,7 @@ Entdecke die wesentlichen Spirituosen, Liköre, Mischgetränke (Mixer), Sirupe, 
 - **2.1.7 Sirupe und Süßungsmittel** (Mittelstufe): Stelle Sirupe und Süßungsmittel jenseits von Zuckersirup her.
 - **2.1.8 Cocktail-Bitters** (Mittelstufe): Erkläre, was Cocktail-Bitters sind, woher sie stammen und wie ein Dash einen Drink verändert.
 - **2.1.9 Craft-Bitters und Amari** (Oberstufe): Beschreibe Craft-Bitters und Amari.
-- **2.1.10 Was das Barlabor macht** (Mittelstufe): Beschreibe, was das Barlabor macht und was es herstellt.
+- **2.1.10 Was das Bar-Labor macht** (Mittelstufe): Beschreibe, was das Barlabor macht und was es herstellt.
 - **2.1.11 Salzlösung und Glutamat** (Mittelstufe): Würze einen Drink mit Salzlösungen und Glutamat.
 - **2.1.12 Oleo Saccharum** (Mittelstufe): Stelle Oleo Saccharum her.
 
@@ -77,17 +77,17 @@ Studiere die wichtigsten Cocktails der Welt – ihre Rezepte, Geschichte, Variat
 - **2.2.16 Gin in Cocktails** (Mittelstufe): Erkläre, wie die verschiedenen Gin-Stile in Cocktails funktionieren.
 - **2.2.17 Klassische Gin-Cocktails** (Mittelstufe): Mixe die klassischen Gin-Cocktails.
 - **2.2.18 Slings und die Negroni-Familie** (Mittelstufe): Ordne die Slings und die Negroni-Familie ein.
-- **2.2.19 Das Sour-Grundrezept** (Mittelstufe): Wende das Sour-Grundrezept an, um neue Drinks zu kreieren.
+- **2.2.19 Die Sour-Vorlage** (Mittelstufe): Wende die Sour-Vorlage an, um neue Drinks zu kreieren.
 - **2.2.20 Die Collins- und Martini-Familien** (Mittelstufe): Ordne die Collins- und Martini-Variationen ein.
 
 ### 2.3 Cocktail-Verkostung & Balance
 
-Wende dein Wissen an, indem du Cocktails verkostest und vergleichst – erkunde, wie Basisspirituosen dasselbe Muster in völlig unterschiedliche Getränke verwandeln.
+Wende dein Wissen an, indem du Cocktails verkostest und vergleichst – erkunde, wie Basisspirituosen dieselbe Vorlage in völlig unterschiedliche Getränke verwandeln.
 
 - **2.3.1 So verkostest du einen Cocktail** (Grundstufe): Verkoste einen Cocktail kritisch.
 - **2.3.2 Sour und gerührt** (Grundstufe): Vergleiche einen Sour mit einem gerührten Drink.
-- **2.3.3 Ein Grundrezept, drei Spirituosen** (Grundstufe): Vergleiche ein Grundrezept, das mit drei Spirituosen zubereitet wird.
-- **2.3.4 Ein Grundrezept, drei Persönlichkeiten** (Grundstufe): Vergleiche die drei Persönlichkeiten eines Grundrezepts.
+- **2.3.3 Eine Vorlage, drei Spirituosen** (Grundstufe): Vergleiche eine Vorlage, die mit drei Spirituosen zubereitet wird.
+- **2.3.4 Eine Vorlage, drei Persönlichkeiten** (Grundstufe): Vergleiche die drei Persönlichkeiten einer Vorlage.
 - **2.3.5 Das Balance-Modell** (Mittelstufe): Wende das Balance-Modell auf einen Cocktail an.
 - **2.3.6 Balance bei spirituosenbetonten Drinks** (Mittelstufe): Bringe einen spirituosenbetonten Drink ins Gleichgewicht.
 - **2.3.7 Diagnose und Anpassung** (Mittelstufe): Erkenne, wenn ein Cocktail aus der Balance geraten ist, und korrigiere ihn.

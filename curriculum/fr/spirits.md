@@ -35,7 +35,7 @@ Alambics, congénères, chêne et temps
 - **1.3.1 Reflux, plateaux et coupes** (Avancé): Expliquez le reflux, les plateaux et la manière dont les distillateurs effectuent leurs coupes.
 - **1.3.2 Congénères et esters** (Avancé): Expliquez l’origine des congénères et des esters et comment un spiritueux est évalué selon leur teneur.
 - **1.3.3 Chimie du vieillissement** (Avancé): Expliquez la chimie du vieillissement en fût de chêne.
-- **1.3.4 Le système des comptes** (Avancé): Expliquez comment le système des comptes détermine l’âge d’un brandy.
+- **1.3.4 Le système du compte** (Avancé): Expliquez comment le système des comptes détermine l’âge d’un brandy.
 
 ### 1.4 Dégustation et évaluation des spiritueux
 
@@ -62,7 +62,7 @@ La plus grande catégorie de spiritueux au monde
 
 ### 2.2 Gin
 
-Botaniques, caractère de genièvre et styles de gin
+Botaniques, caractère de genévrier et styles de gin
 
 - **2.2.1 Qu’est-ce que le gin** (Intermédiaire): Décrivez ce qu’est le gin et comment son histoire l’a façonné.
 - **2.2.2 Comment le gin est élaboré** (Intermédiaire): Comparez les méthodes d’élaboration du gin à partir d’un alcool neutre.
@@ -110,7 +110,7 @@ Blanc, vieilli, brun, agricole et cachaça
 - **3.3.4 Maturation et étiquettes** (Intermédiaire): Interprétez les termes de maturation et d’étiquetage du rhum.
 - **3.3.5 Déguster le rhum** (Basique): Comparez les rhums dans le verre.
 
-### 3.4 Cognac et eaux-de-vie de fruits
+### 3.4 Brandy et eaux-de-vie de fruits
 
 Cognac, Armagnac, Grappa, Pisco et Calvados
 
@@ -132,7 +132,7 @@ Les spiritueux d’agave du Mexique
 - **4.1.4 De l’agave au jus** (Basique): Décrivez comment l’agave devient du jus pour la tequila.
 - **4.1.5 Fermentation et distillation** (Intermédiaire): Décrivez comment la tequila est fermentée et distillée.
 - **4.1.6 Vieillissement et réglementation** (Intermédiaire): Expliquez les catégories de vieillissement de la tequila et la manière dont elle est réglementée.
-- **4.1.7 Hautes Terres et Basses Terres** (Intermédiaire): Comparez la tequila des Hautes Terres (Los Altos) et celle des Basses Terres.
+- **4.1.7 Hautes terres et basses terres** (Intermédiaire): Comparez la tequila des hautes terres (Los Altos) et celle des basses terres.
 - **4.1.8 Déguster la tequila selon son âge** (Basique): Comparez des tequilas d’âges différents.
 - **4.1.9 Les variétés d’agave** (Avancé): Citez les variétés d’agave utilisées pour le mezcal.
 - **4.1.10 Les catégories de mezcal** (Intermédiaire): Distinguez les catégories de production du mezcal.

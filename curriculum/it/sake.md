@@ -11,11 +11,11 @@ Ogni argomento ha un livello. Base copre l’essenziale per parlare della materi
 Cos’è il sake e perché è unico?
 
 - **1.1.1 Benvenuto** (Base): Orientati nel corso sul sake e nei suoi tre livelli.
-- **1.1.2 Oshaku: versare il sake agli altri** (Base): Impara a versare il sake agli altri e ad accettare un servizio come vuole l’usanza giapponese.
+- **1.1.2 Oshaku: versare per gli altri** (Base): Impara a versare il sake agli altri e ad accettare un servizio come vuole l’usanza giapponese.
 - **1.1.3 Che cos’è il sake** (Base): Scopri da che cosa si ottiene il sake e in che cosa si differenzia dal vino e dalla birra.
 - **1.1.4 Il riso da sake** (Base): Distingui il riso da sake dal riso da tavola e conosci le principali varietà di riso da sake.
-- **1.1.5 La coltivazione del riso da sake** (Intermedio): Scopri come si coltiva il riso da sake nel corso dell’anno e perché la sua origine è importante.
-- **1.1.6 Leggere l’etichetta del sake** (Base): Leggi la categoria, il rapporto di lucidatura e le altre informazioni chiave sull’etichetta di un sake.
+- **1.1.5 Coltivazione del riso da sake** (Intermedio): Scopri come si coltiva il riso da sake nel corso dell’anno e perché la sua origine è importante.
+- **1.1.6 Leggere un’etichetta di sake** (Base): Leggi il grado, il rapporto di lucidatura e le altre informazioni chiave sull’etichetta di un sake.
 
 ### 1.2 Come si produce il sake
 
@@ -23,12 +23,12 @@ Il processo di produzione dal riso alla bottiglia
 
 - **1.2.1 Lucidatura e preparazione del riso** (Base): Scopri perché il riso viene lucidato, lavato, messo a bagno e cotto a vapore.
 - **1.2.2 Kōji** (Base): Scopri come il kōji trasforma l’amido del riso in zucchero.
-- **1.2.3 La fermentazione in breve** (Base): Descrivi come lo starter e la massa principale trasformano il riso in sake, e come la temperatura ne definisce lo stile.
+- **1.2.3 La fermentazione in breve** (Base): Descrivi come lo starter e il mosto principale trasformano il riso in sake, e come la temperatura ne definisce lo stile.
 - **1.2.4 Lo starter di lievito (shubo)** (Intermedio): Confronta i lieviti madre kimoto, yamahai e sokujō.
 - **1.2.5 La fermentazione principale** (Intermedio): Scopri la fermentazione principale in tre fasi e la fermentazione parallela multipla.
 - **1.2.6 La pressatura** (Intermedio): Confronta i metodi di pressatura del sake e gli effetti di ciascuno.
-- **1.2.7 Dalla pressa alla bottiglia** (Base): Scopri le fasi dalla pressatura all’imbottigliamento: filtrazione, pastorizzazione, diluizione e maturazione.
-- **1.2.8 Ciò che controlla il mastro produttore** (Base): Scopri le principali scelte del mastro produttore (tōji) e come si riflettono nel bicchiere.
+- **1.2.7 Dalla pressatura alla bottiglia** (Base): Scopri le fasi dalla pressatura all’imbottigliamento: filtrazione, pastorizzazione, diluizione e maturazione.
+- **1.2.8 Quello che il produttore controlla** (Base): Scopri le principali scelte del mastro produttore (tōji) e come si riflettono nel bicchiere.
 
 ### 1.3 Scienza del sake
 
@@ -36,10 +36,10 @@ Kōji, riso, fermentazione e i numeri
 
 - **1.3.1 Il kōji e i suoi enzimi** (Avanzato): Scopri come i produttori guidano gli enzimi del kōji per bilanciare zucchero e sapore.
 - **1.3.2 La scienza del riso** (Avanzato): Spiega perché il riso da sake si comporta in modo diverso dal riso da tavola in cantina.
-- **1.3.3 Controllo della fermentazione** (Avanzato): Spiega come i mastri produttori guidano e arrestano la fermentazione tramite la temperatura.
+- **1.3.3 Il controllo della fermentazione** (Avanzato): Spiega come i produttori guidano e arrestano la fermentazione tramite la temperatura.
 - **1.3.4 Pressatura e sapore** (Avanzato): Spiega come pressione, tempistica e temperatura alla pressa modificano il sapore di un sake.
 - **1.3.5 I numeri in etichetta** (Avanzato): Interpreta i valori di nihonshu-do, acidità e amminoacidi riportati in etichetta.
-- **1.3.6 I ceppi di lievito Kyōkai** (Avanzato): Indica i principali ceppi di lievito Kyōkai e che cosa apporta ciascuno a un sake.
+- **1.3.6 Ceppi di lievito Kyōkai** (Avanzato): Indica i principali ceppi di lievito Kyōkai e che cosa apporta ciascuno a un sake.
 
 ## 2. Stili e degustazione
 
@@ -47,10 +47,10 @@ Kōji, riso, fermentazione e i numeri
 
 Comprendere il sistema di classificazione
 
-- **2.1.1 Le categorie** (Base): Indica le categorie di sake e il rapporto di lucidatura richiesto per ciascuna.
+- **2.1.1 I gradi** (Base): Indica i gradi di sake e il rapporto di lucidatura richiesto per ciascuno.
 - **2.1.2 Alcol aggiunto** (Base): Spiega perché in alcuni sake viene aggiunto alcol e che cosa cambia.
-- **2.1.3 Le categorie in sintesi** (Base): Confronta le categorie di sake una accanto all’altra.
-- **2.1.4 Tipologie speciali di sake** (Base): Riconosci il sake nama, nigori, spumante e invecchiato.
+- **2.1.3 I gradi in breve** (Base): Confronta i gradi di sake uno accanto all’altro.
+- **2.1.4 Tipi speciali di sake** (Base): Riconosci il sake nama, nigori, spumante e invecchiato.
 - **2.1.5 Ginjō-zukuri** (Intermedio): Spiega come la produzione in stile ginjō crea aromi fruttati.
 - **2.1.6 Sake e invecchiamento** (Intermedio): Spiega come cambia il sake durante la conservazione.
 - **2.1.7 Hiyaoroshi e Koshu** (Intermedio): Descrivi l’hiyaoroshi e il Koshu e come vengono prodotti.
@@ -59,8 +59,8 @@ Comprendere il sistema di classificazione
 
 Tipi di sapori, vocabolario sensoriale e metodologia di degustazione
 
-- **2.2.1 Profili aromatici del sake** (Intermedio): Descrivi i principali profili aromatici del sake.
-- **2.2.2 Ginjō e junmai: per iniziare** (Base): Confronta un ginjō e un junmai una accanto all’altro.
+- **2.2.1 Profili di sapore del sake** (Intermedio): Descrivi i principali profili aromatici del sake.
+- **2.2.2 Ginjō e junmai: per iniziare** (Base): Confronta un ginjō e un junmai uno accanto all’altro.
 - **2.2.3 Aspetto** (Base): Descrivi la limpidezza e il colore di un sake.
 - **2.2.4 Aroma** (Base): Descrivi gli aromi di un sake e da dove provengono.
 - **2.2.5 Sapore** (Base): Descrivi la dolcezza, l’acidità, l’umami e il corpo di un sake.
@@ -76,7 +76,7 @@ Tipi di sapori, vocabolario sensoriale e metodologia di degustazione
 Liquori giapponesi e stili moderni
 
 - **2.3.1 Oltre il sake** (Intermedio): Indica le bevande vendute accanto al sake e cosa le distingue.
-- **2.3.2 Sake spumante, invecchiato e a bassa gradazione alcolica** (Intermedio): Descrivi come si producono i sake spumanti, invecchiati e a bassa gradazione alcolica.
+- **2.3.2 Sake frizzante, invecchiato e a bassa gradazione** (Intermedio): Descrivi come si producono i sake spumanti, invecchiati e a bassa gradazione alcolica.
 - **2.3.3 Yuzushu** (Intermedio): Descrivi lo yuzushu e i liquori giapponesi venduti insieme al sake.
 - **2.3.4 Umeshu** (Intermedio): Descrivi l’umeshu e come si produce.
 
@@ -104,15 +104,15 @@ Principali prefetture produttrici di sake e i loro stili
 
 ## 4. Servire il sake
 
-### 4.1 Servizio e abbinamenti Gastronomici
+### 4.1 Servizio e abbinamenti gastronomici
 
 Come servire, conservare e abbinare il sake
 
 - **4.1.1 Temperatura di servizio** (Base): Servi il sake freddo, a temperatura ambiente o caldo, e scaldalo bene.
 - **4.1.2 Le nove temperature di servizio** (Avanzato): Indica le nove temperature di servizio tradizionali.
-- **4.1.3 Temperatura in base alla categoria** (Base): Scegli una temperatura di servizio per ogni categoria.
+- **4.1.3 Temperatura in base al grado** (Base): Scegli una temperatura di servizio per ogni grado.
 - **4.1.4 Bicchieri e conservazione** (Base): Scegli un recipiente per il sake e conserva il sake in modo che resti fresco.
-- **4.1.5 Abbinamento con il cibo** (Base): Abbina il sake al cibo.
+- **4.1.5 Abbinamenti gastronomici** (Base): Abbina il sake al cibo.
 - **4.1.6 Servizio responsabile** (Base): Servi il sake in modo responsabile.
 - **4.1.7 L’esperimento della temperatura** (Base): Confronta uno stesso sake servito a tre temperature.
 

@@ -23,8 +23,8 @@ Le processus de production du riz à la bouteille
 
 - **1.2.1 Polissage et préparation du riz** (Basique): Expliquez pourquoi le riz est poli, lavé, trempé et cuit à la vapeur.
 - **1.2.2 Le kōji** (Basique): Expliquez comment le kōji transforme l’amidon du riz en sucre.
-- **1.2.3 La fermentation en bref** (Basique): Décrivez comment le levain et le moût principal transforment le riz en saké, et comment la température influence son style.
-- **1.2.4 Le levain (shubo)** (Intermédiaire): Comparez les levains kimoto, yamahai et sokujō.
+- **1.2.3 La fermentation en bref** (Basique): Décrivez comment le pied de cuve et le moût principal transforment le riz en saké, et comment la température influence son style.
+- **1.2.4 Le pied de cuve (shubo)** (Intermédiaire): Comparez les pieds de cuve kimoto, yamahai et sokujō.
 - **1.2.5 La fermentation principale** (Intermédiaire): Décrivez la fermentation principale en trois étapes et la fermentation parallèle multiple.
 - **1.2.6 Le pressurage** (Intermédiaire): Comparez les façons de presser le saké et ce que chacune lui apporte.
 - **1.2.7 Du pressoir à la bouteille** (Basique): Décrivez les étapes du pressoir à la bouteille : filtration, pasteurisation, réduction au degré d’alcool voulu et maturation.
@@ -38,7 +38,7 @@ Kōji, riz, fermentation et les chiffres
 - **1.3.2 La science du riz** (Avancé): Expliquez pourquoi le riz à saké se comporte différemment du riz de table en brasserie.
 - **1.3.3 Contrôle de la fermentation** (Avancé): Expliquez comment les brasseurs orientent et arrêtent la fermentation grâce à la température.
 - **1.3.4 Pressurage et saveur** (Avancé): Expliquez comment la pression, le moment et la température au pressurage modifient la saveur d’un saké.
-- **1.3.5 Les chiffres de l’étiquette** (Avancé): Interprétez les valeurs du nihonshu-do, de l’acidité et des acides aminés figurant sur une étiquette.
+- **1.3.5 Les chiffres sur l’étiquette** (Avancé): Interprétez les valeurs du nihonshu-do, de l’acidité et des acides aminés figurant sur une étiquette.
 - **1.3.6 Les souches de levure Kyōkai** (Avancé): Citez les principales souches de levure Kyōkai et ce que chacune apporte à un saké.
 
 ## 2. Styles et dégustation
@@ -59,7 +59,7 @@ Comprendre le système de classification
 
 Types de saveurs, vocabulaire sensoriel et méthodologie de dégustation
 
-- **2.2.1 Profils aromatiques du saké** (Intermédiaire): Décrivez les principaux profils aromatiques du saké.
+- **2.2.1 Profils de saveurs du saké** (Intermédiaire): Décrivez les principaux profils aromatiques du saké.
 - **2.2.2 Ginjō et junmai : pour débuter** (Basique): Comparez un ginjō et un junmai côte à côte.
 - **2.2.3 Aspect** (Basique): Décrivez la limpidité et la couleur d’un saké.
 - **2.2.4 Arôme** (Basique): Décrivez les arômes d’un saké et leur origine.
@@ -82,9 +82,9 @@ Liqueurs japonaises et styles modernes
 
 ## 3. Le saké au Japon
 
-### 3.1 Histoire du saké et les personnages clés
+### 3.1 Histoire et figures du saké
 
-Origines anciennes, kuramoto et tōji, et les levures derrière le saké moderne
+Origines anciennes, kuramoto et tōji, et les levures à l’origine du saké moderne
 
 - **3.1.1 Les origines anciennes** (Intermédiaire): Retracez l’histoire du saké depuis ses origines anciennes.
 - **3.1.2 Kudarizake et Nada** (Intermédiaire): Expliquez ce qu’est le kudarizake et comment Nada est devenue la région phare de la brasserie de saké.

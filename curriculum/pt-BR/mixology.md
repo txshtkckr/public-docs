@@ -8,28 +8,28 @@ Cada tema tem um nível. Básico cobre o essencial para falar sobre o assunto co
 
 ### 1.1 Equipamentos de bar
 
-Aprenda as ferramentas essenciais que todo bartender precisa — coqueteleiras, peneiras, medidores e equipamentos para guarnições.
+Conheça os utensílios essenciais de que todo bartender precisa — coqueteleiras, coadores, jiggers e utensílios para guarnições.
 
 - **1.1.1 Boas-vindas** (Básico): Oriente-se no curso de mixologia e em seus três níveis.
-- **1.1.2 Ferramentas de mistura** (Básico): Conheça as ferramentas para misturar um drinque e para que serve cada uma.
-- **1.1.3 Ferramentas para coar** (Básico): Conheça as peneiras e coadores e quando usar cada um.
-- **1.1.4 Ferramentas de medição e serviço** (Básico): Conheça as ferramentas para medir e servir um drinque.
-- **1.1.5 Ferramentas de guarnição** (Intermediário): Conheça as ferramentas de guarnição e para que serve cada uma.
+- **1.1.2 Utensílios de mistura** (Básico): Conheça os utensílios para misturar um drinque e para que serve cada um.
+- **1.1.3 Utensílios de coagem** (Básico): Conheça os coadores e quando usar cada um.
+- **1.1.4 Utensílios de medição e serviço** (Básico): Conheça os utensílios para medir e servir um drinque.
+- **1.1.5 Utensílios de guarnição** (Intermediário): Conheça os utensílios de guarnição e para que serve cada um.
 
 ### 1.2 Técnicas de mistura
 
-Domine os métodos principais de mistura: agitar, mexer, macerar, montar, bater no liquidificador e fazer camadas.
+Domine os métodos principais de mistura: bater na coqueteleira, mexer, macerar, montar, bater no liquidificador e fazer camadas.
 
-- **1.2.1 Agitar** (Básico): Agite bem um drinque.
+- **1.2.1 Bater** (Básico): Bata bem um drinque.
 - **1.2.2 Mexer** (Básico): Mexa bem um drinque.
 - **1.2.3 Macerar, montar e bater no liquidificador** (Básico): Macere, monte e bata um drinque no liquidificador.
-- **1.2.4 Agitar ou mexer** (Básico): Escolha entre agitar e mexer um drinque.
+- **1.2.4 Bater ou mexer** (Básico): Escolha entre bater e mexer um drinque.
 - **1.2.5 Clara de ovo** (Intermediário): Use clara de ovo para dar textura, com o dry shake e o reverse shake.
 - **1.2.6 Técnicas avançadas** (Avançado): Use as técnicas avançadas de preparo.
 
 ### 1.3 Técnicas de serviço
 
-Aprenda as competências essenciais de serviço: coagem, aplicação de borda em copos, resfriamento, colocação de guarnições e trabalho com gelo.
+Aprenda as competências essenciais de serviço: coagem, crusta na borda, resfriamento, guarnições e trabalho com gelo.
 
 - **1.3.1 Coar** (Intermediário): Coe um drinque e escolha entre coar uma vez ou usar a técnica de coagem dupla.
 - **1.3.2 Preparo do copo** (Intermediário): Prepare um copo: gelado, com borda ou ambientado.
@@ -40,16 +40,16 @@ Aprenda as competências essenciais de serviço: coagem, aplicação de borda em
 
 ### 2.1 Ingredientes
 
-Explore os destilados, licores, bebidas não-alcoólicas, xaropes, bitters e guarnições essenciais na preparação de coquetéis.
+Explore os destilados, licores, mixers, xaropes, bitters e guarnições essenciais na preparação de coquetéis.
 
 - **2.1.1 Destilados base** (Básico): Descreva os destilados base dos coquetéis.
 - **2.1.2 Modificadores em resumo** (Básico): Nomeie os modificadores comuns e os coquetéis clássicos aos quais cada um pertence.
 - **2.1.3 Licores e modificadores** (Intermediário): Descreva os licores, vermutes e outros modificadores usados em coquetéis.
 - **2.1.4 Mixers, xaropes e bitters** (Básico): Descreva os mixers, xaropes e bitters de que um bar precisa.
-- **2.1.5 Guarnições (garnishes)** (Intermediário): Descreva as guarnições frescas, salgadas e especiais.
+- **2.1.5 Guarnições** (Intermediário): Descreva as guarnições frescas, salgadas e especiais.
 - **2.1.6 Licores herbais, florais e de aperitivo** (Intermediário): Descreva os licores herbais, florais, frutados e de aperitivo.
 - **2.1.7 Xaropes e adoçantes** (Intermediário): Prepare xaropes e adoçantes além do xarope simples.
-- **2.1.8 Bitters de coquetelaria** (Intermediário): Explique o que são os bitters de coquetelaria, sua origem e como um dash muda uma bebida.
+- **2.1.8 Bitters para coquetéis** (Intermediário): Explique o que são os bitters para coquetéis, sua origem e como um dash muda uma bebida.
 - **2.1.9 Bitters artesanais e amari** (Avançado): Descreva os bitters artesanais e os amari.
 - **2.1.10 O que faz o laboratório do bar** (Intermediário): Descreva o que o laboratório do bar faz e o que ele produz.
 - **2.1.11 Solução salina e MSG** (Intermediário): Use soluções salinas e MSG para temperar um drinque.
@@ -82,7 +82,7 @@ Estude os coquetéis mais importantes do mundo — suas receitas, história, var
 
 ### 2.3 Degustação e equilíbrio de coquetéis
 
-Aplique seu conhecimento degustando e comparando coquetéis — explorando como destilados base transformam o mesmo modelo em bebidas completamente diferentes.
+Aplique seu conhecimento na degustação e na comparação de coquetéis — e veja como o destilado-base transforma a mesma fórmula em bebidas completamente diferentes.
 
 - **2.3.1 Como degustar um coquetel** (Básico): Deguste um coquetel de forma crítica.
 - **2.3.2 Sour e mexido** (Básico): Compare um sour com um drinque mexido.
@@ -96,7 +96,7 @@ Aplique seu conhecimento degustando e comparando coquetéis — explorando como 
 
 ### 3.1 História e cultura dos coquetéis
 
-Explore a rica história dos coquetéis — desde as origens pré-Lei Seca passando pela cultura tiki até o renascimento do artesanato moderno.
+Explore a rica história dos coquetéis — das origens pré-Lei Seca, passando pela cultura tiki, até o renascimento moderno da coquetelaria artesanal.
 
 - **3.1.1 A era de ouro** (Intermediário): Trace as origens do coquetel em sua era de ouro.
 - **3.1.2 O gelo e a revolução** (Intermediário): Explique como o comércio de gelo mudou os drinques.
@@ -107,16 +107,16 @@ Explore a rica história dos coquetéis — desde as origens pré-Lei Seca passa
 - **3.1.7 Tiki: Trader Vic** (Intermediário): Descreva Trader Vic e o Mai Tai.
 - **3.1.8 Tiki: técnica e legado** (Intermediário): Descreva as técnicas e o legado do tiki.
 - **3.1.9 Tiki: declínio e redescoberta** (Intermediário): Trace o declínio e a redescoberta do tiki.
-- **3.1.10 A revolução craft: DeGroff** (Intermediário): Descreva o papel de Dale DeGroff na revolução craft.
-- **3.1.11 A revolução craft: Petraske** (Intermediário): Descreva o papel de Sasha Petraske na revolução craft.
-- **3.1.12 A revolução craft: gelo e destilados** (Intermediário): Descreva como o gelo e os destilados esquecidos voltaram na revolução craft.
-- **3.1.13 O coquetel craft hoje** (Avançado): Descreva o panorama atual dos coquetéis craft.
+- **3.1.10 O renascimento da coquetelaria: DeGroff** (Intermediário): Descreva o papel de Dale DeGroff no renascimento da coquetelaria.
+- **3.1.11 O renascimento da coquetelaria: Petraske** (Intermediário): Descreva o papel de Sasha Petraske no renascimento da coquetelaria.
+- **3.1.12 O renascimento da coquetelaria: gelo e destilados** (Intermediário): Descreva como o gelo e os destilados esquecidos voltaram no renascimento da coquetelaria.
+- **3.1.13 O coquetel artesanal hoje** (Avançado): Descreva o panorama atual dos coquetéis artesanais.
 
 ### 3.2 Laboratório de bar moderno
 
-Técnicas avançadas de ingredientes usadas em bares sofisticados: infusão com gordura, envelhecimento em barril, tinturas, clarificação, carbonatação e muito mais.
+Técnicas avançadas de ingredientes usadas em bares sofisticados: fat-washing, envelhecimento em barril, tinturas, clarificação, carbonatação e muito mais.
 
-- **3.2.1 Fat washing (lavagem com gordura)** (Avançado): Prepare um destilado com fat washing.
+- **3.2.1 Fat-washing** (Avançado): Prepare um destilado com fat washing.
 - **3.2.2 Coquetéis maturados em barril** (Avançado): Prepare coquetéis maturados em barril em lote.
 - **3.2.3 Tinturas** (Avançado): Prepare tinturas e use-as em drinques.
 - **3.2.4 Superjuice** (Avançado): Prepare superjuice.
@@ -130,6 +130,6 @@ Técnicas avançadas de ingredientes usadas em bares sofisticados: infusão com 
 
 ### 3.3 Revisão final
 
-Quiz de revisão sobre todos os tópicos de mixologia
+Questionário de revisão sobre todos os tópicos de mixologia
 
 - **3.3.1 Revisão final** (Básico): Combine o que cada lição ensinou para responder a perguntas de todo o curso.

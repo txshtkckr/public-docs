@@ -12,10 +12,10 @@ A videira, o vinhedo e por que o lugar importa
 
 - **1.1.1 Boas-vindas** (Básico): Oriente-se no curso de vinhos e em seus três níveis.
 - **1.1.2 A videira e seu ciclo de cultivo** (Básico): Explique o que a videira precisa e como ela se desenvolve ao longo do ano.
-- **1.1.3 Clima, condições climáticas e safra** (Básico): Explique por que o clima, as condições climáticas e o terroir moldam o estilo de um vinho.
+- **1.1.3 Clima, tempo e safra** (Básico): Explique por que o clima, o tempo e o lugar moldam o estilo de um vinho.
 - **1.1.4 Filoxera** (Avançado): Explique o que a filoxera causou aos vinhedos do mundo e por que a maioria das videiras é enxertada.
-- **1.1.5 Manejo do vinhedo** (Intermediário): Descreva as principais decisões do viticultor ao longo do ano, da poda à colheita.
-- **1.1.6 Sistemas de condução e dossel vegetativo** (Avançado): Compare sistemas de condução e explique como o manejo do dossel vegetativo influencia o amadurecimento.
+- **1.1.5 Manejo de vinhedos** (Intermediário): Descreva as principais decisões do viticultor ao longo do ano, da poda à colheita.
+- **1.1.6 Sistemas de condução e o dossel** (Avançado): Compare sistemas de condução e explique como o manejo do dossel influencia o amadurecimento.
 - **1.1.7 Doenças da videira** (Avançado): Reconheça as principais doenças fúngicas, virais e bacterianas da videira e como os viticultores as combatem.
 - **1.1.8 Riscos no vinhedo e proteção** (Avançado): Explique como geada, frio extremo de inverno, granizo, seca, animais, vírus, nutrição e chuva na colheita afetam o rendimento, a qualidade e o preço, e compare o custo e os limites das medidas que os viticultores usam contra cada um.
 - **1.1.9 Agricultura orgânica, biodinâmica e sustentável** (Avançado): Diferencie a viticultura orgânica, biodinâmica e sustentável e suas certificações.
@@ -24,13 +24,13 @@ A videira, o vinhedo e por que o lugar importa
 
 ### 2.1 Como degustar
 
-Marco de avaliação sistemática e degustação guiada de vinho tinto
+Método de avaliação sistemática e degustação guiada de vinho tinto
 
 - **2.1.1 Primeiros passos** (Básico): Deguste dois vinhos lado a lado e diga como eles diferem.
 - **2.1.2 Aparência** (Básico): Descreva a limpidez, a intensidade e a cor de um vinho.
 - **2.1.3 Aroma** (Básico): Descreva os aromas de um vinho por intensidade, caráter e origem.
 - **2.1.4 Sabor e final de boca** (Básico): Descreva a doçura, a acidez, o tanino, o álcool, o corpo, o sabor e o final de boca.
-- **2.1.5 Avaliando um vinho** (Básico): Avalie a qualidade de um vinho e justifique sua avaliação.
+- **2.1.5 Avaliação de um vinho** (Básico): Avalie a qualidade de um vinho e justifique sua avaliação.
 
 ## 3. Como o vinho é feito
 
@@ -56,7 +56,7 @@ Cabernet Sauvignon, Merlot, Syrah/Shiraz e Pinot Noir
 - **3.3.1 Cabernet Sauvignon** (Básico): Reconheça o Cabernet Sauvignon e onde ele é cultivado.
 - **3.3.2 Merlot** (Básico): Reconheça o Merlot e onde ele é cultivado.
 - **3.3.3 Bordeaux em profundidade** (Intermediário): Explique como o Cabernet Sauvignon e o Merlot se combinam em Bordeaux, na Margem Esquerda e na Margem Direita.
-- **3.3.4 Degustando Bordeaux** (Básico): Compare um Bordeaux da Margem Esquerda e um da Margem Direita na taça.
+- **3.3.4 Degustação de Bordeaux** (Básico): Compare um Bordeaux da Margem Esquerda e um da Margem Direita na taça.
 - **3.3.5 Syrah/Shiraz** (Básico): Reconheça o Syrah e o Shiraz e como os dois estilos se diferenciam.
 - **3.3.6 Pinot Noir** (Básico): Reconheça o Pinot Noir e como o terroir o transforma.
 - **3.3.7 As uvas tintas em comparação** (Básico): Diferencie as quatro uvas tintas por sua estrutura e seus sabores.
@@ -66,8 +66,8 @@ Cabernet Sauvignon, Merlot, Syrah/Shiraz e Pinot Noir
 Estilos de branco, sur lie e degustação
 
 - **3.4.1 Vinificação branca: da prensagem ao engarrafamento** (Básico): Descreva como um vinho branco é feito, da prensagem e decantação até o engarrafamento.
-- **3.4.2 Moldando um vinho branco** (Intermediário): Explique como a fermentação, a conversão malolática e o contato com as borras moldam o estilo de um vinho branco.
-- **3.4.3 Clarificação e estabilização** (Avançado): Explique como um vinho branco é clarificado, estabilizado e filtrado antes do engarrafamento.
+- **3.4.2 Como se molda um vinho branco** (Intermediário): Explique como a fermentação, a conversão malolática e o contato com as borras moldam o estilo de um vinho branco.
+- **3.4.3 Colagem e estabilização** (Avançado): Explique como um vinho branco é clarificado, estabilizado e filtrado antes do engarrafamento.
 - **3.4.4 Correções do mosto e estabilização** (Avançado): Explique por que e como os enólogos enriquecem, acidificam ou desacidificam o mosto, como a UE limita essas práticas por zona vitícola, e como a filtração de profundidade, de membrana e de fluxo cruzado, o dióxido de enxofre e o calor mantêm um vinho microbiologicamente estável, e o que cada um custa em estilo.
 - **3.4.5 Vinificação do rosé** (Básico): Descreva as formas de se fazer um rosé.
 - **3.4.6 Vinho laranja/âmbar** (Avançado): Explique como o vinho laranja é feito e qual é o seu sabor.
@@ -85,7 +85,7 @@ Chardonnay, Sauvignon Blanc, Pinot Grigio e Riesling
 
 ### 3.6 Vinhos espumantes
 
-Métodos tradicional e de tanque, Champagne e Prosecco
+Método tradicional, método Charmat, Champagne e Prosecco
 
 - **3.6.1 O método tradicional** (Intermediário): Explique como o espumante método tradicional é feito e como ele é.
 - **3.6.2 Método Charmat, Asti e as regiões** (Intermediário): Explique o método Charmat e cite as principais regiões produtoras de espumante.
@@ -94,7 +94,7 @@ Métodos tradicional e de tanque, Champagne e Prosecco
 - **3.6.5 Prosecco e Franciacorta** (Avançado): Diferencie o Prosecco DOCG do DOC e explique o Franciacorta.
 - **3.6.6 Outras formas de fazer vinho espumante** (Avançado): Descreva as etapas dos métodos ancestral, de transferência, Charmat e Asti e da carbonatação, e explique por que cada um convém às suas uvas e à sua faixa de preço.
 - **3.6.7 Vinhos espumantes da Europa além de Champagne** (Avançado): Explique como as uvas, o tempo mínimo sobre as borras, o método de produção e a escala moldam o estilo e o preço do Crémant, dos espumantes de Saumur e Vouvray, das categorias Guarda e Guarda Superior do Cava, do Sekt alemão e austríaco e do espumante inglês.
-- **3.6.8 Espumantes de método tradicional do Novo Mundo** (Avançado): Explique como a latitude, a altitude e a neblina permitem que a Tasmânia, o Yarra Valley, as Adelaide Hills, Marlborough, o Anderson Valley, Carneros e os produtores de Cap Classique produzam vinho base de alta acidez para espumantes de método tradicional, e como o tempo sobre as borras e a colheita manual moldam seu preço.
+- **3.6.8 Espumantes de método tradicional do Novo Mundo** (Avançado): Explique como a latitude, a altitude e a neblina permitem que a Tasmânia, o Vale do Yarra, as Adelaide Hills, Marlborough, o Anderson Valley, Carneros e os produtores de Cap Classique produzam vinho base de alta acidez para espumantes de método tradicional, e como o tempo sobre as borras e a colheita manual moldam seu preço.
 - **3.6.9 Degustação de espumantes sem safra e safrados** (Avançado): Deguste e compare um vinho de método tradicional sem safra com um safrado ou do Novo Mundo.
 
 ### 3.7 Vinhos doces e fortificados
@@ -102,11 +102,11 @@ Métodos tradicional e de tanque, Champagne e Prosecco
 Vinhos doces, Porto, Xerez e Madeira
 
 - **3.7.1 Vinificação de vinhos doces** (Básico): Explique as formas de deixar um vinho doce.
-- **3.7.2 Concentrando os açúcares da uva** (Intermediário): Explique a podridão nobre, a colheita tardia, a secagem e o vinho de gelo, e prove um vinho doce.
+- **3.7.2 A concentração dos açúcares da uva** (Intermediário): Explique a podridão nobre, a colheita tardia, a secagem e o vinho de gelo, e prove um vinho doce.
 - **3.7.3 Vinho fortificado e Porto** (Básico): Explique como funciona a fortificação e como o Porto é feito.
 - **3.7.4 Xerez** (Básico): Explique como os estilos de Xerez são feitos.
 - **3.7.5 Solera e flor** (Avançado): Explique como a solera e a flor moldam o Xerez.
-- **3.7.6 Degustação de Fino, Oloroso e Creme** (Avançado): Deguste e compare um Xerez de envelhecimento biológico, um de envelhecimento oxidativo e um adoçado.
+- **3.7.6 Degustação de Fino, Oloroso e Cream** (Avançado): Deguste e compare um Xerez de envelhecimento biológico, um de envelhecimento oxidativo e um adoçado.
 - **3.7.7 Madeira e Vin Doux Naturel** (Avançado): Explique como o Madeira e o Vin Doux Naturel são feitos.
 - **3.7.8 Madeira: estufagem e canteiro** (Avançado): Compare o estufagem e o envelhecimento em canteiro da Madeira.
 - **3.7.9 O vinho do Porto em profundidade** (Avançado): Explique como as três sub-regiões do Douro, seus terraços de xisto, o benefício, a extração e a fortificação rápidas e a maturação oxidativa ou redutiva moldam o estilo, as categorias e o preço do vinho do Porto, incluindo Reserve Tawny, Vintage declarado, Single Quinta Vintage e Crusted.
@@ -116,13 +116,13 @@ Vinhos doces, Porto, Xerez e Madeira
 
 ### 3.8 Química do vinho
 
-Ácidos, fenóis, aromas, envelhecimento e vedantes
+Ácidos, fenóis, aromas, envelhecimento e vedações
 
 - **3.8.1 Ácidos** (Avançado): Explique os ácidos do vinho e o que cada um proporciona.
 - **3.8.2 Compostos fenólicos e envelhecimento** (Avançado): Explique os compostos fenólicos e os carotenoides e como evoluem na garrafa.
 - **3.8.3 Compostos aromáticos** (Avançado): Explique de onde vêm os compostos aromáticos de um vinho.
 - **3.8.4 Aço inox, concreto e barro** (Avançado): Compare os recipientes de fermentação e envelhecimento além do carvalho.
-- **3.8.5 Oxigênio, enxofre e fechamentos** (Avançado): Explique como o oxigênio, os regimes de enxofre e os fechamentos mudam um vinho.
+- **3.8.5 Oxigênio, enxofre e vedações** (Avançado): Explique como o oxigênio, os regimes de enxofre e as vedações mudam um vinho.
 
 ## 4. O mundo do vinho
 
@@ -131,7 +131,7 @@ Vinhos doces, Porto, Xerez e Madeira
 Velho e Novo Mundo, indicações geográficas e hierarquias de qualidade
 
 - **4.1.1 Velho Mundo e Novo Mundo** (Básico): Compare o Velho e o Novo Mundo do vinho e explique o que o nome de um vilarejo revela.
-- **4.1.2 Lendo um rótulo** (Básico): Leia as informações básicas de um rótulo de vinho e explique por que a rotulagem é importante.
+- **4.1.2 Como ler um rótulo** (Básico): Leia as informações básicas de um rótulo de vinho e explique por que a rotulagem é importante.
 - **4.1.3 Indicações geográficas** (Intermediário): Explique as indicações geográficas e a classificação de vinhos da União Europeia.
 - **4.1.4 Hierarquias de qualidade** (Intermediário): Explique as hierarquias de qualidade nacionais e regionais.
 
@@ -141,7 +141,7 @@ França, Itália, Espanha, o Novo Mundo e o vinho espumante
 
 - **4.2.1 França, Itália e Espanha em resumo** (Básico): Citar as regiões mais conhecidas da França, da Itália e da Espanha e as uvas e os estilos pelos quais cada uma é conhecida.
 - **4.2.2 O Novo Mundo em resumo** (Básico): Associar as regiões mais conhecidas do Novo Mundo à uva com que cada uma ficou famosa.
-- **4.2.3 Vinho espumante em resumo** (Básico): Explicar de onde vêm as bolhas no método tradicional e no método em tanque, e qual é o sabor de cada um.
+- **4.2.3 Vinho espumante em resumo** (Básico): Explicar de onde vêm as bolhas no método tradicional e no método Charmat, e qual é o sabor de cada um.
 
 ### 4.3 França
 
@@ -243,9 +243,9 @@ Borgonha, Bordeaux, Champagne, Barolo, Rioja e Mosel
 - **4.10.2 Bordeaux, comuna por comuna** (Avançado): Explique as comunas de Bordeaux e suas classificações.
 - **4.10.3 Champagne: vilarejos e crus** (Avançado): Explique os vilarejos de Champagne e a classificação de crus.
 - **4.10.4 Barolo e Barbaresco** (Avançado): Explique os vilarejos e os nomes de vinhedos de Barolo e Barbaresco.
-- **4.10.5 Rioja: zonas, vilarejos e idade** (Avançado): Explique as zonas de Rioja, os vinhos de vilarejo e as categorias de envelhecimento.
-- **4.10.6 O Mosel, o Rheingau e o VDP** (Avançado): Explique a nomenclatura de vinhedos únicos e a classificação VDP.
-- **4.10.7 O preço de uma garrafa** (Avançado): Explique como a terra, o rendimento, o carvalho, a embalagem, o imposto especial de consumo e demais impostos, as margens comerciais, a reputação, a escassez, a safra e as notas dos críticos compõem o preço de um vinho, por que dois vinhos de uma mesma região têm preços diferentes e por que o Champagne custa mais do que um espumante de método tanque.
+- **4.10.5 Rioja: zonas, vilarejos e envelhecimento** (Avançado): Explique as zonas de Rioja, os vinhos de vilarejo e as categorias de envelhecimento.
+- **4.10.6 O Mosel, o Rheingau e a VDP** (Avançado): Explique a nomenclatura de vinhedos únicos e a classificação VDP.
+- **4.10.7 O preço de uma garrafa** (Avançado): Explique como a terra, o rendimento, o carvalho, a embalagem, o imposto especial de consumo e demais impostos, as margens comerciais, a reputação, a escassez, a safra e as notas dos críticos compõem o preço de um vinho, por que dois vinhos de uma mesma região têm preços diferentes e por que o Champagne custa mais do que um espumante de método Charmat.
 
 ### 4.11 As Américas
 
@@ -284,25 +284,25 @@ Regiões, rotulagem e Pinotage
 
 ### 5.1 Serviço e hospitalidade
 
-Taças, decantação, gestão de adega, defeitos do vinho e harmonização com alimentos
+Taças, decantação, gestão da adega, defeitos do vinho e harmonização com comida
 
 - **5.1.1 Taças e temperatura de serviço** (Básico): Escolha a taça certa e sirva cada estilo na temperatura ideal.
 - **5.1.2 Decantação** (Básico): Explique quando e como decantar um vinho.
-- **5.1.3 Gestão de adega** (Intermediário): Armazene bem o vinho e administre uma adega.
+- **5.1.3 Gestão da adega** (Intermediário): Armazene bem o vinho e administre uma adega.
 - **5.1.4 Serviço responsável** (Básico): Sirva vinho de forma responsável.
 - **5.1.5 Oxidação, gosto de rolha, calor e luz** (Básico): Reconheça oxidação, gosto de rolha e danos causados por calor e luz.
 - **5.1.6 Defeitos do vinho em resumo** (Intermediário): Reconheça os defeitos mais comuns do vinho pelo cheiro.
 - **5.1.7 Defeitos de enxofre, leveduras e bactérias** (Avançado): Reconheça defeitos causados por enxofre, leveduras e bactérias.
 - **5.1.8 Defeitos no limiar de percepção** (Avançado): Julgue quando um defeito está logo abaixo ou acima do que a maioria dos degustadores percebe.
-- **5.1.9 Avaliando a qualidade** (Intermediário): Julgue a qualidade de um vinho pelo equilíbrio, persistência, intensidade e complexidade.
-- **5.1.10 Descrever e justificar** (Avançado): Descreva um vinho e justifique um julgamento de qualidade e prontidão para consumo.
+- **5.1.9 Avaliação da qualidade** (Intermediário): Julgue a qualidade de um vinho pelo equilíbrio, persistência, intensidade e complexidade.
+- **5.1.10 Descrever e justificar** (Avançado): Descreva um vinho e justifique um julgamento sobre a qualidade e o momento de beber.
 - **5.1.11 Comida e vinho** (Básico): Harmonize comida e vinho e explique por que uma harmonização funciona.
 - **5.1.12 Serviço à mesa** (Avançado): Explique a ordem em que os vinhos são servidos ao longo de uma refeição e o motivo de cada etapa do serviço à mesa: a apresentação da garrafa, a prova do anfitrião, o serviço nas taças, o serviço de espumantes e de vinho em taça, o cuidado com as taças e o equipamento de serviço.
-- **5.1.13 Recomendar um vinho** (Avançado): Explique como recomendar um vinho a um convidado ou cliente: descobrir a ocasião, a comida, as preferências, as sensibilidades e o orçamento, combinar estilo, qualidade, prontidão para beber e preço, e explicar duas ou três opções em palavras simples.
+- **5.1.13 Recomendar um vinho** (Avançado): Explique como recomendar um vinho a um convidado ou cliente: descobrir a ocasião, a comida, as preferências, as sensibilidades e o orçamento, combinar estilo, qualidade, momento de beber e preço, e explicar duas ou três opções em palavras simples.
 - **5.1.14 Tamanhos de garrafa, doses e precificação do vinho** (Avançado): Calcule a porcentagem de custo, o preço de carta a partir de um custo desejado, os preços em taça e as garrafas necessárias para um evento, e identifique os tamanhos de garrafa padrão, as doses por garrafa e os termos comerciais que um estabelecimento usa para controlar seu estoque de vinho.
 
 ### 5.2 Revisão final
 
-Quiz de revisão e conclusão do curso
+Questionário de revisão e conclusão do curso
 
 - **5.2.1 Revisão final** (Básico): Combine o que cada lição ensinou para responder a perguntas de todo o curso.

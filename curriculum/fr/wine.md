@@ -77,10 +77,10 @@ Styles blancs, sur lie et dégustation
 Chardonnay, Sauvignon Blanc, Pinot Grigio et Riesling
 
 - **3.5.1 Le Chardonnay** (Basique): Reconnaissez le Chardonnay, boisé ou non boisé, et sachez où il pousse.
-- **3.5.2 Le Sauvignon Blanc** (Basique): Reconnaissez le sauvignon blanc et sachez où il est cultivé.
+- **3.5.2 Le Sauvignon Blanc** (Basique): Reconnaissez le Sauvignon Blanc et sachez où il est cultivé.
 - **3.5.3 Pinot gris/grigio** (Basique): Reconnaissez le pinot grigio et le pinot gris.
 - **3.5.4 Pinot gris : Alsace et Italie** (Intermédiaire): Comparez le pinot gris d’Alsace avec le pinot grigio italien.
-- **3.5.5 Riesling** (Basique): Reconnaissez le riesling, du sec au moelleux, et sachez où il est cultivé.
+- **3.5.5 Riesling** (Basique): Reconnaissez le Riesling, du sec au moelleux, et sachez où il est cultivé.
 - **3.5.6 Comparaison des cépages blancs** (Basique): Placez les quatre cépages blancs sur le spectre allant du léger au généreux et sachez les distinguer.
 
 ### 3.6 Vins effervescents
@@ -110,7 +110,7 @@ Vins doux, porto, sherry et madère
 - **3.7.7 Madère et vin doux naturel** (Avancé): Expliquez comment le Madère et le Vin Doux Naturel sont élaborés.
 - **3.7.8 Madère : estufagem et canteiro** (Avancé): Comparez l’estufagem et l’élevage en canteiro du madère.
 - **3.7.9 Le Porto en détail** (Avancé): Expliquez comment les trois sous-régions du Douro, ses terrasses de schiste, le benefício, l’extraction rapide et le mutage, ainsi que l’élevage oxydatif ou réducteur, façonnent le style, les catégories et le prix du Porto, y compris le Reserve Tawny, le Vintage déclaré, le Single Quinta Vintage et le Crusted.
-- **3.7.10 Déguster le LBV et le Tawny âgé** (Avancé): Dégustez et comparez un Porto Late Bottled Vintage avec un Tawny âgé.
+- **3.7.10 Déguster le LBV et le Tawny avec mention d’âge** (Avancé): Dégustez et comparez un Porto Late Bottled Vintage avec un Tawny avec mention d’âge.
 - **3.7.11 Les Muscats fortifiés** (Avancé): Comparez le Rutherglen Muscat et le Muscat de Beaumes-de-Venise, en expliquant comment le climat, le cépage, le mutage, l’élevage oxydatif ou protégé et les niveaux d’âge de Rutherglen façonnent leur couleur, leurs arômes, leur douceur et leur prix.
 - **3.7.12 Déguster les Muscats fortifiés** (Avancé): Dégustez et comparez un jeune Muscat de Beaumes-de-Venise avec un Muscat de Rutherglen âgé.
 
@@ -170,7 +170,7 @@ Régions et cépages, du Piémont au sud
 - **4.4.3 L’Italie du Nord en détail** (Avancé): Expliquez en quoi l’altitude, l’abri des Alpes, les sols de coteau et de plaine, les rendements et les règles des DOC et IGT façonnent le style et le prix des vins du Haut-Adige, du Trentin, du Collio, du Friuli Grave et des zones classiques de Soave et de Valpolicella.
 - **4.4.4 L’Italie centrale en détail** (Avancé): Expliquez en quoi les brises marines, la diversité des sols, les sites de colline, les terrains volcaniques, les rendements et la réputation façonnent le style et le prix du Bolgheri, du Vino Nobile di Montepulciano, de l’Orvieto et du Frascati.
 - **4.4.5 L’Italie du Sud en détail** (Avancé): Expliquez en quoi l’altitude, les sols volcaniques, la chaleur, les cépages tardifs et le système des DOC et IGT siciliennes et des Pouilles façonnent le style et le prix du Taurasi, du Greco di Tufo, de l’Aglianico del Vulture, des rouges des Pouilles, de la DOC Sicilia, des Terre Siciliane et de l’Etna.
-- **4.4.6 Sangiovese** (Intermédiaire): Identifiez le sangiovese et les vins qu’il produit en Toscane.
+- **4.4.6 Sangiovese** (Intermédiaire): Identifiez le Sangiovese et les vins qu’il produit en Toscane.
 - **4.4.7 Nebbiolo, barbera, corvina et montepulciano** (Intermédiaire): Identifiez les autres principaux cépages rouges d’Italie et comparez-les.
 - **4.4.8 Aglianico, Nerello Mascalese, Lambrusco, Lagrein et Sagrantino** (Avancé): Reconnaissez cinq autres rouges italiens, de l’effervescence du Lambrusco aux tanins du Sagrantino, et où chacun est cultivé.
 - **4.4.9 Garganega, fiano, verdicchio et cortese** (Intermédiaire): Identifiez les principaux cépages blancs d’Italie et comparez-les.
@@ -178,25 +178,25 @@ Régions et cépages, du Piémont au sud
 
 ### 4.5 Espagne et Portugal
 
-Régions, tempranillo, albariño et mentions de vieillissement espagnoles
+Régions, Tempranillo, Albariño et mentions de vieillissement espagnoles
 
 - **4.5.1 L’Espagne** (Intermédiaire): Décrivez les principales régions viticoles d’Espagne et ce qu’elles produisent.
-- **4.5.2 Tempranillo** (Intermédiaire): Identifiez le tempranillo et ses zones de culture.
+- **4.5.2 Tempranillo** (Intermédiaire): Identifiez le Tempranillo et ses zones de culture.
 - **4.5.3 Les mentions d’élevage espagnoles** (Intermédiaire): Expliquez les mentions Crianza, Reserva et Gran Reserva.
 - **4.5.4 Le nord de l’Espagne au-delà de la Rioja** (Avancé): Expliquez en quoi l’altitude, les précipitations, les sols, l’âge des vignes et les rendements autorisés façonnent le style et le prix des vins de Calatayud, de Cariñena, du Penedès, de Toro, de Rueda, du Bierzo et du Vino de la Tierra de Castilla y León.
 - **4.5.5 L’Espagne centrale et du Sud-Est, et les Vinos de Pago** (Avancé): Expliquez en quoi un climat chaud et sec, le choix des cépages et les règles de rendement déterminent le style et le prix des vins de La Mancha, de Valdepeñas, de Valence, de Jumilla et de Yecla, et décrivez ce qu’exige un Vino de Pago.
-- **4.5.6 Albariño** (Intermédiaire): Identifiez l’albariño et ses zones de culture.
+- **4.5.6 Albariño** (Intermédiaire): Identifiez l’Albariño et ses zones de culture.
 - **4.5.7 Verdejo, Viura, Xarel·lo, Graciano, Mencía, Godello et Bobal** (Avancé): Reconnaissez les autres principaux cépages espagnols et les régions qu’ils définissent, du Verdejo de Rueda au Bobal d’Utiel-Requena.
-- **4.5.8 Le Portugal** (Avancé): Décrivez les principales régions et cépages des vins tranquilles du Portugal.
+- **4.5.8 Le Portugal** (Avancé): Décrivez les principales régions et cépages des vins non mutés du Portugal.
 - **4.5.9 Le Portugal : Dão, Bairrada, Lisboa et Alentejo** (Avancé): Décrivez les catégories DOC et Vinho Regional du Portugal, et expliquez en quoi les montagnes, l’Atlantique, la chaleur et l’irrigation façonnent les vins du Dão, de la Bairrada, de Lisboa et de l’Alentejo.
 - **4.5.10 Verdelho, Malvasia et Tinta Barroca / Tinto Cão** (Avancé): Reconnaissez le Verdelho et la Malvasia de Madère et deux des cépages de Porto de la Vallée du Douro.
 
 ### 4.6 Allemagne, Autriche et Hongrie
 
-Régions, étiquetage allemand et furmint
+Régions, étiquetage allemand et Furmint
 
 - **4.6.1 L’Allemagne et ses étiquettes** (Intermédiaire): Décrivez les régions d’Allemagne et sachez lire une étiquette de vin allemand.
-- **4.6.2 Nahe, Rheinhessen, Palatinat, Bade et Franken** (Avancé): Expliquez en quoi le climat, les sols, les cépages et la structure de la Nahe, de la Rheinhessen, du Palatinat, du Bade et du Franken façonnent le style, la qualité et le prix de leurs vins.
+- **4.6.2 Nahe, Rheinhessen, Palatinat, Bade et Franken** (Avancé): Expliquez en quoi le climat, les sols, les cépages et la structure de la Nahe, du Rheinhessen, du Palatinat, du pays de Bade et du Franken façonnent le style, la qualité et le prix de leurs vins.
 - **4.6.3 Pinot Blanc, Müller-Thurgau et Silvaner** (Avancé): Reconnaissez les autres cépages blancs allemands et où chacun excelle.
 - **4.6.4 L’Autriche** (Avancé): Décrivez les principales régions et cépages d’Autriche.
 - **4.6.5 Weinviertel et Burgenland** (Avancé): Comparez le Grüner Veltliner du Weinviertel avec les rouges et les vins doux du Burgenland, en expliquant chaque style par le climat, le sol et les règles des DAC.
@@ -222,7 +222,7 @@ La Grèce, le Liban et Israël
 
 ### 4.8 La Chine et le Japon
 
-Ningxia, le Shandong, Yamanashi et le koshu
+Ningxia, le Shandong, Yamanashi et le Koshu
 
 - **4.8.1 La Chine et le Japon** (Avancé): Expliquez comment les hivers froids et secs du Ningxia et les pluies d’été du Shandong et du Japon façonnent la viticulture, le choix des cépages, le style et le coût en Chine et au Japon.
 
@@ -240,7 +240,7 @@ Site, sol, porte-greffe, clone et âge des vignes
 Bourgogne, Bordeaux, Champagne, Barolo, Rioja et Moselle
 
 - **4.10.1 La Bourgogne : la Côte d’Or** (Avancé): Expliquez les villages et les classifications des vignobles de la Côte d’Or.
-- **4.10.2 Bordeaux commune par commune** (Avancé): Expliquez les communes et les classifications de Bordeaux.
+- **4.10.2 Bordeaux, commune par commune** (Avancé): Expliquez les communes et les classifications de Bordeaux.
 - **4.10.3 Champagne : villages et crus** (Avancé): Expliquez les villages de Champagne et la classification des crus.
 - **4.10.4 Barolo et Barbaresco** (Avancé): Expliquez les villages et les noms de vignobles de Barolo et de Barbaresco.
 - **4.10.5 La Rioja : zones, villages et âge** (Avancé): Expliquez les zones de la Rioja, les vins de village et les catégories de vieillissement.
@@ -267,7 +267,7 @@ Bourgogne, Bordeaux, Champagne, Barolo, Rioja et Moselle
 
 ### 4.12 Australie, Nouvelle-Zélande et Afrique du Sud
 
-Régions, étiquetage et pinotage
+Régions, étiquetage et Pinotage
 
 - **4.12.1 L’Australie** (Intermédiaire): Décrivez les principales régions d’Australie et leurs cépages.
 - **4.12.2 Les IG australiennes** (Avancé): Expliquez les niveaux d’IG de l’Australie et ses règles d’étiquetage.

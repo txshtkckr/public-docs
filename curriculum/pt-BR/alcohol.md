@@ -21,7 +21,7 @@ Como o paladar, o olfato e a percepção de sabor funcionam em todas as bebidas
 
 ### 2.1 A química do etanol
 
-Entendendo a molécula no coração de todas as bebidas alcoólicas
+A molécula no coração de todas as bebidas alcoólicas
 
 - **2.1.1 Ligações atômicas** (Básico): Explique como os átomos se ligam para formar moléculas.
 - **2.1.2 Ligações duplas** (Básico): Explique as ligações duplas e por que elas importam nas moléculas de sabor.
@@ -37,7 +37,7 @@ Entendendo a molécula no coração de todas as bebidas alcoólicas
 
 ### 2.2 Tipos de álcool
 
-Comparando etanol, metanol, isopropanol e butanol
+Etanol, metanol, isopropanol e butanol em comparação
 
 - **2.2.1 Os quatro principais álcoois** (Intermediário): Diferencie etanol, metanol e os outros álcoois comuns.
 - **2.2.2 Metanol** (Intermediário): Explique por que o metanol é perigoso.
@@ -46,7 +46,7 @@ Comparando etanol, metanol, isopropanol e butanol
 
 ### 2.3 Desnaturação
 
-Por que e como o etanol é tornado impróprio para consumo para uso industrial
+Por que e como o etanol de uso industrial é tornado impróprio para beber
 
 - **2.3.1 Álcool desnaturado** (Intermediário): Explique por que e como o etanol é desnaturado.
 - **2.3.2 Desnaturantes comuns** (Intermediário): Cite os desnaturantes comuns e a função de cada um.
@@ -67,7 +67,7 @@ Como o corpo processa o álcool da absorção à eliminação
 - **3.1.5 Variação genética** (Avançado): Explique como variantes genéticas alteram o metabolismo do álcool.
 - **3.1.6 Álcool e medicamentos** (Avançado): Explique como o álcool interage com medicamentos.
 - **3.1.7 Farmacogenética** (Avançado): Compare variantes do metabolismo do álcool entre populações.
-- **3.1.8 Medindo o álcool no corpo** (Avançado): Explique como os testes de bafômetro e de sangue medem o álcool.
+- **3.1.8 Como medir o álcool no corpo** (Avançado): Explique como os testes de bafômetro e de sangue medem o álcool.
 
 ### 3.2 Efeitos no corpo
 
@@ -81,11 +81,11 @@ Impactos de curto e longo prazo do consumo de álcool
 - **3.2.6 Gravidez** (Básico): Explique os riscos do álcool na gravidez.
 - **3.2.7 Dependência e abstinência** (Intermediário): Descreva a dependência de álcool e a abstinência.
 - **3.2.8 Tolerância** (Avançado): Explique como a tolerância ao álcool se desenvolve.
-- **3.2.9 Entendendo a epidemiologia** (Avançado): Interprete estudos sobre álcool e saúde.
+- **3.2.9 Como ler a epidemiologia** (Avançado): Interprete estudos sobre álcool e saúde.
 - **3.2.10 Farmacologia dos receptores** (Avançado): Explique como o álcool age sobre o GABA e os outros receptores do cérebro.
 
 ### 3.3 Revisão final
 
-Quiz de revisão sobre todos os tópicos de ciência do álcool
+Questionário de revisão sobre todos os tópicos de ciência do álcool
 
 - **3.3.1 Revisão final** (Básico): Combine o que cada lição ensinou para responder a perguntas de todo o curso.

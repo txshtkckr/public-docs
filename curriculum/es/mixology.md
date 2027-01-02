@@ -8,7 +8,7 @@ Cada tema tiene un nivel. Básico cubre lo esencial para hablar de la materia co
 
 ### 1.1 Equipamiento de bar
 
-Aprende las herramientas esenciales que todo barman necesita: cocteleras, coladores, utensilios de medición y equipos para guarniciones.
+Aprende las herramientas esenciales que todo bartender necesita: cocteleras, coladores, utensilios de medición y equipos para guarniciones.
 
 - **1.1.1 Te damos la bienvenida** (Básico): Oriéntate en el curso de mixología y sus tres niveles.
 - **1.1.2 Herramientas para mezclar** (Básico): Aprende los nombres de las herramientas para mezclar una bebida y para qué sirve cada una.
@@ -47,7 +47,7 @@ Explora los destilados, licores, mezcladores, jarabes, bitters y guarniciones es
 - **2.1.3 Licores y modificadores** (Intermedio): Describe los licores, vermuts y otros modificadores en los cócteles.
 - **2.1.4 Mezcladores, jarabes y bitters** (Básico): Describe los mezcladores, jarabes y bitters que necesita un bar.
 - **2.1.5 Guarniciones** (Intermedio): Describe las guarniciones frescas, sápidas y especiales.
-- **2.1.6 Licores herbales, florales y de aperitivo** (Intermedio): Describe los licores herbales, florales, frutales y de aperitivo.
+- **2.1.6 Licores herbales, florales y de aperitivo** (Intermedio): Describe los licores herbales, florales, afrutados y de aperitivo.
 - **2.1.7 Jarabes y endulzantes** (Intermedio): Prepara jarabes y endulzantes más allá del jarabe simple.
 - **2.1.8 Bitters para cócteles** (Intermedio): Explica qué son los bitters para cócteles, su origen y cómo un golpe de ellos cambia una bebida.
 - **2.1.9 Bitters artesanales y amari** (Avanzado): Describe los bitters artesanales y los amari.
@@ -89,7 +89,7 @@ Aplica tus conocimientos catando y comparando cócteles: explorando cómo los de
 - **2.3.3 Una plantilla, tres destilados** (Básico): Compara una misma plantilla preparada con tres destilados.
 - **2.3.4 Una plantilla, tres personalidades** (Básico): Compara las tres personalidades de una misma plantilla.
 - **2.3.5 El marco del equilibrio** (Intermedio): Aplica el marco del equilibrio a un cóctel.
-- **2.3.6 Equilibrio en bebidas centradas en el destilado** (Intermedio): Equilibra una bebida centrada en el destilado.
+- **2.3.6 Equilibrio en cócteles con predominio del destilado** (Intermedio): Equilibra una bebida con predominio del destilado.
 - **2.3.7 Diagnosticar y ajustar** (Intermedio): Diagnostica un cóctel desequilibrado y ajústalo.
 
 ## 3. La historia y la coctelería moderna
